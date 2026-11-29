@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T10:33:32.042391+00:00",
+  "generated_at": "2026-11-29T19:21:19.491103+00:00",
   "events": [
     {
-      "event_id": "evt_1e77795ee9ec17ea",
+      "event_id": "evt_4de9cfdb98acd44c",
       "topic": "relations",
-      "first_seen": "2026-11-28T13:00:04Z",
+      "first_seen": "2026-11-28T19:26:03Z",
       "last_seen": "2026-11-28T19:26:03Z",
-      "headline": "Feijóo, sobre la relación de España con Marruecos: «No podemos considerarlo un aliado. Si no nos respeta, aplicaría la Constitución para desplegar el Ejército en la frontera»",
+      "headline": "Marruecos pide al próximo Gobierno de España que mantenga la relación estratégica: \"Tenemos todo por ganar\"",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -25,24 +25,6 @@
         "unknown"
       ],
       "articles": [
-        {
-          "article_id": "art_d84227c03025e6f7",
-          "title": "Feijóo, sobre la relación de España con Marruecos: «No podemos considerarlo un aliado. Si no nos respeta, aplicaría la Constitución para desplegar el Ejército en la frontera»",
-          "title_key": "feijoo sobre la relacion de espana con marruecos no podemos considerarlo un aliado si no nos respeta aplicaria la constitucion para desplegar el ejercito en la frontera",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHo5QVJja1g3bElCaGpCUWV4U2t3cTdLZmR5M2o5U1NPS1hmbmF1dHdOSGtCSFoyS1UzaVBtZXZocjBrLUVjb0VwVjQtelU5LTQtZ1ZRYmV4eHM4dlJaUEdHMnNjcU16UlU4NjVXMU50a0ZQTEVZT29CVldWamZjdW1qUkkxYi05SkJBbjNsUnVhdTc0dkV2QzkwZXNFNjFqUTJpQWJ3SDVlX01r0gGyAUFVX3lxTFA2V2RSVVJnTGVZLVp2MzMzcjFwVGpZREVObENrR3hobUxiQVl6QjlCLW5EclhWcXotX3JKQVhhRlVVVXhPMnB5T2FmNXYxVnFMVkVaSl9NaF8wYlU0bC1JY3MtUzM5LUk0X0VBcGpCNXZmaTNCQkFQa1ZUX29VRW9pejNZSW9VYjREcjNhMEtQVjZxNloxWDRDaVpGb1JzS1dUbkhDWkZsOUM1UDRYM19ZbXc",
-          "published_at": "2026-11-28T13:00:04Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
         {
           "article_id": "art_3e806c52e8cc5483",
           "title": "Marruecos pide al próximo Gobierno de España que mantenga la relación estratégica: \"Tenemos todo por ganar\"",
@@ -128,6 +110,52 @@
       ],
       "importance": 55,
       "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_b372ada581594228",
+      "topic": "ceuta",
+      "first_seen": "2026-11-28T13:35:07Z",
+      "last_seen": "2026-11-28T13:35:07Z",
+      "headline": "Humanitarian crisis in Ceuta continues",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_41f8a28890c7c32d",
+          "title": "Humanitarian crisis in Ceuta continues",
+          "title_key": "humanitarian crisis in ceuta continues",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN0ZHMmprcko3QVVQY0FaWmM3TkxZa3l0TVZwdFAtSW5aMFNPT1hac2hGZHRQLUVzb3VINDdTM3dPRU1kU0FpRnFVeGQ4aXQ1TmRSQTkyc0RWNU1UMlBsa2p5UmdoTGdlTmVIcG00N280aDhUNnl2akZia3czamZjSC1zdzZxTHEt",
+          "published_at": "2026-11-28T13:35:07Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
       "operational_eligible": false
     },
     {
@@ -227,7 +255,7 @@
       "topic": "melilla",
       "first_seen": "2026-11-25T01:57:16Z",
       "last_seen": "2026-11-25T15:54:46Z",
-      "headline": "Europa insta al Gobierno a pedir a Google Maps que reconozca la soberanía española de Ceuta y Melilla",
+      "headline": "Militares temieron que Marruecos exigiese cosoberanía de Ceuta y Melilla tras la invasión",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -245,24 +273,6 @@
         "unknown"
       ],
       "articles": [
-        {
-          "article_id": "art_e50a404841c9fbda",
-          "title": "Europa insta al Gobierno a pedir a Google Maps que reconozca la soberanía española de Ceuta y Melilla",
-          "title_key": "europa insta al gobierno a pedir a google maps que reconozca la soberania espanola de ceuta y melilla",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSEYxa3dpdG9HOU04aWo2dmQyVmVHVU5MSDk3ZUtUSjFYNk51Z1JEaTJXS1BwbnZVazFNWHZFVDhoanRNX1RUTjAteG81T2tVSHU4dFJncFQtRU5OQ09haVZzTmhhSDZmU0RHWEwtZDlzWUxwbFl0NHdLUG84b2RFMFF3aFJjb1RqWDN6NnZVVENTZ1p6VWFqNFc4Z0pWaUFZb0tBVEl3dURjYUpuY3fSAbMBQVVfeXFMT1o0ZTlXeGVKNVNrSHF3S1lKTDFhUk9nMV9MZklIUm9ndy1hWTVsSmlXTUR1N09qTlZuZzhFZHpjSmlDb0puTEFrdDZxWG1EUXZyTUV1YjREY0paakU1SVdMZW1ERVkwb3JndTlTQUhNXzJicXJEX2hIbHNYVVJCMzZlb3g1MnpWU253a1VIc3djVnBZZjJUMm90R2liSHRIVERwbmpzVGNwSDZPNmNRNXNlM1E",
-          "published_at": "2026-11-25T01:57:16Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
         {
           "article_id": "art_169a7aa34748a815",
           "title": "Militares temieron que Marruecos exigiese cosoberanía de Ceuta y Melilla tras la invasión",
@@ -287,11 +297,11 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_5a677c102c6c162f",
+      "event_id": "evt_d34dd36b244822d2",
       "topic": "ceuta",
-      "first_seen": "2026-11-21T03:41:00Z",
-      "last_seen": "2026-11-21T03:41:00Z",
-      "headline": "Ceuta’s Jews wary as migrant crisis strains – but doesn’t break – long history of coexistence",
+      "first_seen": "2026-11-24T08:00:00Z",
+      "last_seen": "2026-11-24T08:00:00Z",
+      "headline": "Ceuta: Layers of Politicization in a Border Crisis",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -310,11 +320,11 @@
       ],
       "articles": [
         {
-          "article_id": "art_3871c40910666fc2",
-          "title": "Ceuta’s Jews wary as migrant crisis strains – but doesn’t break – long history of coexistence",
-          "title_key": "ceuta s jews wary as migrant crisis strains but doesn t break long history of coexistence",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYWlHTXRaUW0wRFJIUjVlODE1dFRTcURXbnhqUjBHWmQtZGxqM2dJN0JuSVgzcDJMSkM4Z0dYQUpxU2F0R2tWSGdZeWpQc3A3MmtqUF93QWFGVUhxemRKZC1kd25MRmVwZUxZMFFwUVZWUzhCN1NPNnRDNWxlQUJqQTQwekVLeTdNc0EzUmJLMzBOdjR3ZUxyUzBzcVNhTFo3RUNLZmlCU3diQ182TVUwR08wRUY0SFBMRHfSAb8BQVVfeXFMTlF6TkhZNlA2QXdqek03M1ZNWEJwd2VTVUlkOUdIY3AxR1lueFFhOF9JNWlCN011ZVpHS283eDQzNlJWUDQtdHYyRW5yOXc4Ym1JTVdyVXNIVUk1QXJNdUNEaHA3MC1CQ2tJZWR3bDVrdlFwYktjVHRwdVdkR3RwRU4tdWtqX2RjaHdIZHN4Ylo4VFIzb3N3Y0EtR1l6TkcxYzJmZ1NieFhhMXBwdl8td0RPTVdqWFVRRGh0Y0pyTWM",
-          "published_at": "2026-11-21T03:41:00Z",
+          "article_id": "art_52d4ab20fd8dfd34",
+          "title": "Ceuta: Layers of Politicization in a Border Crisis",
+          "title_key": "ceuta layers of politicization in a border crisis",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uX1E4elQweVZEeFVqV2FqeGozaWR5bThhQlMta0VKeDZnZHBvbmEzLVpPVHNab1JGZThSdVIxN2doOTBUS1pWazRlekZiSlpMNzRqRg",
+          "published_at": "2026-11-24T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -379,9 +389,9 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_4de9cfdb98acd44c",
+      "event_id": "evt_1e77795ee9ec17ea",
       "topic": "relations",
-      "first_seen": "2026-11-28T19:26:03Z",
+      "first_seen": "2026-11-28T13:00:04Z",
       "last_seen": "2026-11-20T08:00:00Z",
       "headline": "Feijóo, sobre la relación de España con Marruecos: «No podemos considerarlo un aliado. Si no nos respeta, aplicaría la Constitución para desplegar el Ejército en la frontera»",
       "classification": "UNCONFIRMED",
@@ -737,52 +747,6 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_ae45f977aaa65c13",
-      "topic": "ports",
-      "first_seen": "2026-11-10T08:00:00Z",
-      "last_seen": "2026-11-10T08:00:00Z",
-      "headline": "Marruecos acelera su expansión portuaria mientras Algeciras apenas crece y pierde conexión ferroviaria",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_d3ea45d6dab0b799",
-          "title": "Marruecos acelera su expansión portuaria mientras Algeciras apenas crece y pierde conexión ferroviaria",
-          "title_key": "marruecos acelera su expansion portuaria mientras algeciras apenas crece y pierde conexion ferroviaria",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbDk3V1cyUEMybjZqT0RlOEFEbWZPOTBlajBUS1VLb3M5T2Q5d2l1bGphQktPSzdOR0ZhSUhPRENFSXNodDgycEE5aFFJYWwxTHprdmdmVTVkdUVsQ3MzYVJrXzNaVzNDMTdoaEpPTUNKQWFPVExPaGo2QzhYWFBkMU1EWG9KQ1o0ZFU4Y0lTN2pRQ0tJVHFqVGc1WEN3UWE2Y2o2ZjNocG12Uzd3WExLdVFRb0VfQWlIMWt5VGo0dUNTY3RCcFZCU2R3",
-          "published_at": "2026-11-10T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ports",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
       "event_id": "evt_d4889e6fc2d53ddc",
       "topic": "melilla",
       "first_seen": "2026-11-09T08:00:00Z",
@@ -967,12 +931,12 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_0c386be39c15751c",
-      "topic": "ports",
-      "first_seen": "2026-11-07T08:00:00Z",
-      "last_seen": "2026-11-07T08:00:00Z",
-      "headline": "El Puerto de Algeciras asiste al avance de Marruecos por el control del tráfico marítimo en el Estrecho",
-      "classification": "OPERATIONAL_SIGNAL",
+      "event_id": "evt_553b6a847ac61873",
+      "topic": "ceuta",
+      "first_seen": "2026-11-08T08:00:00Z",
+      "last_seen": "2026-11-08T08:00:00Z",
+      "headline": "Morocco: when hope flees on foot",
+      "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
       "sources": [
@@ -990,11 +954,11 @@
       ],
       "articles": [
         {
-          "article_id": "art_2025873bd7069d9c",
-          "title": "El Puerto de Algeciras asiste al avance de Marruecos por el control del tráfico marítimo en el Estrecho",
-          "title_key": "el puerto de algeciras asiste al avance de marruecos por el control del trafico maritimo en el estrecho",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSldKc0gyeGM3WjlEZ1pKdU9UN1BhQmFfU2NwR2dGaG1WNHFFR3k4R3hPUUYtMWFlWDhaOTZGUHlRckNBX0dwd3Z4UGtRVllwWVFRTXp0MUJVUUVJRHdER1VmNFpURVRSeTRkOTlrOWNMTHU3LWxyLUVVeXBLMGVpVFdhcEdQTGZpS1ZnX25pN0VlZzY5UHR1VV9fQldkNU5VQm5zbEpZRFg5OE5IQTFfWnBZUUtiUlhDcUg1N0ZfYjlpRk8tMmpSVEF5YThrOWM2aEZUTUZ1VG9ZRk3SAeABQVVfeXFMUG5KOE9nNkVlcFF1MEYzakIzTWhPRVRsQ0NHYjAwNTJRYjQ1azNST1hpcFA3aTE3RkF0NHJFdFEzaWpHUVA1dWFaRTA0R2U3OERtUkI2b045TTRHa01lVDZQZDUyTDZTQ1hFbHVNdE1DV2UzVS1rOXdHTHdjYVJNaDZhdjVONDFhWDMxNmxqZHdsT1hidGRpNlVZSnc2ZkF1THE0c2JsZ2V6YlVyQ0xxZ0N2QlJNbV9LaHJWWl9yZmZpTXRyYmMxWUVqT2dkVVROeFA1RWN6TGt1ZzctVGo4ZlI",
-          "published_at": "2026-11-07T08:00:00Z",
+          "article_id": "art_d695f6281fe6d519",
+          "title": "Morocco: when hope flees on foot",
+          "title_key": "morocco when hope flees on foot",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQkhWMXNoeU5nczdjQkZqcHNZUzBXZDdmMzVWcXYtMWJxenl0cVFZcUgxM2pjM0RGMUp3LXZwVnJINnEwRWtOYW1ZcWtKRzNMcnF6M3ZMSXV4MVV5RzhHeVU0djU0T09iRzk3dmEtOEdSY3pqelFvS0ZhSUNOR3B6TTA4OHc1dUp3bkdpbEk0SEtPNHQtazI3NlVR",
+          "published_at": "2026-11-08T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -1002,14 +966,14 @@
           "tier": 1,
           "official": false,
           "weight": 1.0,
-          "topic": "ports",
-          "classification": "OPERATIONAL_SIGNAL",
+          "topic": "ceuta",
+          "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
         }
       ],
-      "importance": 55,
-      "operational_impact": "POTENTIAL",
+      "importance": 4,
+      "operational_impact": "NONE",
       "operational_eligible": false
     },
     {
@@ -1055,6 +1019,52 @@
         }
       ],
       "importance": 30,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_343633c4aba2fb6a",
+      "topic": "ports",
+      "first_seen": "2026-11-04T08:00:00Z",
+      "last_seen": "2026-11-04T08:00:00Z",
+      "headline": "Marruecos conquista el tráfico marítimo del Estrecho mientras el puerto de Algeciras sigue estancado esperando su tren",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_b74fa53fa2ea9d75",
+          "title": "Marruecos conquista el tráfico marítimo del Estrecho mientras el puerto de Algeciras sigue estancado esperando su tren",
+          "title_key": "marruecos conquista el trafico maritimo del estrecho mientras el puerto de algeciras sigue estancado esperando su tren",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSFhHSGtNVzFaeGRRU25lRkVwaVVtSVlQR0d6a1hDR1JnY09MVHgzN2RFRVRDNUVzb2lkUWNZWVJsRHVlMDcwakQ2ekl6NmFGVk5fUnN3VHFrTG10WlBaYVE4OE4ycDZGZUZyMTNreFg4Y2dvV3E2M1Bld2c0ZWJmcDA4OXlTNGotQTR0Qlo1SHMtUXlBVm4yZnpWNHl4T3RUb09EVnFfMHZZSEg3RWc0cmZaRWgyRlBYeEZybUVuZ29GNkEyaTdJVkdPMzIwdXUzQkozTmJVNkszRG16ZHNrelV5N3NkVTJlQlBuNzZuanZmVzFGT3c",
+          "published_at": "2026-11-04T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ports",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 55,
       "operational_impact": "POTENTIAL",
       "operational_eligible": false
     },
@@ -1148,52 +1158,6 @@
       ],
       "importance": 4,
       "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_f388f027df3e0ce6",
-      "topic": "ports",
-      "first_seen": "2026-11-02T08:00:00Z",
-      "last_seen": "2026-11-02T08:00:00Z",
-      "headline": "Puerto de Algeciras: el tráfico crece un 1,09% hasta septiembre",
-      "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_969459655805b638",
-          "title": "Puerto de Algeciras: el tráfico crece un 1,09% hasta septiembre",
-          "title_key": "puerto de algeciras el trafico crece un 1 09 hasta septiembre",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RMUZjb3hHYTlIdDZUOEhyNUZiWnN2WjJXRGg1bkVsZHgxN1ZCdlMxNDFjTTVwd0ppelpuTS1Uem1YM3doZ3g4dkItOU8teTFwRXpGZzdybTBNZGdnSWNsZjc0R21mcUdpLU15djJXX1psY05EeWVkU1JDbw",
-          "published_at": "2026-11-02T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ports",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 55,
-      "operational_impact": "POTENTIAL",
       "operational_eligible": false
     },
     {
@@ -1371,6 +1335,52 @@
       "operational_eligible": false
     },
     {
+      "event_id": "evt_200ddfcdd3df29a2",
+      "topic": "ceuta",
+      "first_seen": "2026-10-28T07:00:00Z",
+      "last_seen": "2026-10-28T07:00:00Z",
+      "headline": "Spain: Judge orders release of Ceuta intelligence files as first deportations begin",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_509035d6252b20e6",
+          "title": "Spain: Judge orders release of Ceuta intelligence files as first deportations begin",
+          "title_key": "spain judge orders release of ceuta intelligence files as first deportations begin",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM2c4SHQ0TUF3dlFyM0pYLTNkRnNNX1hIZTFYa2lMbUZoVjUxcGFqUTNTOHV4NmhyZTUwaXhqcEwwdmY3cDU1cGdQcXJObUNVS0ZEWTY2RjhmN2NKRlBoVnhzMmhwMXNET3lZRnZaeFdULVowWWdlS3FyY2lzc2NPeG9nR1ZzOE5fZXYybFBQM1dBSXI1eEl5bk9sc2FqUHR1aTRtLXJ5a1RweTMxYVRmZnZ2Mkt2TkpZTmZxU0kwLXdQN2M",
+          "published_at": "2026-10-28T07:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
       "event_id": "evt_0c00fb7ede67f954",
       "topic": "relations",
       "first_seen": "2026-10-23T07:00:00Z",
@@ -1433,6 +1443,52 @@
       "importance": 4,
       "operational_impact": "NONE",
       "operational_eligible": false
+    },
+    {
+      "event_id": "evt_d77561deb4861f8b",
+      "topic": "melilla",
+      "first_seen": "2026-10-22T07:00:00Z",
+      "last_seen": "2026-10-22T07:00:00Z",
+      "headline": "La frontera de Ceuta y Melilla en Google Maps lleva años siendo una línea de puntos. Ahora Bruselas decidirá si incumple la DSA",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_e1d64d5ac43f7d0e",
+          "title": "La frontera de Ceuta y Melilla en Google Maps lleva años siendo una línea de puntos. Ahora Bruselas decidirá si incumple la DSA",
+          "title_key": "la frontera de ceuta y melilla en google maps lleva anos siendo una linea de puntos ahora bruselas decidira si incumple la dsa",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYkl5X2dRSE5ET3d6VXFzLWw2TnRvR1V5aWdsYXB1X21BYWluY0RKZk9rRXVfNjdQaXR6Skl6ak4zYXU5OWhFeXZUejc0STdHWVhKUWRReEhzNzlEeTlMUmhYRm02eHcyU2oxbFp3X1VITXVudW9vX2pQdWpNeDhReHpoMG9MM2xKbWxuTUUydmF4bXVFelNDaTJ4aTA2VXF3TXlTYjQ4Zi0zYXNFbXpvQUV5MVlFekh3U2FLaE5JcEhZOGllUzlwRkQxN2XSAdIBQVVfeXFMTzZDSXYtaEdrYjNIX0tucHdNdjRDb2dGcW1WczVKcDF1UFhlSHdMd2lEMy1WaGNCRXBjclJyVGE4ak1ZZEFCNWs2cWZRWjZrQ2xXVC11U2J3QVcyT1ZNQ1Z5RFFaWG1oODlYLTZHai1QOHVyYmdhRzE1NlMwSmRaWE8wd3VSbjdjVURpMlZrcGk1eXIySFR6S3MwQUFSaUZLMXB1TkVpV2lRdEVmYk1DdnJzSlp4LUdndUZYS0NySVU0YlZSSjFTNDVBZzYxdHdBODV3",
+          "published_at": "2026-10-22T07:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
     }
   ],
   "verification_summary": {
@@ -1441,9 +1497,9 @@
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 3,
     "SINGLE_SOURCE": 0,
-    "UNCONFIRMED": 25,
-    "TOTAL": 28
+    "UNCONFIRMED": 27,
+    "TOTAL": 30
   },
   "article_count": 36,
-  "event_count": 28
+  "event_count": 30
 }

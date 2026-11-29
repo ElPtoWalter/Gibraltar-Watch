@@ -1,9 +1,9 @@
 {
   "version": 4,
   "latest_entry": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "headline": "España–Marruecos: qué aportan los titulares y qué falta comprobar",
-    "summary": "Selección automática de 1 referencias de 1 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
+    "summary": "Selección automática de 5 referencias de 4 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
     "url": "diario/actual.html",
     "material_archive": false,
     "status_snapshot": {
@@ -25,69 +25,76 @@
       }
     },
     "source_keys": [
-      "23b51cdb0be62e8b7c58"
+      "23b51cdb0be62e8b7c58",
+      "3e806c52e8cc5483873f",
+      "7785142aeb02bcc81fe1",
+      "874afef809ba2ec7573e",
+      "d84227c03025e6f778ca"
     ],
-    "published_at": "2026-11-28T16:30+01:00",
-    "updated_at": "2026-11-28T16:30+01:00",
-    "published_rfc822": "Sat, 28 Nov 2026 16:30:00 +0100",
-    "source_count": 1,
-    "fingerprint": "d73f01873456091fe6b8",
+    "published_at": "2026-11-29T16:32+01:00",
+    "updated_at": "2026-11-29T16:32+01:00",
+    "published_rfc822": "Sun, 29 Nov 2026 16:32:00 +0100",
+    "source_count": 5,
+    "fingerprint": "c9ee8b7cc1d558a55d1b",
     "mode": "brief",
-    "significance": 11,
+    "significance": 43,
     "significance_reasons": [
-      "novedades recientes sin cambio estructural"
+      "volumen informativo relevante"
     ],
     "indexable": false,
     "editor_engine": "rules",
-    "assistant_status": "insufficient-sources",
-    "editor_assistant_status": "insufficient-sources",
+    "assistant_status": "gemini-validation-es",
+    "editor_assistant_status": "gemini-validation-es",
     "editorial_trace": {
       "validator_version": 2,
-      "factual_packet_sha256": "174d7689e32d58ae4e49852ae2a14d8e801e25c46a42ff71ccb94719e900ea9e",
-      "factual_packet_hash": "174d7689e32d58ae4e49852ae2a14d8e801e25c46a42ff71ccb94719e900ea9e",
+      "factual_packet_sha256": "5630d99e6ad600b30ef6c20c5a059f2cfd3b83494b7b2682546e10fb72db2c8d",
       "provider": "rules",
-      "status": "insufficient-sources",
-      "attempts": [],
-      "fallback_used": true,
+      "status": "gemini-validation-es",
+      "attempts": [
+        {
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ],
+      "factual_packet_hash": "5630d99e6ad600b30ef6c20c5a059f2cfd3b83494b7b2682546e10fb72db2c8d",
       "event_ids": [
-        "evt_b8da06adda37c9dd",
-        "evt_046164a6a69f3449",
-        "evt_3c0182e275d0ad4e"
+        "evt_51d2db1925ae9f70",
+        "evt_3c0182e275d0ad4e",
+        "evt_3d10a2e1386c62ee"
       ],
       "source_ids": [
-        "elpais",
         "unknown"
       ],
       "verification_summary": {
         "CONFIRMED_MULTI_SOURCE": 0,
         "CONFIRMED_PRIMARY": 0,
         "CONFLICTING": 0,
-        "DECLARATION_ONLY": 2,
-        "SINGLE_SOURCE": 1,
+        "DECLARATION_ONLY": 3,
+        "SINGLE_SOURCE": 0,
         "UNCONFIRMED": 25,
         "TOTAL": 28
       },
-      "timestamp": "2026-11-28T15:30:36.290365+00:00"
+      "timestamp": "2026-11-29T15:32:52.663177+00:00",
+      "fallback_used": true
     },
     "validator_version": 2,
-    "factual_packet_hash": "174d7689e32d58ae4e49852ae2a14d8e801e25c46a42ff71ccb94719e900ea9e",
+    "factual_packet_hash": "5630d99e6ad600b30ef6c20c5a059f2cfd3b83494b7b2682546e10fb72db2c8d",
     "event_ids": [
-      "evt_b8da06adda37c9dd",
-      "evt_046164a6a69f3449",
-      "evt_3c0182e275d0ad4e"
+      "evt_51d2db1925ae9f70",
+      "evt_3c0182e275d0ad4e",
+      "evt_3d10a2e1386c62ee"
     ],
     "source_ids": [
-      "elpais",
       "unknown"
     ],
-    "timestamp": "2026-11-28T15:30:36.290365+00:00",
+    "timestamp": "2026-11-29T15:32:52.663177+00:00",
     "fallback_used": true,
     "verification_summary": {
       "CONFIRMED_MULTI_SOURCE": 0,
       "CONFIRMED_PRIMARY": 0,
       "CONFLICTING": 0,
-      "DECLARATION_ONLY": 2,
-      "SINGLE_SOURCE": 1,
+      "DECLARATION_ONLY": 3,
+      "SINGLE_SOURCE": 0,
       "UNCONFIRMED": 25,
       "TOTAL": 28
     },

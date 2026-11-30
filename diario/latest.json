@@ -1,38 +1,39 @@
 {
-  "date": "2026-11-29",
-  "headline": "España–Marruecos: qué aportan los titulares y qué falta comprobar",
-  "summary": "Selección automática de 5 referencias de 4 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
-  "published_at": "2026-11-29T16:32+01:00",
-  "updated_at": "2026-11-29T16:32+01:00",
-  "source_count": 5,
+  "date": "2026-11-30",
+  "headline": "Ceuta y Melilla: qué aportan los titulares y qué falta comprobar",
+  "summary": "Selección automática de 1 referencias de 1 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
+  "published_at": "2026-11-30T20:11+01:00",
+  "updated_at": "2026-11-30T20:11+01:00",
+  "source_count": 1,
   "indexable": false,
-  "edition_label": "Cuaderno diplomático",
-  "edition_slug": "relations",
-  "fingerprint": "c9ee8b7cc1d558a55d1b",
+  "edition_label": "Cuaderno de las dos orillas",
+  "edition_slug": "shores",
+  "fingerprint": "b7c783144db1c9231d4a",
   "editor_engine": "rules",
-  "editor_assistant_status": "gemini-validation-es",
-  "assistant_status": "gemini-validation-es",
+  "editor_assistant_status": "insufficient-sources",
+  "assistant_status": "insufficient-sources",
   "validator_version": 2,
-  "factual_packet_hash": "5630d99e6ad600b30ef6c20c5a059f2cfd3b83494b7b2682546e10fb72db2c8d",
+  "factual_packet_hash": "d93b77958dcc7bfe443db82740a3c56da3a7acc47ffcf5a6601d29bce63d36d1",
   "event_ids": [
-    "evt_51d2db1925ae9f70",
-    "evt_3c0182e275d0ad4e",
-    "evt_3d10a2e1386c62ee"
+    "evt_3d10a2e1386c62ee",
+    "evt_6a9fe1fe3dacddee",
+    "evt_07f8ed82b227c16d"
   ],
   "source_ids": [
+    "elpais",
     "unknown"
   ],
-  "timestamp": "2026-11-29T15:32:52.663177+00:00",
+  "timestamp": "2026-11-30T19:11:55.055442+00:00",
   "fallback_used": true,
   "verification_summary": {
     "CONFIRMED_MULTI_SOURCE": 0,
     "CONFIRMED_PRIMARY": 0,
     "CONFLICTING": 0,
-    "DECLARATION_ONLY": 3,
-    "SINGLE_SOURCE": 0,
-    "UNCONFIRMED": 25,
-    "TOTAL": 28
+    "DECLARATION_ONLY": 2,
+    "SINGLE_SOURCE": 1,
+    "UNCONFIRMED": 28,
+    "TOTAL": 31
   },
-  "date_label": "2026-11-29",
+  "date_label": "2026-11-30",
   "slug": "actual.html"
 }

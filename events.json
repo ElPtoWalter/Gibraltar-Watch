@@ -1,12 +1,122 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T11:45:23.592996+00:00",
+  "generated_at": "2026-12-01T02:23:26.861419+00:00",
   "events": [
+    {
+      "event_id": "evt_5718d1a95c1db1a1",
+      "topic": "ports",
+      "first_seen": "2026-12-01T00:02:23Z",
+      "last_seen": "2026-12-01T00:02:23Z",
+      "headline": "El Puerto de Algeciras reclama más coordinación en el Estrecho ante interrupciones del tráfico marítimo",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_724f17417053ae9f",
+          "title": "El Puerto de Algeciras reclama más coordinación en el Estrecho ante interrupciones del tráfico marítimo",
+          "title_key": "el puerto de algeciras reclama mas coordinacion en el estrecho ante interrupciones del trafico maritimo",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVzc3OF9DQ0c0WXJCdUFDRWxwa2Y4SVhWZHNPeEZLTGtXMjJHc2FDWWpENHMtZlRoVlMxTVpCYU12UUFacXljd0ZMQjBtYTFPTGxQZy1oX3hBdjZTWmpHMWt6a0FZcTBWczhRbUVmZTBqVHRiMUM5c0pDZ1dPeUJ2ZEZQZU83bEh4Qmd6UHFVbW04NE9NOEhxdDNyUEN5ODdpUC16RWVGQnJjX1lpVGpMcXZlTHVLZnFqQWI5T0dsRTk4Wkh1aHFQcw",
+          "published_at": "2026-12-01T00:02:23Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ports",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 55,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_31b0ccf05af8c2a9",
+      "topic": "relations",
+      "first_seen": "2026-11-30T13:55:18Z",
+      "last_seen": "2026-11-30T18:33:45Z",
+      "headline": "La prensa marroquí, cautelosa ante el triunfo de la derecha en España y teme el peso de Vox",
+      "classification": "DECLARATION",
+      "verification_status": "DECLARATION_ONLY",
+      "verification_reason": "The record is a declaration and is not treated as an operational fact.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_27cdbf0f4f9fae12",
+          "title": "La prensa marroquí, cautelosa ante el triunfo de la derecha en España y teme el peso de Vox",
+          "title_key": "la prensa marroqui cautelosa ante el triunfo de la derecha en espana y teme el peso de vox",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTkh5Nnh0bUU1V3AzdDZLWmFOR2NvQ2NjQzNxeTB6bm1ZdFlud1FpY2U5Uk04cXR0ZEdZV21JcHhDaVdPdXJxajllVEdVenBXc21Wek1GRlFSU2ZYX0taRFd3a2lhbDdqbERkaDROMXp2ZDhvOUN1TXc0cl95Y1lFS3B6bTQ",
+          "published_at": "2026-11-30T13:55:18Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_acb709e5131b1781",
+          "title": "La prensa marroquí señala a Vox como una potencial amenaza para su relaciones con España",
+          "title_key": "la prensa marroqui senala a vox como una potencial amenaza para su relaciones con espana",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVVNabHBael9jNHA5bVEyNzIzUlhoU0FQQUVjVzREWWZ6V3c4cGR3aXUzODEzQjRNWUVDenltUFNMdVJQMHNpTW8zanpvWmVKLS1HN0hsUXo5WDU1bThDVmRxTTdzTlloTTBRN2ZwSVRIc1NBYkc2cS02aTducmlHY3NTWFFRRUJ4ZXdNcWc5V3BOdFVwczZNOVFfUURzM0FLRl8zUkpIUG02dDRlZUticHV1QdIBuAFBVV95cUxOMHVPSWozUUxERWJ1Um1Qd1lrOXVQRTRJcW4xZGJSVm9LTGFNVWprdE5NaGQ3NlRXdGZ3bG5Hemh0X1FTTkxGSEtZUElGUG5fbm4tX3YxR05kZ25pdXZQT3F6dnZ6a1laNjdMNG1zRTBYTDNEdWpTT2UtYk1URmQ4NkhtQ0czNTJzWjRyNkhVQmwzRUpUcFpkcGQwdnI2aUViU3hTRzhOOVF6NTZVOHRPVG1VRUlBTjZs",
+          "published_at": "2026-11-30T18:33:45Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "DECLARATION",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 30,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
     {
       "event_id": "evt_00ea67ee6e95417d",
       "topic": "melilla",
       "first_seen": "2026-11-29T22:48:13Z",
-      "last_seen": "2026-11-29T22:48:13Z",
+      "last_seen": "2026-11-30T17:41:59Z",
       "headline": "La paradoja de Ceuta y Melilla: el PSOE crece en la primera y gana en la segunda pese a la entrada masiva en la frontera con Marruecos",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
@@ -31,6 +141,42 @@
           "title_key": "la paradoja de ceuta y melilla el psoe crece en la primera y gana en la segunda pese a la entrada masiva en la frontera con marruecos",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdEw2NUtUNW1XVUt1LVFYbmwtM1Zjb1U4bVp1Vlp1RnQzams0Rl85eDQ0YmYzeHl4VHE4T3gzWEpFaFBDODRpajdiRDVRdTE3d09LLUdiVWRKYTlIVkJuTTRyV3NDWVBxbFM4bVgzcDlnR29DWkV0ZFp5R3p3RzNCMEc0QUk1bGwzYVZRcjlGZ19MbjhQVzN6aHhEVzRZREZMSjNzLWxlZFU2ZmlGcUNIemZQU0NuZEg4dlR5Z01wNFYzd0Z5VHAyWFZlWXZ1SjVYUjMyNVNEVjVGNWpUc1dZ0gHkAUFVX3lxTE42Rk1SaVpQWXY4Q21EcXFtTmxQck9vVjRaMDBOQXNsS1gyb1dWakxmZ1ZUVlJ2TlhZbFFHa1U4c19YT1VUVktMTDNvMmZEY0ZyeGY1eTgyYmVjclo1SWw4Yjhsa3lEYXdlUE1sdDZySGU3aHA1UXgzSXZORzZNX0VrWWNxYUxDUkRJUnhsakF6U2NGQVBqZWlLcFg3N0lvaHI1YkZocDVTc3IxUFlIcEt5bzYtM2dKUUw1N2Q3OXQwcVJxLUl5U2dlWmZoZjhzcFBZLW1qd1JFbjM0eFpaODJFZFRvRg",
           "published_at": "2026-11-29T22:48:13Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_361c97f60ed4c968",
+          "title": "Imbroda, sobre la victoria del PSOE en Melilla: «Vinieron a votar desde Marruecos por miedo a perder la ‘pa...",
+          "title_key": "imbroda sobre la victoria del psoe en melilla vinieron a votar desde marruecos por miedo a perder la pa",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaUdlRVRFX3FNai1mc00wS1VXS0V4WFRJSTdNdkVBQ0dJU3hHWkdpMV9GWVEwVW9kY2N6S29nS2NIYklTeURqajFSRG84dTFScUJoUENZaW9HR0FaZ29BcjJsTEZNN2J1RmpMY045M2JKXzl0eUtZd0ttQ1d4MExidG93OE1NOWVPV1JIczR6MU1YeFlKTzRRQ3JxTDdGemtrcjNjMVp4Z2tyTkoxdUJEc3QwRElTR3MxaTlxOEttVHpnUWRXcWFNbdIBzgFBVV95cUxQMXJ1OXJvUGRHSW0taHJSZENzQXVZVjRtcDhaaEdsUTFYMEZhRjBVNjVyRkVXYVlGT1dZVnVfT3o2dnBNYk1wV284cHNKRElyVE5XeUpYVHJyUTVEaXpReXJqZ3MxWG5MNV8wNlRkYXQ1OGxhY0JRRE9PZENEcGtnaElJd2k3YmVoc1RDODVjYnh1ZUktODJpclRlYVVwMy0yalB2YzA3aGFnOHJhdlNIemlHLVhsVXVSZGc2TTJzQ3JpeEt3SExRZmpObzNiQQ",
+          "published_at": "2026-11-30T15:32:38Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_3bcb7e6d9f84535a",
+          "title": "Imbroda sobre la victoria del PSOE en Melilla: Marruecos facilitó pasar la frontera fácilmente",
+          "title_key": "imbroda sobre la victoria del psoe en melilla marruecos facilito pasar la frontera facilmente",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOcmhtRDhZUkdmdi1qbHo5Qno2Tnhjb3RUOEdMVDc3RzhmaEF5N2ktR2lJZE56Z3dmR0FXT0pvU1RmNEgtbkx4czNpclFMUzAyWGFZdVN6WEJudnJHSk1qLV9UMXhzWFdxNXJyT1hlcjJIeG4xTnVSUkxFQjZyNWxXSVdOYmhlbHB6SW1YbXJQalRWVnNGRHZqY3JRVF9QX3VieWU0YVkwaVlrdmlvTUFIaEN6UnZzOVFtc1hlZHpuMGdOaElkRFBEUFRwS3JXRDdPUm0wbmVZUGR2enBFU29DMk9mcmprTVVDSXBUeFp1ZXBmQQ",
+          "published_at": "2026-11-30T17:41:59Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -95,6 +241,52 @@
       "operational_eligible": false
     },
     {
+      "event_id": "evt_5cdca77db5c3b089",
+      "topic": "ports",
+      "first_seen": "2026-11-24T15:26:57Z",
+      "last_seen": "2026-11-28T15:00:05Z",
+      "headline": "El tráfico de camiones entre Algeciras y Tánger Med sigue creciendo y refuerza el comercio con Marruecos",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_7785142aeb02bcc8",
+          "title": "El tráfico de camiones entre Algeciras y Tánger Med sigue creciendo y refuerza el comercio con Marruecos",
+          "title_key": "el trafico de camiones entre algeciras y tanger med sigue creciendo y refuerza el comercio con marruecos",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSEdFWkNMV3FFaGNsWURrNmZvLU5iTkpXdzEzVzBkZ0dkTVR6UDFnX19RZDlqUzMxb01lZ2ViVy1WZE9HX053Wkkyanpta2xDZzZ4blczNmhDZ3Y4SVNDNFZRLWhneEx2VUQtaFc5VGVVU1dldjJEMEZnbmppZUtOc2JlaklBdUNNTHY0WlF5LVhKN3E4LU94VlN4X1dHYVVzN2ZQcEQzZzBaamVaQ2JaV29XeV9YT1J0M1Q1RmZhX2Z1LXRZTHhkay04ZzdsTU9XUmxIUThn",
+          "published_at": "2026-11-28T15:00:05Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ports",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 55,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
       "event_id": "evt_0344d9d2e8119372",
       "topic": "relations",
       "first_seen": "2026-11-28T11:56:37Z",
@@ -141,11 +333,11 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_4bf5e33936dd7cd1",
-      "topic": "relations",
-      "first_seen": "2026-11-27T00:00:47Z",
-      "last_seen": "2026-11-27T00:00:47Z",
-      "headline": "Vox y la crisis de Ceuta: un viejo relato sobre Marruecos a contracorriente del CNI",
+      "event_id": "evt_a7be94be6d678582",
+      "topic": "ceuta",
+      "first_seen": "2026-11-25T02:33:03Z",
+      "last_seen": "2026-11-25T02:33:03Z",
+      "headline": "Dos Hércules de Rabat aterrizaron a 35 kilómetros de Melilla en plena crisis fronteriza",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -164,11 +356,11 @@
       ],
       "articles": [
         {
-          "article_id": "art_c221515af785a530",
-          "title": "Vox y la crisis de Ceuta: un viejo relato sobre Marruecos a contracorriente del CNI",
-          "title_key": "vox y la crisis de ceuta un viejo relato sobre marruecos a contracorriente del cni",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYWs4eVl1T01LLWU2cDg1VHFBZEJRRi1xcUxwc2hHaTBYME4tQjlDNjI4YUdXek5JVk9BdHVzOFhhVGJNQUR6NUNFN0d5UmVGY3lFUi1UTDRSRGVPRzBVQkd4U0VTdl9OWDZnZUVFMmJTWFV2ZFFyQTUzSmVveFRzQ0JYbDMyZGhmMUJnZ21aWkFLeEpuWkUtaHE0bzhIQlIyR3hOMXhmX2ZDbTJYcXNUX09KRWpHUQ",
-          "published_at": "2026-11-27T00:00:47Z",
+          "article_id": "art_3cc09d521f278259",
+          "title": "Dos Hércules de Rabat aterrizaron a 35 kilómetros de Melilla en plena crisis fronteriza",
+          "title_key": "dos hercules de rabat aterrizaron a 35 kilometros de melilla en plena crisis fronteriza",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdERJbmlaVnZKN3laNDdqd25vMkNoZF9qc0tMby1mRWZ5NmthcE9KcmZ6aWdzM3lVUTBCWEc1N0VjX3hZOUNiWUhvV1hvajV1N3JGcUZKeGtqR1M0aUlhZi1xdjM1OGF1SXJPNFV3bVRZVWxweG9GdjZVWV9NVVJ2bGt3VlZHZVZ5RlpRVlBEWW1ITlRaQV8yN3ZJVXpzWGI3TmtlODVzLWxuVmZUVXNiUkdXd25VNHo3cjh0S1VhU3JNSk05aUhKczFDZjByUFhaR1oxVE52TFpGSll00gHwAUFVX3lxTE9RZXozazJ4YW5aNXdyN0NEMjlPcGlrRnZVYjZNVldzNkJBcEYtVWJSaFpDSmZRekM4M2hmbFc0bHFSN0Z1UmFqekI0QmpTN1V4MFoyTkwwRkJkREY3dHlRV3A1d1BNZUhzc2s5UGpfc3FFUzBDSlVWeTFOVjlEdjdjbGxpTkZXMUVaNmU1YjF0RHIzVlhfdlhqRXIwX0hNNVBvWThJb0Eyd3dLbmRldXpjZGkxb1JSeDFiU1l1a19uVnU1OEJfNkhfcjB0ZWt4UHRXNVlMaVRnVnRjLTBoWkhUbFJCb0ZRRGZhT2thaGIxUw",
+          "published_at": "2026-11-25T02:33:03Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -176,7 +368,53 @@
           "tier": 1,
           "official": false,
           "weight": 1.0,
-          "topic": "relations",
+          "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_f0ae872145cb3255",
+      "topic": "melilla",
+      "first_seen": "2026-11-25T01:57:16Z",
+      "last_seen": "2026-11-25T01:57:16Z",
+      "headline": "Europa insta al Gobierno a pedir a Google Maps que reconozca la soberanía española de Ceuta y Melilla",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_e50a404841c9fbda",
+          "title": "Europa insta al Gobierno a pedir a Google Maps que reconozca la soberanía española de Ceuta y Melilla",
+          "title_key": "europa insta al gobierno a pedir a google maps que reconozca la soberania espanola de ceuta y melilla",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSEYxa3dpdG9HOU04aWo2dmQyVmVHVU5MSDk3ZUtUSjFYNk51Z1JEaTJXS1BwbnZVazFNWHZFVDhoanRNX1RUTjAteG81T2tVSHU4dFJncFQtRU5OQ09haVZzTmhhSDZmU0RHWEwtZDlzWUxwbFl0NHdLUG84b2RFMFF3aFJjb1RqWDN6NnZVVENTZ1p6VWFqNFc4Z0pWaUFZb0tBVEl3dURjYUpuY3fSAbMBQVVfeXFMT1o0ZTlXeGVKNVNrSHF3S1lKTDFhUk9nMV9MZklIUm9ndy1hWTVsSmlXTUR1N09qTlZuZzhFZHpjSmlDb0puTEFrdDZxWG1EUXZyTUV1YjREY0paakU1SVdMZW1ERVkwb3JndTlTQUhNXzJicXJEX2hIbHNYVVJCMzZlb3g1MnpWU253a1VIc3djVnBZZjJUMm90R2liSHRIVERwbmpzVGNwSDZPNmNRNXNlM1E",
+          "published_at": "2026-11-25T01:57:16Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
@@ -279,52 +517,6 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_5cdca77db5c3b089",
-      "topic": "ports",
-      "first_seen": "2026-11-24T15:26:57Z",
-      "last_seen": "2026-11-23T16:54:56Z",
-      "headline": "El tráfico de camiones entre Algeciras y Tánger Med sigue creciendo y refuerza el comercio con Marruecos",
-      "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_7785142aeb02bcc8",
-          "title": "El tráfico de camiones entre Algeciras y Tánger Med sigue creciendo y refuerza el comercio con Marruecos",
-          "title_key": "el trafico de camiones entre algeciras y tanger med sigue creciendo y refuerza el comercio con marruecos",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSEdFWkNMV3FFaGNsWURrNmZvLU5iTkpXdzEzVzBkZ0dkTVR6UDFnX19RZDlqUzMxb01lZ2ViVy1WZE9HX053Wkkyanpta2xDZzZ4blczNmhDZ3Y4SVNDNFZRLWhneEx2VUQtaFc5VGVVU1dldjJEMEZnbmppZUtOc2JlaklBdUNNTHY0WlF5LVhKN3E4LU94VlN4X1dHYVVzN2ZQcEQzZzBaamVaQ2JaV29XeV9YT1J0M1Q1RmZhX2Z1LXRZTHhkay04ZzdsTU9XUmxIUThn",
-          "published_at": "2026-11-23T16:54:56Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ports",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 55,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
       "event_id": "evt_d62caefaad75b115",
       "topic": "ports",
       "first_seen": "2026-11-20T09:15:00Z",
@@ -368,6 +560,116 @@
       ],
       "importance": 55,
       "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_c67c7a773fab683c",
+      "topic": "relations",
+      "first_seen": "2026-11-17T08:00:00Z",
+      "last_seen": "2026-11-20T08:00:00Z",
+      "headline": "Albert Rivera, sobre la relación de España con Marruecos: «Estoy convencido de que Ceuta fue invadida porque alguien les dijo a esos inmigrantes que iban a encontrar trabajo en Europa»",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_efde8b1990ef0a54",
+          "title": "Albert Rivera, sobre la relación de España con Marruecos: «Estoy convencido de que Ceuta fue invadida porque alguien les dijo a esos inmigrantes que iban a encontrar trabajo en Europa»",
+          "title_key": "albert rivera sobre la relacion de espana con marruecos estoy convencido de que ceuta fue invadida porque alguien les dijo a esos inmigrantes que iban a encontrar trabajo en europa",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOTRSNFpZbnpUVVRfcG12a0RmaEMwNy1PWWE1TWhUTWthbnk4LVQ3eFlTMWJwYjJFWGRSa0hLdlB1eVBUWndFOU1xVTRUNVpjNDJCZUhENE5XYnpTM1ZzUXN3ZE93OGc4OVd5Z01Nd296bG9Lek9lcExTOHdCZ2RDVW1kTXJZUU92cFk1WUxxRnQwR1hYZERKSEVTVG9VaF96VXotb3g0aS3SAa4BQVVfeXFMUDhVNi1YLWdGa3VabHFxOHFrZlpkSGRBODhlbXhldWdsZ3JPZ1JkbDhOS1MtOFFmMnlwYk9rSHJ6bTNzZC1lYnIxMlF3VlMyU1I4VElNNjYzVV95Wmx1anRKNEdQbHdrOF9mUnJ4dHkyTTRxb25ITVlnOG9zcnZMaEpoT0tldk05N0swVHFEZmVWREd6bkhkWnB0aW5UUEFpVjExd3BBWndRR1lQUlBn",
+          "published_at": "2026-11-17T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_83e23d12dcdb23ee",
+          "title": "Ceuta, la relación con Marruecos y las vacaciones de Sánchez: \"El fracaso de su política exterior es histórico\"",
+          "title_key": "ceuta la relacion con marruecos y las vacaciones de sanchez el fracaso de su politica exterior es historico",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaE56YVJqamZkTzd3UVcxTXQtUnpDNkRTNDlvQUFYR1YxRzktZXU4RHlMRjNNemZzVExHQl80YmhsdDdmcUcxWElLWEN5amstMVowaXRXRURvb1RLZ1Rzc0NyeHJHNlBkUHZVUWpZLWtmUkJCamhZWkkwUG5LRHU2SmZJbVlldUg2dkhJQVpTTnhveVZrSWRlQkFveXZ3OXRvdjJ6RWRwR2g0ek10MS04ZWFGdTR5MF9jMzJUbzJDNW5iTXV3cWpteWZFUG1NZk1MX1E",
+          "published_at": "2026-11-20T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_40da788c13cb7558",
+      "topic": "relations",
+      "first_seen": "2026-11-19T08:00:00Z",
+      "last_seen": "2026-11-19T08:00:00Z",
+      "headline": "Para un tercio de los españoles, Ceuta y Marruecos son la principal preocupación internacional de las elecciones, muy por delante de Trump",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_0120a2e10eb817a7",
+          "title": "Para un tercio de los españoles, Ceuta y Marruecos son la principal preocupación internacional de las elecciones, muy por delante de Trump",
+          "title_key": "para un tercio de los espanoles ceuta y marruecos son la principal preocupacion internacional de las elecciones muy por delante de trump",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNmN3UklXdEcwMmg4aExIeW1ITUxFSDFLZ0QxSUJzUlFMSjJJMWJiTkRtWWlTLVhPYm5XczNJXzlmOGVvd1FYOFNuRWVZXzExNmdzNGJJTGhabHlzZzdWWkxvajFya09HNGotZ2ZVQnEzS25xRkQ5X01GZEg1M0ExNG9lcG1mVDlLXzBWTldzaGUxV0FNRC1CdUpBYjM3TzRfTlJTUWVnNThNeldWLVJhWW96YTVCTW9Kd3hfUy1HM2xIOU1OdVpDUDBFd05IcFFsMHlqUTdhRkcxMWNldkE",
+          "published_at": "2026-11-19T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
       "operational_eligible": false
     },
     {
@@ -417,6 +719,70 @@
       "operational_eligible": false
     },
     {
+      "event_id": "evt_51d2db1925ae9f70",
+      "topic": "relations",
+      "first_seen": "2026-11-10T08:00:00Z",
+      "last_seen": "2026-11-13T08:00:00Z",
+      "headline": "Ada Colau, en la entrevista con Jordi Wild, sobre el papel de Marruecos en la crisis de Ceuta: \"Hay que revisar las relaciones. Quiero pensar que se esté haciendo desde la discreción\"",
+      "classification": "DECLARATION",
+      "verification_status": "DECLARATION_ONLY",
+      "verification_reason": "The record is a declaration and is not treated as an operational fact.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_9b02b8f2e85f3f40",
+          "title": "Dezcallar, exdirector del CNI, advierte que Marruecos volverá a reivindicar Ceuta y Melilla",
+          "title_key": "dezcallar exdirector del cni advierte que marruecos volvera a reivindicar ceuta y melilla",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX1JPYTd4WFVneUwzRTFqVE1xM2s0RFMxVnM2ejVLV2RRT3dYbnJHN0l5bXVkQWxZSHBWejVGOGRHMkNaUThYRHRJVXZWN3N0cURZTDl5TFd3RTFFMXUzaERTbnRQUlg4bjMzVnVzbkV1UFh5RzJveG1acW4zMWpvTC1jcFVfVlFfZWdBNjZ2MFY2N1JJ",
+          "published_at": "2026-11-10T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "DECLARATION",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_f6addf665c8e577d",
+          "title": "Ada Colau, en la entrevista con Jordi Wild, sobre el papel de Marruecos en la crisis de Ceuta: \"Hay que revisar las relaciones. Quiero pensar que se esté haciendo desde la discreción\"",
+          "title_key": "ada colau en la entrevista con jordi wild sobre el papel de marruecos en la crisis de ceuta hay que revisar las relaciones quiero pensar que se este haciendo desde la discrecion",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN1AyMFZZQlY5M1c1UHlvdkl3RXBwMXFlZnByVkI5dFUwTjRVVG5lS2dPblh2X0xGNnV0UzhyZlZndDYzOHVfc0VETmNKS1BZNVJLWlotUGw4NUE5UUdia2FrVHZSSDdSYTZXSnVxZFFsdVNfNi1qckVncmlqRHltdzBGTU9tV1ZBYXJGWUJNT3dDQkxxYkZPQV9KV1FNQ2dJWHVnRVFaRzBmYmc3Nmdz",
+          "published_at": "2026-11-13T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 30,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
       "event_id": "evt_629ffdd77a5c8374",
       "topic": "ceuta",
       "first_seen": "2026-11-13T08:00:00Z",
@@ -453,6 +819,52 @@
           "official": false,
           "weight": 1.0,
           "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_78088d2f62a7fd8b",
+      "topic": "relations",
+      "first_seen": "2026-11-12T08:00:00Z",
+      "last_seen": "2026-11-12T08:00:00Z",
+      "headline": "La reflexión de Santiago Abascal sobre las relaciones entre España y Marruecos: «Es imposible cuando entran...",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_1a54368e89f6f3d5",
+          "title": "La reflexión de Santiago Abascal sobre las relaciones entre España y Marruecos: «Es imposible cuando entran...",
+          "title_key": "la reflexion de santiago abascal sobre las relaciones entre espana y marruecos es imposible cuando entran",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNXc3emlqR0ppT0k0ckJFMDBrdXNIN0hiN2RPR0owdF94MGhyQUtXbDAxLUU3bVJJZGVCZk0wRnBleS0wVDlMaEFlRWkwWVBZSk83MUFmWHpRbzRBelJIXzJSOERjQVBEOXhjZUNZTHhGa001VjU0LVlRQVRaazA1N0dSZV9zbDB3cG81VjNTdDFLSkRQd2ltY3k5SVhCWHA4S2F0NlRsOXRzaXF5TmZ1OFFxTE9Fd3JJckVJU1l5QjN6V1ljY1FRdTFxcEQxajB2OVJqMkRDZFAtQkNadW9Z0gHkAUFVX3lxTE1ldEItd3d6OE5tYUI0MG05Ql9wZVJ0dDg1Wlk4clZiYkRsQkpabHRscWhnVEtoNHQycTNFNU1uYVZpSzdOa2I0b1ZfSnlYeU42S0c1bFBtTlhwei1hc0NvR19EU2d0MTlPYl96SnJlR3hSSnl0Zmt6N2MtOW5fY2dwTExReVpYMjFIY0g2ZzZ6cFBuVWlXYnhEXzhFVGtMWUVQbHpBMkQtUzVPSXg5SG9UZ0FYOFlEdkJtTkZ5ZVRWdFpOVnNVS1NSQU9oenB6RmhrZ1RaZnZ0eGxBaHFPX0FPNkptTQ",
+          "published_at": "2026-11-12T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
@@ -506,144 +918,6 @@
       ],
       "importance": 55,
       "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_df63874000b50c0c",
-      "topic": "melilla",
-      "first_seen": "2026-11-10T08:00:00Z",
-      "last_seen": "2026-11-10T08:00:00Z",
-      "headline": "Problemas para los marroquíes que necesitan trabajar en Melilla",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_4b67297227666b70",
-          "title": "Problemas para los marroquíes que necesitan trabajar en Melilla",
-          "title_key": "problemas para los marroquies que necesitan trabajar en melilla",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUEp3cWpueXEzS2phWEpyRmh3RjV2cmVvbnFUUlZ1OC1GVTA2WjN4X0szNnhCa0xIRy1UQzQ0UERaM3Bkc0FXQ0IxUGt6MExzZWtVdndobHFvVGt1V0xJazluSEhTTGZmZFo5YVMxNlRPSFpSZWNPbEtIck8xZDZYMl94ZjdmWGZtWWwwcndqb1J5SEUzSjlhQlhzRGdyRjZ2Q0p6NmVOMTlhRE52RFdTdmc1Y0J2UlBtSkx30gHPAUFVX3lxTE5xZ2ZJMzhmajRwRXpsZWotdU93ZXBfWnYzN0xKV0VDVmpIWGIyREozYks0SG9hZ2xfTG5va3dHMEhWaWw3Y21JbTFqNlgyZmJRN0NrX0thR1N0cXBEUEtQUjNpbDFmWURmajgyNVRCZUZhckZwd1oyTnZwVHdGN3MyRFh6ZEhJVGs3ZkdMUmRZd1ZkNklHU0xaeDBmSkFrUDVfeDRjSGlzMVpadXgta3ZiTFpuM2FjVGVOanlHWS1VbWhiZmMyRjB5T3BwV2pqVQ",
-          "published_at": "2026-11-10T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_d4889e6fc2d53ddc",
-      "topic": "melilla",
-      "first_seen": "2026-11-09T08:00:00Z",
-      "last_seen": "2026-11-09T08:00:00Z",
-      "headline": "¿Qué territorios reclama Marruecos y por qué?",
-      "classification": "ANALYSIS",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_94489956ce8e505a",
-          "title": "¿Qué territorios reclama Marruecos y por qué?",
-          "title_key": "que territorios reclama marruecos y por que",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEcFk0Z0VKTXZRcXlxSmFsWmJrak8zT252MnZvU1daZGtQQWFmTmdod3l6R2E2SmxNRWJFUjRWaVVIRVFPc29MVkNuenZ0VTU1am1VUG53VVZEVXFfMG4zM01B",
-          "published_at": "2026-11-09T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "ANALYSIS",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 17,
-      "operational_impact": "CONTEXT",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_a0b23dd320db0835",
-      "topic": "melilla",
-      "first_seen": "2026-11-09T08:00:00Z",
-      "last_seen": "2026-11-09T08:00:00Z",
-      "headline": "Cuca Gamarra promete que un Gobierno del PP asumirá el control de las fronteras sin delegarlo en Marruecos -",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_33b95be755ef84c5",
-          "title": "Cuca Gamarra promete que un Gobierno del PP asumirá el control de las fronteras sin delegarlo en Marruecos -",
-          "title_key": "cuca gamarra promete que un gobierno del pp asumira el control de las fronteras sin delegarlo en marruecos",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSHlJWTlfeHowRHB0V0RJQ3Y4QmYwcl9BRmlxZHdpOEI4V3hBMVg3WFRwUk9MaE05TTdDTVQ2X2hDZGN6X2RIbUNZaTRCRjdmUDl4SFVpRXI4Yzl4S3d6SG9uRnl6QzZuTG5IZVkxSFoyUms3S2NMVm10dl83X3hXMWhMaUVBRjNKMTV3MjRCcVBGY2ltWXl6c0JRMEoxVDFUUmVNX1d5MncxYTB5ZWNlaUZuOFFEeVJRQno4dDhZWDRyS3pFdEFpdXZiUUZUTGvSAdQBQVVfeXFMUHVxLXA4QkhSVlo0cm9NRmROd3htaFpYR01ybTRTTGcyVmZDeDN5a01NSFRNWVBYdVQzLUlJWjFZSWoxY29YdWk2WFdFX3NFbXhvcGZvaFpVYkdFNHFSNFNJU1JrVHJ3SVBZR2FBWXFFcWl1ZFBuY2hRaTV4THN2bGU4a0VHeGpsSXpLUGstTGN1N2trUWdKU0sxeURsZWZiS3poeFZqQVRGNzltRzZNVW1nb3pwSGR6cVlaejhCXzlFVVRubF84d3VQQzF2b3JPVVpaYkQ",
-          "published_at": "2026-11-09T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
       "operational_eligible": false
     },
     {
@@ -711,14 +985,14 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_206a79f954e6d249",
-      "topic": "melilla",
-      "first_seen": "2026-11-08T08:00:00Z",
-      "last_seen": "2026-11-08T08:00:00Z",
-      "headline": "General Ballesteros, exjefe de Seguridad Nacional: \"Marruecos tiene una estrategia híbrida para Ceuta y Melilla y se está rearmando hasta los dientes\"",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "event_id": "evt_3c0182e275d0ad4e",
+      "topic": "relations",
+      "first_seen": "2026-11-06T08:00:00Z",
+      "last_seen": "2026-11-06T08:00:00Z",
+      "headline": "El nuevo director general de Vivas investigó la amenaza híbrida de Marruecos sobre Ceuta en un proyecto de tesis doctoral",
+      "classification": "DECLARATION",
+      "verification_status": "DECLARATION_ONLY",
+      "verification_reason": "The record is a declaration and is not treated as an operational fact.",
       "sources": [
         {
           "source_id": "unknown",
@@ -734,11 +1008,11 @@
       ],
       "articles": [
         {
-          "article_id": "art_3a5d442a886063d0",
-          "title": "General Ballesteros, exjefe de Seguridad Nacional: \"Marruecos tiene una estrategia híbrida para Ceuta y Melilla y se está rearmando hasta los dientes\"",
-          "title_key": "general ballesteros exjefe de seguridad nacional marruecos tiene una estrategia hibrida para ceuta y melilla y se esta rearmando hasta los dientes",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZU1PMnpCNWdSYldQclM2UjVYaXc5R1VmTE1FYURvUDk4a0pGQW1ZazBjaXF1cFh2OGM3MHlxQ19lNFhVZXRZd0EwWV9TQnIxMGpfaUhaR1NtU3RxT1VsdEFoM1JsY2hZd3lzT1huSi1mS0RaaFBNLVQyYWxTM1pOSTRWUERWd245UEgyQW1ZZF8tMHBVc25WWTFZaVhGOVBlV1ZFN1M4eHBjNGVMSnVTWjlNU2U",
-          "published_at": "2026-11-08T08:00:00Z",
+          "article_id": "art_8d73fb38c4ecb6bd",
+          "title": "El nuevo director general de Vivas investigó la amenaza híbrida de Marruecos sobre Ceuta en un proyecto de tesis doctoral",
+          "title_key": "el nuevo director general de vivas investigo la amenaza hibrida de marruecos sobre ceuta en un proyecto de tesis doctoral",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNam9xMV9ieThFb0ZNX1M3Q0Y5U2JiSnhWQVZjU2ZHQl80aEZRVTdLQ1hmOWtEMWxSNXJzcHQwWEVBNkoySWg3dFo5aEZzenJENDVXMkpab3o2VzlRTWx1STMwUkRFUlM4MmF4TDZmUVYwV0FPMFNqMHBqVGtNbHdLREVqVjBjWnQ0a1pzaDZYMFYzaXNXTy1OVFYxajFuNFRkbGUtV0pSNmR0bFJyWWpTVVJucmNNX3hEWDhvTjlwLV9BRktWMWk3a0RzRWpuV2RwODlKYjVTdXU2aUNQ",
+          "published_at": "2026-11-06T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -746,14 +1020,14 @@
           "tier": 1,
           "official": false,
           "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
+          "topic": "relations",
+          "classification": "DECLARATION",
           "signal": "",
           "description": ""
         }
       ],
-      "importance": 4,
-      "operational_impact": "NONE",
+      "importance": 30,
+      "operational_impact": "POTENTIAL",
       "operational_eligible": false
     },
     {
@@ -849,6 +1123,52 @@
       "operational_eligible": false
     },
     {
+      "event_id": "evt_90f2570866f07658",
+      "topic": "relations",
+      "first_seen": "2026-11-04T08:00:00Z",
+      "last_seen": "2026-11-04T08:00:00Z",
+      "headline": "Feijóo apuesta por mantener «la mejor relación posible» con Marruecos y asegura que ambos países pueden trabajar juntos",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_3e5ff3ee48d23fc1",
+          "title": "Feijóo apuesta por mantener «la mejor relación posible» con Marruecos y asegura que ambos países pueden trabajar juntos",
+          "title_key": "feijoo apuesta por mantener la mejor relacion posible con marruecos y asegura que ambos paises pueden trabajar juntos",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeGlZZFYteTdUTGh3b212ajgzcWcyUzJaWXhZWDBMT05yckRtVTgtU0UwUHBkQk01YkFuT0xhak5qSElteFB0YnpnRW51SzgxR05QUXdaUVdWd0Y5WE1zLWFwV2ptMjBlV2I4d180cDJRbk1sLU5oSVIzU29PSmt0cUFZUlQ2UGNROWt0Q0hYZDEwWWE4MlhlSHZxTDF0RF90RGVOZkdfb2gtTlM5NHFNLUdULTVKRDdkWWJSWkdMcjFRc0ZYaW02bkVYM1RDcGdIdndEaENwVQ",
+          "published_at": "2026-11-04T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
       "event_id": "evt_97ce7746ec6d8683",
       "topic": "traffic",
       "first_seen": "2026-11-04T08:00:00Z",
@@ -895,14 +1215,14 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_3d10a2e1386c62ee",
-      "topic": "melilla",
-      "first_seen": "2026-11-02T08:00:00Z",
-      "last_seen": "2026-11-02T08:00:00Z",
-      "headline": "Marruecos anuncia la modernización del paso fronterizo de Beni Enzar con Melilla",
-      "classification": "DECLARATION",
-      "verification_status": "DECLARATION_ONLY",
-      "verification_reason": "The record is a declaration and is not treated as an operational fact.",
+      "event_id": "evt_3efdd5ddeedfba7f",
+      "topic": "relations",
+      "first_seen": "2026-11-01T07:00:00Z",
+      "last_seen": "2026-11-01T07:00:00Z",
+      "headline": "Las relaciones entre España y Marruecos en la frontera las controla Rabat: \"Ellos deciden si aceptan a los suyos o no\"",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
       "sources": [
         {
           "source_id": "unknown",
@@ -918,11 +1238,11 @@
       ],
       "articles": [
         {
-          "article_id": "art_ab02709654c6692e",
-          "title": "Marruecos anuncia la modernización del paso fronterizo de Beni Enzar con Melilla",
-          "title_key": "marruecos anuncia la modernizacion del paso fronterizo de beni enzar con melilla",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ1VIOEIwMGhqQ2ZWN085VV9pRFNJZ0tEM1MyZHYwcDhpaVpoelVWb09icGRyV2RTdFBTTFNsekF6Z0NZM1NUSzNyQjVrcEZOa2JzTTJYbDVYVjljNzNzSHFrU1FzMG5PWXRMdDNpYVdZVnhEV0JQdUIyNTNHczZQZnU5SFBFczUwYnFrOTY0cWtDcjdVMWpZTWI1Nl8wZFhYSU11TzdB0gGrAUFVX3lxTFBHR0pfNkhJc1QzaGRXeFNXeEt2aVloOVVvN0RpV3F6OFIyTzZ4LUxWNTZpYU93ZHZPcDEtRW1ONFJSaVVkMDBramk1QXhNeGltUDdkMnJJb3ZUSUx2bXBteklYa3dhUVNodzFsMVQzQVFfQjh1aUhUV1AwcjRrZUdaeG43Ti12U2JsWDA3SmFyXzhveTAySjFQVUFmYUZwdHRKUDUyNjZ5TjBrVQ",
-          "published_at": "2026-11-02T08:00:00Z",
+          "article_id": "art_ad3ec494562e7597",
+          "title": "Las relaciones entre España y Marruecos en la frontera las controla Rabat: \"Ellos deciden si aceptan a los suyos o no\"",
+          "title_key": "las relaciones entre espana y marruecos en la frontera las controla rabat ellos deciden si aceptan a los suyos o no",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUW9YNks0V19rLU9JQzVybnQ3M0U5RUdGN3BRSGpwZFB3dlhLaWp3SnJRZWpONUtZQWRkYVZaeFh1WnhNUXU2NTV2X3RvOUE0dXRqTFhfdE42SGI0bXVVU1NoZTlIdFVvbEVmb2tUMUhfcUZhLW9OYm5NLVl0SHdLTUN2ZnNDR1NRQXZzeHlEY1A5bXp5Sk9uNnlibmhLTVN1Sl9lNjQwMlozaXpDTXp1VmMweW44SjBubXh5aDIxWmQ5UWtDVy1PUXBad0NWQ19jQjhTSkk5bXBQVzFsOUg2REVPdmtxMUd4anpxTEwxOE_SAfYBQVVfeXFMTUgyRm0xXzZLemk3RlRqeUlzTWFoeXQyOE03QzlkVUNoREY5bTd4dWw0RmsxQVcxbEJSSmJTdm5RMDRZWi1raklHMFg4QkxHeWNUVm9BaHRrbFNFWFF6enJvdGZ3ZUFXUTFXUGdTTk1VaHlmOFc2SnJTUmhOR0dPQnRtNUR5cnpOeWx4WF9RN0VuTWRJVlQxajVzQVVxMVpHVFl4TlJleHFraV9LaU5wbklLOHFoYWFhVThIamYtVVhWbjh5UTNBTF9XUWpJdzlvZDVLVUhyU0NwdWRUTVcxU2l5RG1EckNJZkNSNXFJQ3pIR3BLWUln",
+          "published_at": "2026-11-01T07:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -930,14 +1250,14 @@
           "tier": 1,
           "official": false,
           "weight": 1.0,
-          "topic": "melilla",
-          "classification": "DECLARATION",
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
         }
       ],
-      "importance": 30,
-      "operational_impact": "POTENTIAL",
+      "importance": 4,
+      "operational_impact": "NONE",
       "operational_eligible": false
     },
     {
@@ -1023,195 +1343,11 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_200ddfcdd3df29a2",
-      "topic": "ceuta",
-      "first_seen": "2026-10-28T07:00:00Z",
-      "last_seen": "2026-10-28T07:00:00Z",
-      "headline": "Spain: Judge orders release of Ceuta intelligence files as first deportations begin",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_509035d6252b20e6",
-          "title": "Spain: Judge orders release of Ceuta intelligence files as first deportations begin",
-          "title_key": "spain judge orders release of ceuta intelligence files as first deportations begin",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM2c4SHQ0TUF3dlFyM0pYLTNkRnNNX1hIZTFYa2lMbUZoVjUxcGFqUTNTOHV4NmhyZTUwaXhqcEwwdmY3cDU1cGdQcXJObUNVS0ZEWTY2RjhmN2NKRlBoVnhzMmhwMXNET3lZRnZaeFdULVowWWdlS3FyY2lzc2NPeG9nR1ZzOE5fZXYybFBQM1dBSXI1eEl5bk9sc2FqUHR1aTRtLXJ5a1RweTMxYVRmZnZ2Mkt2TkpZTmZxU0kwLXdQN2M",
-          "published_at": "2026-10-28T07:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_6d4a60611ada5be4",
-      "topic": "ceuta",
-      "first_seen": "2026-10-22T07:00:00Z",
-      "last_seen": "2026-10-22T07:00:00Z",
-      "headline": "Juan Jesús Vivas denuncia que \"la frontera sigue estando controlada por Marruecos\" tres meses después de la crisis",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_2ff3fa3eeeead5d0",
-          "title": "Juan Jesús Vivas denuncia que \"la frontera sigue estando controlada por Marruecos\" tres meses después de la crisis",
-          "title_key": "juan jesus vivas denuncia que la frontera sigue estando controlada por marruecos tres meses despues de la crisis",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSGd0MFk5aU5YZnBTSXJXdUkzSTdLS1ktbDZXQlJSNkl4Rm9ZZ3JGMHo3b1JMTWYyaEkzMDIxaGx0RE5CcVpaU0lCM3FmMlBmREdXa3Z2akloX0ZUVjlWS1NobVZZVVd2TVcxQ2VqVTVQVGJUSkxSRFlOMVZ5a3dNaFoxYktuOFMxa0NxbFpkTUtmeWI1eko3TWFab05MZFlyWVMwdXZncEU0cGJ2eENVLXcwQ1QxbVczQnlhZEFHcUhFOWc5c043d0VYLTNmS2pERWdVRVZGVnRxS3lrUEQzc0tpb0F4amduSGJVdW8zelJCa2xR0gH0AUFVX3lxTE1hVjBtY2dJcmtYYk9sN0VJZWxOem9XZkp2SGxFMWNMeHduLTREM0xTQWV0R1dWU09GQVRKekN1MjQ5ZWVZZzAtdXJlTDgtNUVMS3Y5eFVMTW5mZ1ZkZ1RhZWZWOVRad3BzazAtLXNELVFMajZaSDhjN05DWExOOXA1aTNDTjk4QUVJX1o0VVZLSFpDODBONi1xeVF4YTVwZjZUcW5CUUhSa1ZYZzRGRmFDMWJack9uTFlkbGVtNk94djduOWhaanRQUF9ud2ZCOXB1RU5lQjdvQnN5cklMWmxWSVhHOUZYeWQ0c1lBZWc0N3JNU08",
-          "published_at": "2026-10-22T07:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_d77561deb4861f8b",
-      "topic": "melilla",
-      "first_seen": "2026-10-22T07:00:00Z",
-      "last_seen": "2026-10-22T07:00:00Z",
-      "headline": "La frontera de Ceuta y Melilla en Google Maps lleva años siendo una línea de puntos. Ahora Bruselas decidirá si incumple la DSA",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_e1d64d5ac43f7d0e",
-          "title": "La frontera de Ceuta y Melilla en Google Maps lleva años siendo una línea de puntos. Ahora Bruselas decidirá si incumple la DSA",
-          "title_key": "la frontera de ceuta y melilla en google maps lleva anos siendo una linea de puntos ahora bruselas decidira si incumple la dsa",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYkl5X2dRSE5ET3d6VXFzLWw2TnRvR1V5aWdsYXB1X21BYWluY0RKZk9rRXVfNjdQaXR6Skl6ak4zYXU5OWhFeXZUejc0STdHWVhKUWRReEhzNzlEeTlMUmhYRm02eHcyU2oxbFp3X1VITXVudW9vX2pQdWpNeDhReHpoMG9MM2xKbWxuTUUydmF4bXVFelNDaTJ4aTA2VXF3TXlTYjQ4Zi0zYXNFbXpvQUV5MVlFekh3U2FLaE5JcEhZOGllUzlwRkQxN2XSAdIBQVVfeXFMTzZDSXYtaEdrYjNIX0tucHdNdjRDb2dGcW1WczVKcDF1UFhlSHdMd2lEMy1WaGNCRXBjclJyVGE4ak1ZZEFCNWs2cWZRWjZrQ2xXVC11U2J3QVcyT1ZNQ1Z5RFFaWG1oODlYLTZHai1QOHVyYmdhRzE1NlMwSmRaWE8wd3VSbjdjVURpMlZrcGk1eXIySFR6S3MwQUFSaUZLMXB1TkVpV2lRdEVmYk1DdnJzSlp4LUdndUZYS0NySVU0YlZSSjFTNDVBZzYxdHdBODV3",
-          "published_at": "2026-10-22T07:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_9abf4121850677f2",
-      "topic": "ceuta",
-      "first_seen": "2026-10-22T07:00:00Z",
-      "last_seen": "2026-10-22T07:00:00Z",
-      "headline": "Italy and Spain lift border controls after months of tension over Ceuta",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_5a3401a00186834b",
-          "title": "Italy and Spain lift border controls after months of tension over Ceuta",
-          "title_key": "italy and spain lift border controls after months of tension over ceuta",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWFZ1Nl9kX3hyLXl5R3dXa1JZUzVYWk0xdXdRNlJuX1ZxQ3FtWlp1T09UMWFZaWppMFdRQlFfclRRRndqREoxS1NiSlEyYmtCcFZFSFJvc2dhS2NRaFB1T21KSUYxcVZuX0hndmlKc0QwWkpMMWNweXR2TTJiUnFTUzBWNHNNLWtZXzZpUUh4OUs0emRiaHVmUDBrdEY1RnJZWEY3dFhhMVlkeHY1YWV0X1g4c9IBuAFBVV95cUxNV29nN1RSYkFpNFpEN2dGZmswdnV4ZzVSOTB3YXdqcmttRHJ6cU5HWnJlYVVIcnc4YmRUVi1zbktFWXVvVFZqSE5BZno2aUFqY1VmejVvdVBUNExTajJSbGpaN2w2cjBMMEtjZFhYZFEtZFk1SldJaGpZdUVtZVJscV9aVHZDazBFTE5oWWJuNkxEZ2RqMmxjbGxtRjlGNmF0TEFkTnJzakQ0QllaQ3l0OU5pV2E1eHgy",
-          "published_at": "2026-10-22T07:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_4db9f96a54bd7de5",
+      "event_id": "evt_0c00fb7ede67f954",
       "topic": "relations",
-      "first_seen": "2026-10-19T07:00:00Z",
-      "last_seen": "2026-10-19T07:00:00Z",
-      "headline": "Felipe VI’s visit to Ceuta and Melilla continues to draw criticism in Morocco",
+      "first_seen": "2026-10-23T07:00:00Z",
+      "last_seen": "2026-10-24T07:00:00Z",
+      "headline": "La crisis de Ceuta pone a prueba el comercio y el valor estratégico del español en las relaciones con Marruecos",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -1230,57 +1366,11 @@
       ],
       "articles": [
         {
-          "article_id": "art_8c4be9e1b6437767",
-          "title": "Felipe VI’s visit to Ceuta and Melilla continues to draw criticism in Morocco",
-          "title_key": "felipe vi s visit to ceuta and melilla continues to draw criticism in morocco",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVEswRFlIb1BoQU9OX3BEaW9USWdQZllORDl3MmRzZkxyLWxnUUdrNjBFeW1VdHRKekptQkJoenA3dThwbG1XazlIaWliTDB1bWVTWTNUZThFRHVQaDdRS2RPUndKbFFqUkRkcTRjYURxN0NuWURLb2NqMmZTUWdLQUZTRnA5U0F3X2dDNQ",
-          "published_at": "2026-10-19T07:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_6a9fe1fe3dacddee",
-      "topic": "relations",
-      "first_seen": "2026-10-15T07:00:00Z",
-      "last_seen": "2026-10-16T07:00:00Z",
-      "headline": "Sánchez reaffirms Spain’s commitment to good relations with Morocco after King’s visit to Ceuta, Melilla - HESPRESS English - Morocco News",
-      "classification": "DECLARATION",
-      "verification_status": "DECLARATION_ONLY",
-      "verification_reason": "The record is a declaration and is not treated as an operational fact.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_f83115b8f662a70e",
-          "title": "Sánchez reaffirms Spain’s commitment to good relations with Morocco after King’s visit to Ceuta, Melilla - HESPRESS English - Morocco News",
-          "title_key": "sanchez reaffirms spain s commitment to good relations with morocco after king s visit to ceuta melilla hespress english morocco news",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTEFJWGo2SEpFZUktZ2pRZVcwbk40eGJYUGZJQ0huTi1DMkRlMVNQeTQ0elkxYUoydm83NXY2eDNabERrWGhtdlBwNzlWdVI3a1IzVnFBMC1DcU03QXVMWlVudElVcVlGVURmVFpoS21SSjVvV1lGbEo0eWNMR0p4UnlJLXFSYWNpcHZmcUhtbEhOQ3I0Szd5UXYxWlVFSFJqaU5SSW5BS3JWRk9iTzVrakxCOTVaMnFadUZpVENURFFjSVlfWElISWtCZEczNTU3MEVV",
-          "published_at": "2026-10-15T07:00:00Z",
+          "article_id": "art_578b172542d11d94",
+          "title": "Marruecos vuelve a la carga con Ceuta y Melilla y lanza un aviso a España: \"Nuestra soberanía no es negociable\"",
+          "title_key": "marruecos vuelve a la carga con ceuta y melilla y lanza un aviso a espana nuestra soberania no es negociable",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQXzhUSXN0LWZKQ29fRUVFOFZJLVBtT281RTNoSTd3NEFxY1dRMVAtRmlqNWVKZUhZaDdjaVdfMFJsSC1Xck1lVWZBS2xtSjJyVnd1Q3V5UXRZZ29mby1DQzVQeXVudGhxc0tJd2kxd3NsLUhhZE82UWJtLW1IaHROanFTTGNfUFh1TUtRVTg3Yng2aUgzVVNrUHQ3ZkcyZWNGRFcwV1Npc215RmdmY2dHb2Z2dWktY0J0cjRuS1RrYkZldndySnA0WVlvQUtwNFh2cTZ6cFdMM3NQekxsaEJSSC11Q0d5cFXSAfsBQVVfeXFMUE9yLXJKMXNOcDY0NFJVNXBLZkpsVkI0ckprNWpuZGk3VXplOGRieWF3SHRhcDZxcnVUbFJhQUNwd1JPQktzTTFxR2tWUUQ4TVpuMjRHSW5LS01YbDVQTDZCUE5yODI2a3c3bTBsazZIemdHczJQT0YtNTc0RUphZWVTdGhfbnpZSGRCWFk3YVVHRHVNY192U2wxcDVTa1B3WmM1OF9WUm1ld3lQQWNFU002RWpjd0RZT0JMdkVYMnhhRlNqajd6WWtYcDRtOEMwU3pVM0ktcXZ0WVozM3J1eUd1Z215QlFkMHg5ZURSYzlTZjVwSTRnQThqUUE",
+          "published_at": "2026-10-23T07:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -1294,121 +1384,11 @@
           "description": ""
         },
         {
-          "article_id": "art_a6726b4bb660a19d",
-          "title": "After Felipe VI’s visit to Ceuta and Melilla, Sánchez insists on constructive relations with Morocco",
-          "title_key": "after felipe vi s visit to ceuta and melilla sanchez insists on constructive relations with morocco",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcHZNbWZJYW9tdk0taGdaRTZKZFlNUTg3ZTZSTFdfSVJ4SElFZGhPX1FhV2ZRODRzeENWc0V5WVdWZzctOU5HWF96dUlkdV9BbUVFMHNYTDZheGJqWjFyWHdKRmwyRnVmckFFTEwzeW1tazhpWWowX3BqcDNIdE9wOG90TjZGWC1kZ1E",
-          "published_at": "2026-10-15T07:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_8ffe34e0805265c1",
-          "title": "Poll: 58% of Spaniards Say Ceuta, Melilla Tensions Could Trigger Morocco-Spain War",
-          "title_key": "poll 58 of spaniards say ceuta melilla tensions could trigger morocco spain war",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR2ZlYU41VUthNnczZVl3LTlZcVd6SEM3ZzRjQXNxcWVHUlBJQzBOZ0lXeFYzcW1pMGsyeFNMWG4wSWZwYVloY2VESjVKSTRvVVFmMGlka0hmdnp6QVFHRHBJWFN3OXlnNmxQQUJTQlB1cHRzMFhlQTNJUzZmV2pXbTE4YVFzVGp4WDFjS1FoamN1aHZmZDhkbjZTNTF1MXFZN3QyRGtpbXJIUkFSTmxQWFhHVEl1dFVVNHBjeEk0OGdMU0tZcVc4",
-          "published_at": "2026-10-16T07:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "DECLARATION",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 30,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_6487a922613f9d33",
-      "topic": "ceuta",
-      "first_seen": "2026-10-16T07:00:00Z",
-      "last_seen": "2026-10-16T07:00:00Z",
-      "headline": "Is the Ceuta crisis a Moroccan problem, or a European one?",
-      "classification": "ANALYSIS",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_dcd15350ff20fabd",
-          "title": "Is the Ceuta crisis a Moroccan problem, or a European one?",
-          "title_key": "is the ceuta crisis a moroccan problem or a european one",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObnpZOTVkRjY2WDlVYTR2YjZORGwtSE1Ldmx5TWt2YjJiWmozOU1McUdGeTRvZXhOZmVhVGk5QkJhUUttTVo2OXJUZ2hkRDZQdThyY2NvUEh5dklVQ1IxdTZXNWpweXBEMkQzYUhObHl1ZlpRVVpYbzhnbnlnTzR1ZWVQQ2tuaHB1LTlOT2NtTzJTZw",
-          "published_at": "2026-10-16T07:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "ANALYSIS",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 17,
-      "operational_impact": "CONTEXT",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_e13ed10c3c0b0b1e",
-      "topic": "relations",
-      "first_seen": "2026-10-15T07:00:00Z",
-      "last_seen": "2026-10-15T07:00:00Z",
-      "headline": "Las tradicionalmente complicadas relaciones España-Marruecos",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_a40c23433ca0419d",
-          "title": "Las tradicionalmente complicadas relaciones España-Marruecos",
-          "title_key": "las tradicionalmente complicadas relaciones espana marruecos",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcklPSXd0T3dSaW1ZaXFHN3BKdC1LNEZmenVFcS1ZVUJfeklWODV5dGw4eV9RMDEzc19yU3BIN05IeGx5UjJTSDBOQjZjUTlMNlpRVS16Skw1UlBJdHdfeHFLRUdvZS1iSF9lU3F1NVc3bkxOdUxMYmV5QUJUN2tjbWR5WEQ2cWhfRXBsUGQtaGtkVF9oT0JTRERUOVlYYXluajJieXNoOEg",
-          "published_at": "2026-10-15T07:00:00Z",
+          "article_id": "art_987c1cbad2822e66",
+          "title": "La crisis de Ceuta pone a prueba el comercio y el valor estratégico del español en las relaciones con Marruecos",
+          "title_key": "la crisis de ceuta pone a prueba el comercio y el valor estrategico del espanol en las relaciones con marruecos",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXhEM3dnNERicWVBeDUwX015Tm9nSFlKSXlNc3pPRk5pZ0dzenZDMXJfcnJieWdHRUFPcUxlSFlWU2Q0ZV9yUFM5OW5QeElIUzlxZE5xNVdMZUMzMXFHOHVPQVlkUWx4bXR1ZV9YY3pnajZLNlFQV3h5MTFLb2hGNHJBSzVfTTdQc2tjSWlsU3BEREpTb09fMi04UUU1YzVkMGNMVGxFdlJobnlhc2NtblFTcVJtMHUxWlE",
+          "published_at": "2026-10-24T07:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -1424,98 +1404,6 @@
       ],
       "importance": 4,
       "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_a19da3dd24d9a5ca",
-      "topic": "ceuta",
-      "first_seen": "2026-10-15T07:00:00Z",
-      "last_seen": "2026-10-15T07:00:00Z",
-      "headline": "Ceuta and the Politics of Not Naming",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_103abdc13c31fd08",
-          "title": "Ceuta and the Politics of Not Naming",
-          "title_key": "ceuta and the politics of not naming",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdlJxUTNmX0hRMHRqLXdtSTFsbWlsVVNGX2hBWnFBQ3FVYXVNbkt1ekc1bTVnTWUta1FRb3UtWXcxdDJPemFnZnQxT3FqN2FnR3dTQ25aX0pyT1dtYmZ6NUxmZDZvb1htN0hzQnJUbXdnZnJGRno4YWxuVEZvUWtHU3lITQ",
-          "published_at": "2026-10-15T07:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_07f8ed82b227c16d",
-      "topic": "melilla",
-      "first_seen": "2026-10-14T07:00:00Z",
-      "last_seen": "2026-10-14T07:00:00Z",
-      "headline": "El Rey, en Melilla: “Estamos preparados para defender nuestros valores y libertades”",
-      "classification": "FACT",
-      "verification_status": "SINGLE_SOURCE",
-      "verification_reason": "Supported by one usable source; independent corroboration is pending.",
-      "sources": [
-        {
-          "source_id": "elpais",
-          "source_name": "El País",
-          "source_domain": "elpais.com",
-          "tier": 3,
-          "official": false,
-          "weight": 3.0
-        }
-      ],
-      "source_ids": [
-        "elpais"
-      ],
-      "articles": [
-        {
-          "article_id": "art_17bcf525ce2c5efb",
-          "title": "El Rey, en Melilla: “Estamos preparados para defender nuestros valores y libertades”",
-          "title_key": "el rey en melilla estamos preparados para defender nuestros valores y libertades",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTE1PWXhraWNEQk1vOFpwMjB0czZlQjZfUVVKclNBQVpWRXhTbUhvSkRWY2ZoN09GNndxNWIyMW90SGZJalhHUHV3OXQ0OGVyNE55Ti1za3ZiVkpZTWhsV1dqenpYVHQ0MDA2bUdTT1FkS2lEbTNCbVQ0M0t0eExUdHR0emdEY09JVlJaNE5PZFdrbi1RYkpvZ25PVnhXZkM1NGRXbmxZSUg5RWRFWW9qcTdJRzd1NnphZ2RnUk15UdIB0wFBVV95cUxPREFaam9HaWFiSDdpLTJMV2NQdE10ck1hbUdrR3BOZ2Y5OXJvVXZCNU1IS0xuM25OeTR1YnhsOU9kLTlGWFpQbnEtdHBhQ2NJZFZ1NzFhcm4xdUJPaXlXbEw5eUVkdHBVOVE5M05rdWVxbVh0T0gtODk3emJ5bUpfQ0ZCMVU1cFhrNkFUam1KTGJfNVdCd3UwellDZ01VbE82ekdiTU1fTS1tcTJVYzI1MTVURktudkxZdi01eTZEWW9DNG9NQnhQMFJpLVRuNkRGcTJZ",
-          "published_at": "2026-10-14T07:00:00Z",
-          "observed_at": "",
-          "source_id": "elpais",
-          "source_name": "El País",
-          "source_domain": "elpais.com",
-          "tier": 3,
-          "official": false,
-          "weight": 3.0,
-          "topic": "melilla",
-          "classification": "FACT",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 43,
-      "operational_impact": "CONTEXT",
       "operational_eligible": false
     }
   ],
@@ -1523,11 +1411,11 @@
     "CONFIRMED_MULTI_SOURCE": 0,
     "CONFIRMED_PRIMARY": 0,
     "CONFLICTING": 0,
-    "DECLARATION_ONLY": 2,
-    "SINGLE_SOURCE": 1,
-    "UNCONFIRMED": 28,
-    "TOTAL": 31
+    "DECLARATION_ONLY": 3,
+    "SINGLE_SOURCE": 0,
+    "UNCONFIRMED": 24,
+    "TOTAL": 27
   },
   "article_count": 36,
-  "event_count": 31
+  "event_count": 27
 }

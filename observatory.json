@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T17:29:58Z",
+  "generated_at": "2026-12-03T07:19:35Z",
   "state": {
     "code": "watch",
     "label_es": "VIGILANCIA",
@@ -26,9 +26,10 @@
       }
     },
     "confidence": "BAJA",
-    "confidence_explanation_es": "Confianza baja porque necesitan actualización o revisión: Diario del Estrecho. El estado operativo se mantiene separado de la frescura de esas fuentes.",
+    "confidence_explanation_es": "Confianza baja porque necesitan actualización o revisión: Sismicidad USGS, Actualidad y geopolítica. El estado operativo se mantiene separado de la frescura de esas fuentes.",
     "sources_pending": [
-      "Diario del Estrecho"
+      "Sismicidad USGS",
+      "Actualidad y geopolítica"
     ],
     "alert_level": {
       "code": "informational",
@@ -37,7 +38,7 @@
     }
   },
   "metrics": {
-    "news_24h": 8,
+    "news_24h": 1,
     "news_sources": 28,
     "seismic_24h": 0,
     "seismic_7d": 0,
@@ -47,67 +48,57 @@
     "ope_passengers_day": 59877,
     "ope_vehicles_day": 15464,
     "ope_rotations_day": 179,
-    "diary_date": "2026-11-30",
-    "diary_source_count": 1
+    "diary_date": "2026-12-03",
+    "diary_source_count": 3
   },
-  "anomalies": [
-    {
-      "key": "news-volume",
-      "level": "info",
-      "title_es": "Volumen informativo superior al patrón reciente",
-      "detail_es": "Se detectan 8 referencias en 24 h frente a una mediana reciente de 1. Es una señal de atención, no una prueba de crisis."
-    }
-  ],
+  "anomalies": [],
   "changes": {
     "state_changed": false,
     "previous_state_code": "watch",
     "layer_changes": []
   },
   "since_yesterday": {
-    "reference_date": "2026-12-01",
-    "summary_es": "El nivel general se mantiene en VIGILANCIA. El monitor recoge 3 referencias menos en la ventana de 24 horas."
+    "reference_date": "2026-12-02",
+    "summary_es": "El nivel general se mantiene en VIGILANCIA. El monitor recoge 7 referencias menos en la ventana de 24 horas."
   },
   "health": {
-    "overall": "DEGRADED",
-    "generated_at": "2026-12-02T17:29:58Z"
+    "overall": "STALE",
+    "generated_at": "2026-12-03T07:19:35Z"
   },
   "latest_diary": {
-    "date": "2026-11-30",
+    "date": "2026-12-03",
     "headline": "Ceuta y Melilla: qué aportan los titulares y qué falta comprobar",
-    "summary": "Selección automática de 1 referencias de 1 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
-    "published_at": "2026-11-30T20:11+01:00",
-    "updated_at": "2026-11-30T20:11+01:00",
-    "source_count": 1,
+    "summary": "Selección automática de 3 referencias de 2 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
+    "published_at": "2026-12-03T08:19+01:00",
+    "updated_at": "2026-12-03T08:19+01:00",
+    "source_count": 3,
     "indexable": false,
     "edition_label": "Cuaderno de las dos orillas",
     "edition_slug": "shores",
-    "fingerprint": "b7c783144db1c9231d4a",
+    "fingerprint": "cfa1a1671e6b525880cc",
     "editor_engine": "rules",
-    "editor_assistant_status": "insufficient-sources",
-    "assistant_status": "insufficient-sources",
+    "editor_assistant_status": "gemini-validation-es",
+    "assistant_status": "gemini-validation-es",
     "validator_version": 2,
-    "factual_packet_hash": "d93b77958dcc7bfe443db82740a3c56da3a7acc47ffcf5a6601d29bce63d36d1",
+    "factual_packet_hash": "adafe07a3db7a8348659a2b311ad062a47782cff5419c0f6edaf1d7672f24d1d",
     "event_ids": [
-      "evt_3d10a2e1386c62ee",
-      "evt_6a9fe1fe3dacddee",
-      "evt_07f8ed82b227c16d"
+      "evt_00ea67ee6e95417d"
     ],
     "source_ids": [
-      "elpais",
       "unknown"
     ],
-    "timestamp": "2026-11-30T19:11:55.055442+00:00",
+    "timestamp": "2026-12-03T07:19:34.426029+00:00",
     "fallback_used": true,
     "verification_summary": {
       "CONFIRMED_MULTI_SOURCE": 0,
       "CONFIRMED_PRIMARY": 0,
       "CONFLICTING": 0,
-      "DECLARATION_ONLY": 2,
-      "SINGLE_SOURCE": 1,
-      "UNCONFIRMED": 28,
-      "TOTAL": 31
+      "DECLARATION_ONLY": 1,
+      "SINGLE_SOURCE": 0,
+      "UNCONFIRMED": 13,
+      "TOTAL": 14
     },
-    "date_label": "2026-11-30",
+    "date_label": "2026-12-03",
     "slug": "actual.html"
   },
   "latest_ope": {

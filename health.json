@@ -1,24 +1,24 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T17:29:58Z",
-  "overall": "DEGRADED",
+  "generated_at": "2026-12-03T07:19:35Z",
+  "overall": "STALE",
   "components": [
     {
       "name": "Sismicidad USGS",
-      "state": "fresh",
-      "label_es": "ACTUALIZADO",
+      "state": "stale",
+      "label_es": "DESACTUALIZADO",
       "checked_at": "2026-12-02T17:29:41Z",
-      "age_minutes": 0,
+      "age_minutes": 829,
       "source": "USGS Earthquake Catalog",
       "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-02T17%3A29%3A41Z&endtime=2026-12-02T17%3A29%3A41Z&minlatitude=34.0&maxlatitude=38.0&minlongitude=-8.0&maxlongitude=-1.5&minmagnitude=1.0&orderby=time&limit=20000",
       "note_es": "Catálogo sísmico regional; no es una herramienta de predicción."
     },
     {
       "name": "Actualidad y geopolítica",
-      "state": "fresh",
-      "label_es": "ACTUALIZADO",
+      "state": "stale",
+      "label_es": "DESACTUALIZADO",
       "checked_at": "2026-12-02T17:29:52.083994+00:00",
-      "age_minutes": 0,
+      "age_minutes": 829,
       "source": "Monitor editorial de fuentes públicas",
       "url": "fuentes.html",
       "note_es": "Los titulares se usan como señales y requieren atribución."
@@ -28,7 +28,7 @@
       "state": "historical",
       "label_es": "TEMPORADA FINALIZADA",
       "checked_at": "2026-12-02T17:29:51Z",
-      "age_minutes": 0,
+      "age_minutes": 829,
       "source": "Secretaría General de Protección Civil y Emergencias",
       "url": "https://www.proteccioncivil.es/documents/20121/0/20260815_InformeOPE.pdf",
       "note_es": "Temporada finalizada · últimos datos oficiales archivados.",
@@ -37,10 +37,10 @@
     },
     {
       "name": "Diario del Estrecho",
-      "state": "aging",
-      "label_es": "REVISAR FRESCURA",
-      "checked_at": "2026-11-30T19:11:00Z",
-      "age_minutes": 2778,
+      "state": "fresh",
+      "label_es": "ACTUALIZADO",
+      "checked_at": "2026-12-03T07:19:00Z",
+      "age_minutes": 0,
       "source": "Gibraltar Watch",
       "url": "diario/actual.html",
       "note_es": "Última edición publicada"
@@ -49,7 +49,7 @@
       "name": "Integridad del sitio",
       "state": "fresh",
       "label_es": "CORRECTA",
-      "checked_at": "2026-12-02T17:29:58Z",
+      "checked_at": "2026-12-03T07:19:35Z",
       "age_minutes": 0,
       "source": "Validador local",
       "note_es": "Todos los archivos críticos están presentes."
@@ -58,20 +58,20 @@
   "source_health": [
     {
       "name": "Sismicidad USGS",
-      "state": "fresh",
-      "label_es": "ACTUALIZADO",
+      "state": "stale",
+      "label_es": "DESACTUALIZADO",
       "checked_at": "2026-12-02T17:29:41Z",
-      "age_minutes": 0,
+      "age_minutes": 829,
       "source": "USGS Earthquake Catalog",
       "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-02T17%3A29%3A41Z&endtime=2026-12-02T17%3A29%3A41Z&minlatitude=34.0&maxlatitude=38.0&minlongitude=-8.0&maxlongitude=-1.5&minmagnitude=1.0&orderby=time&limit=20000",
       "note_es": "Catálogo sísmico regional; no es una herramienta de predicción."
     },
     {
       "name": "Actualidad y geopolítica",
-      "state": "fresh",
-      "label_es": "ACTUALIZADO",
+      "state": "stale",
+      "label_es": "DESACTUALIZADO",
       "checked_at": "2026-12-02T17:29:52.083994+00:00",
-      "age_minutes": 0,
+      "age_minutes": 829,
       "source": "Monitor editorial de fuentes públicas",
       "url": "fuentes.html",
       "note_es": "Los titulares se usan como señales y requieren atribución."
@@ -81,7 +81,7 @@
       "state": "historical",
       "label_es": "TEMPORADA FINALIZADA",
       "checked_at": "2026-12-02T17:29:51Z",
-      "age_minutes": 0,
+      "age_minutes": 829,
       "source": "Secretaría General de Protección Civil y Emergencias",
       "url": "https://www.proteccioncivil.es/documents/20121/0/20260815_InformeOPE.pdf",
       "note_es": "Temporada finalizada · últimos datos oficiales archivados.",
@@ -90,10 +90,10 @@
     },
     {
       "name": "Diario del Estrecho",
-      "state": "aging",
-      "label_es": "REVISAR FRESCURA",
-      "checked_at": "2026-11-30T19:11:00Z",
-      "age_minutes": 2778,
+      "state": "fresh",
+      "label_es": "ACTUALIZADO",
+      "checked_at": "2026-12-03T07:19:00Z",
+      "age_minutes": 0,
       "source": "Gibraltar Watch",
       "url": "diario/actual.html",
       "note_es": "Última edición publicada"
@@ -107,7 +107,7 @@
     "name": "Integridad del sitio",
     "state": "fresh",
     "label_es": "CORRECTA",
-    "checked_at": "2026-12-02T17:29:58Z",
+    "checked_at": "2026-12-03T07:19:35Z",
     "age_minutes": 0,
     "source": "Validador local",
     "note_es": "Todos los archivos críticos están presentes."
@@ -117,9 +117,9 @@
     "separate_from_source_health": true
   },
   "workflow": {
-    "run_id": "46933479622",
+    "run_id": "47056987579",
     "run_attempt": "1",
-    "sha": "73f7718f92c2",
+    "sha": "b4f84fabe70d",
     "event": "schedule"
   }
 }

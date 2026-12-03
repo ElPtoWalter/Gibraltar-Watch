@@ -1,39 +1,36 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-03",
   "headline": "Ceuta y Melilla: qué aportan los titulares y qué falta comprobar",
-  "summary": "Selección automática de 1 referencias de 1 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
-  "published_at": "2026-11-30T20:11+01:00",
-  "updated_at": "2026-11-30T20:11+01:00",
-  "source_count": 1,
+  "summary": "Selección automática de 3 referencias de 2 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
+  "published_at": "2026-12-03T08:19+01:00",
+  "updated_at": "2026-12-03T08:19+01:00",
+  "source_count": 3,
   "indexable": false,
   "edition_label": "Cuaderno de las dos orillas",
   "edition_slug": "shores",
-  "fingerprint": "b7c783144db1c9231d4a",
+  "fingerprint": "cfa1a1671e6b525880cc",
   "editor_engine": "rules",
-  "editor_assistant_status": "insufficient-sources",
-  "assistant_status": "insufficient-sources",
+  "editor_assistant_status": "gemini-validation-es",
+  "assistant_status": "gemini-validation-es",
   "validator_version": 2,
-  "factual_packet_hash": "d93b77958dcc7bfe443db82740a3c56da3a7acc47ffcf5a6601d29bce63d36d1",
+  "factual_packet_hash": "adafe07a3db7a8348659a2b311ad062a47782cff5419c0f6edaf1d7672f24d1d",
   "event_ids": [
-    "evt_3d10a2e1386c62ee",
-    "evt_6a9fe1fe3dacddee",
-    "evt_07f8ed82b227c16d"
+    "evt_00ea67ee6e95417d"
   ],
   "source_ids": [
-    "elpais",
     "unknown"
   ],
-  "timestamp": "2026-11-30T19:11:55.055442+00:00",
+  "timestamp": "2026-12-03T07:19:34.426029+00:00",
   "fallback_used": true,
   "verification_summary": {
     "CONFIRMED_MULTI_SOURCE": 0,
     "CONFIRMED_PRIMARY": 0,
     "CONFLICTING": 0,
-    "DECLARATION_ONLY": 2,
-    "SINGLE_SOURCE": 1,
-    "UNCONFIRMED": 28,
-    "TOTAL": 31
+    "DECLARATION_ONLY": 1,
+    "SINGLE_SOURCE": 0,
+    "UNCONFIRMED": 13,
+    "TOTAL": 14
   },
-  "date_label": "2026-11-30",
+  "date_label": "2026-12-03",
   "slug": "actual.html"
 }

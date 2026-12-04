@@ -1,7 +1,125 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T10:17:14.518897+00:00",
+  "generated_at": "2026-12-04T19:15:27.959852+00:00",
   "events": [
+    {
+      "event_id": "evt_09527cbba96716ec",
+      "topic": "melilla",
+      "first_seen": "2026-12-01T09:22:27Z",
+      "last_seen": "2026-12-04T04:11:38Z",
+      "headline": "La Policía denuncia una posible injerencia de Marruecos para facilitar el voto en Melilla y el Gobierno defiende que \"no hubo anomalías\"",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_dc91fdc69c67fd4a",
+          "title": "La Policía denuncia una posible injerencia de Marruecos para facilitar el voto en Melilla y el Gobierno defiende que \"no hubo anomalías\"",
+          "title_key": "la policia denuncia una posible injerencia de marruecos para facilitar el voto en melilla y el gobierno defiende que no hubo anomalias",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbXlNcXA3aXk3R25hVXY2UjdacGJSYTg2MGhVVkdXX241VXhwcF9RQmxnX1diVHpIQ2dSVjFsUFROLS1obXNkd2RBaVZsNGd5T3hmX1UtbzBTLXNGZHlIREFlYkNhNG9yVkRUM2dxbWdYUlltRGNMZ0hkbzJjZVdWLUxWbGMtMkQ3VGlUbXJWQkFXbURBRW0tTDBfdDRnSVZzVGlOcTR3dlk3Qk51SjMya2lNOENWc3hna21GaGpRYmhFTnBuS0gwZmtRZk1oVWNJZklNWVlKejZNUFBLTVU0aWs5Mmd4M3c",
+          "published_at": "2026-12-01T09:22:27Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_97eb5313cf75e5b2",
+          "title": "Los resultados de Melilla y la posible injerencia de Marruecos saltan a los titulares nacionales - El Faro",
+          "title_key": "los resultados de melilla y la posible injerencia de marruecos saltan a los titulares nacionales el faro",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWnJORWlUNWY5VV96ZGpuVm9mc2NqRGxVRk1SMzVucUs2UkNaREtMUjBURC1tcWRRbGhSMUFENFBjQXFEUkVnXy1NSlVVNWt3b0xad29RNUl0V3B3V0NPS29xUmg2ckpIMVlHMWZ2aU5fd3ljTFNPaWRWeUx6dW9MeDllSGVPdzQ0aU01RXljZEVtUmpiMDRfT24yQURkRzQ0RFY5QkpOandnb2lmMEZSR25rWENHUnliZXBFclNiMU1wZ9IBxwFBVV95cUxNZnBoUjRkU3JwYmFfbkdWU3hBdVJzUW84WlYzN3lwY2UxUll6S19LdmRWN05YVUk5RkhzNTJBM0JsZzlkdFFvQkR0amJGTktYU0phRHpCS0lMOGRUYjY3VGtvZDBnbG93eFVDUndmN3JjMTBaazF1RElEaTNELUxBYWN0M25SNUxHUHI0OHVPZkE5dFJudWU4M0pEdW1wTDRwUzlZaWJnOHVLQkNqTV9Eemx3bV84Zm0yaVZTX21Gdm1ZWmpiRzNF",
+          "published_at": "2026-12-01T11:34:58Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_db1fdb6187ffaa4f",
+          "title": "Una orden del Ministerio favorece cobrar el IMV pasando la jornada en Marruecos - El Faro de Melilla",
+          "title_key": "una orden del ministerio favorece cobrar el imv pasando la jornada en marruecos el faro de melilla",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdm1lWnFUdkpHOEVtaUdYWUNFTG5YTXZCZmMybnhmMjNrNmQ1OEhlRGdrY3VMVGZ5VURqVS03cGxnMVphRWRMeVE1bUZwc0J1b29MNy1keTVIQzNOWVdFdDl1bUNIWFo4aXhVT0sxWFdTbXpIZ0J5ZnpHamFJNmNId1FkOG5tWVlfMGMydjRJNlVseHk0ZXBFNXRyLTMxUjN0SGloWFlCUGl3QWPSAbABQVVfeXFMTTZNYkVmV29HTzdpMVg0RHlQYzg4Z3Zpbm9IRDRHRUhVVENvcEFoeHlHMklnMjVBLTZRanV6M0ZIcXY4TDRHNE9Cd1JsZGVPSkpMNXpZU3VZbVBFNGI0QU5hZkE0eFJfVFBQYTNvOHhud0JreWVab2pUMlNIWllJb0F1UFZTOHZRcWtvXy01UXM3Y3hwdGxiZWdpOGR4dlR1bk5RcDh0aml1UEVCVWVrcVc",
+          "published_at": "2026-12-01T15:14:24Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_910a19b41a4ba633",
+          "title": "El agujero de los hispano-marroquíes que viven en Marruecos, cobran \"la paga\" española y votaron al PSOE en Melilla",
+          "title_key": "el agujero de los hispano marroquies que viven en marruecos cobran la paga espanola y votaron al psoe en melilla",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45VWxJOC1kLXdfMHlTRVFUOVpoTi1GNjkzMmdjSmNLbS1BT1NTdXNaazVsX09hY0ZfU2tCSExJRFlKOTRZc0VZOEV6U3ViQTgtR3ZzZ0xWT1pYM1JhOW5qZE5PbFFJSDZ1b3RGVXhETTF2cTlSdG5tV25R0gF6QVVfeXFMTjgzNWlScy0ydnVyM05KVlJ0QjFtR0RTVldXUEpWXzZIemVKMDhyQ2pIdHUzejJ5bnV3TjVQU1F1bzVTcU1nRHFfVllxWVZHbXY1MUhiNUY5b1VFOFJqNFA0emE4b3NsTUs5b3hGOWZRNUNKb1hhTl8wWUE",
+          "published_at": "2026-12-03T10:30:04Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_a7da971bcfef1764",
+          "title": "Cobrar ayudas en España y vivir en Marruecos: el chollo de los marroquíes que votaron al PSOE en Melilla",
+          "title_key": "cobrar ayudas en espana y vivir en marruecos el chollo de los marroquies que votaron al psoe en melilla",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSTZHMHdUbmJaQjY0NUVkOEROLTFENVFUeWI5cUFFU1lBYVRuTHhQU3RmM0ZERXFhQkdqcW4yLXgwWlVkZW9oYUlkNFBjOGM5SVp3aFdlXy02LTUwQmgwb0xSUlMwcGRTLUN6bmVvNXI2T2c3X0d2YUdzeDJpZEl1VW5RTlJyWGROT284NktvNmVxa0hHNXRSbk4tVlpKZ2JmOWc0bDBJRFc2ZkViWWNIQ0pQSGlfcURoZUFSbzMwSUczaWxpMkRBWDR4SjBmaml5XzV4V1N2em5ra1FqckVHUnJfY1NxNlpiY0RoOU12aWRaTVdNQWlzOGwzbXZKQdIBiAJBVV95cUxNRHVKbU5Ea0NEQWhQMlp4MmltY3FxNURkTlgxSHJ6YWRCdHlabTk0NjI1WnpmWm5jYWM4WnIyaGFodVRXYXhsTjJjT1hkLWVKY1U1VTQ0ZlZSRkVRbGhfMVpVRFpqblBHaXhIVUVnMVREcWctQkFCYmhpY01nWVhXazNZM051Y1ZObGpKdFI2cTJnSEs0RklXd0oyUVNONzBHY3dwa3dhUDhzb1RtdHNTZjZLaTVhUDVlQlBwOF9DU0JDOTB2TG16NWY0VXZ5cklaLVJtUmZfaWFVTHVPMVFHNmtaMHJoUjlKcEd3ZHFRcGQ2SjhvTllJcEN3b2hkYUdTUWFpOGZ5cVM",
+          "published_at": "2026-12-04T04:11:38Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
     {
       "event_id": "evt_23e392f5a940d7e5",
       "topic": "melilla",
@@ -159,106 +277,6 @@
           "title_key": "felipe vi califica de gravisimo atentado la entrada masiva en ceuta y celebra que europa cumpla su deuda con el primer comite de las regiones con las ciudades autonomas",
           "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNVEJDNXBSY2lXR21kYWRCOHVweXdEYU1GZTdKbEl2V3Zkc09RX0xpRXIxanNCNkN5cFY2U1h1MkR4WnRDS3BvRGdGNTNQcmFiM2wyUEdXUGdPOUxlVEhKUjl4OUJzaUR2WUpPV2JBQnhnSWRaNVRvT3U1cWtwdGZfQThtc2gwOWV1c21PdGdZNVlCdTZBZXh6MVJTLTY2ekpwXzRzMnRKUW91M3hRSWRLbDBESGVTUlJrZEhNTjV5VEctZzVEZy1mTFdaeXRzUkZ2WGxZNmgyLWRKUWRPb2FhVG9YRXlKVDB2cWhSN1cwM1ZmUl84VnZlRlR3ckdoMUdEdkdjbktsLXRycV9tS2RsOWNmTVRvRHd3V0o4b3p0dmhGN3RwUGtjTnZVcENMTVFIZHBndF9n0gHQAkFVX3lxTE5uQlpsZndLa3FhOE9lT2FMVF9na29QY2c0V184R0xodFdsVktWZE9EUVd0VEdQZjcwZ0c0eG14X21WVXEwQ1JjTVVMNG5LelNfWWtSdS03TXRTWmtmcmxjOEl5UEJNbEUxU1BpZHJUdjU0MUd4MjJQYzlyU2RpOGxSMEEtR0h3LWJza0c4NV9aM3V1cUc5SS02MFB6X3dtX3dIblN4VXlZSUVPTGZoUm10TW1fSko5S1Z5a0o3YkJDR09lOC1EanNBelR4WXliX2xyTERxTnh5Tkw3NWtobDRKeG1YNXVPMFlaT053cjZaczV0ZmI4Q0ItaVJabmlCeGZvTU9ZOGhHdVdkQ0RfemtjLWQ2RFdKZW5aaGZxOWhoR2hWSjJIbmxsdUotSWdXR0pPT1IzZmFYLVdTT2R2Z2VoMzVXMDhRc2d1T04tZWQ2dQ",
           "published_at": "2026-12-03T11:57:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_09527cbba96716ec",
-      "topic": "melilla",
-      "first_seen": "2026-12-01T09:22:27Z",
-      "last_seen": "2026-12-03T10:30:04Z",
-      "headline": "La Policía denuncia una posible injerencia de Marruecos para facilitar el voto en Melilla y el Gobierno defiende que \"no hubo anomalías\"",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_dc91fdc69c67fd4a",
-          "title": "La Policía denuncia una posible injerencia de Marruecos para facilitar el voto en Melilla y el Gobierno defiende que \"no hubo anomalías\"",
-          "title_key": "la policia denuncia una posible injerencia de marruecos para facilitar el voto en melilla y el gobierno defiende que no hubo anomalias",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbXlNcXA3aXk3R25hVXY2UjdacGJSYTg2MGhVVkdXX241VXhwcF9RQmxnX1diVHpIQ2dSVjFsUFROLS1obXNkd2RBaVZsNGd5T3hmX1UtbzBTLXNGZHlIREFlYkNhNG9yVkRUM2dxbWdYUlltRGNMZ0hkbzJjZVdWLUxWbGMtMkQ3VGlUbXJWQkFXbURBRW0tTDBfdDRnSVZzVGlOcTR3dlk3Qk51SjMya2lNOENWc3hna21GaGpRYmhFTnBuS0gwZmtRZk1oVWNJZklNWVlKejZNUFBLTVU0aWs5Mmd4M3c",
-          "published_at": "2026-12-01T09:22:27Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_97eb5313cf75e5b2",
-          "title": "Los resultados de Melilla y la posible injerencia de Marruecos saltan a los titulares nacionales - El Faro",
-          "title_key": "los resultados de melilla y la posible injerencia de marruecos saltan a los titulares nacionales el faro",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWnJORWlUNWY5VV96ZGpuVm9mc2NqRGxVRk1SMzVucUs2UkNaREtMUjBURC1tcWRRbGhSMUFENFBjQXFEUkVnXy1NSlVVNWt3b0xad29RNUl0V3B3V0NPS29xUmg2ckpIMVlHMWZ2aU5fd3ljTFNPaWRWeUx6dW9MeDllSGVPdzQ0aU01RXljZEVtUmpiMDRfT24yQURkRzQ0RFY5QkpOandnb2lmMEZSR25rWENHUnliZXBFclNiMU1wZ9IBxwFBVV95cUxNZnBoUjRkU3JwYmFfbkdWU3hBdVJzUW84WlYzN3lwY2UxUll6S19LdmRWN05YVUk5RkhzNTJBM0JsZzlkdFFvQkR0amJGTktYU0phRHpCS0lMOGRUYjY3VGtvZDBnbG93eFVDUndmN3JjMTBaazF1RElEaTNELUxBYWN0M25SNUxHUHI0OHVPZkE5dFJudWU4M0pEdW1wTDRwUzlZaWJnOHVLQkNqTV9Eemx3bV84Zm0yaVZTX21Gdm1ZWmpiRzNF",
-          "published_at": "2026-12-01T11:34:58Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_db1fdb6187ffaa4f",
-          "title": "Una orden del Ministerio favorece cobrar el IMV pasando la jornada en Marruecos - El Faro de Melilla",
-          "title_key": "una orden del ministerio favorece cobrar el imv pasando la jornada en marruecos el faro de melilla",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdm1lWnFUdkpHOEVtaUdYWUNFTG5YTXZCZmMybnhmMjNrNmQ1OEhlRGdrY3VMVGZ5VURqVS03cGxnMVphRWRMeVE1bUZwc0J1b29MNy1keTVIQzNOWVdFdDl1bUNIWFo4aXhVT0sxWFdTbXpIZ0J5ZnpHamFJNmNId1FkOG5tWVlfMGMydjRJNlVseHk0ZXBFNXRyLTMxUjN0SGloWFlCUGl3QWPSAbABQVVfeXFMTTZNYkVmV29HTzdpMVg0RHlQYzg4Z3Zpbm9IRDRHRUhVVENvcEFoeHlHMklnMjVBLTZRanV6M0ZIcXY4TDRHNE9Cd1JsZGVPSkpMNXpZU3VZbVBFNGI0QU5hZkE0eFJfVFBQYTNvOHhud0JreWVab2pUMlNIWllJb0F1UFZTOHZRcWtvXy01UXM3Y3hwdGxiZWdpOGR4dlR1bk5RcDh0aml1UEVCVWVrcVc",
-          "published_at": "2026-12-01T15:14:24Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_910a19b41a4ba633",
-          "title": "El agujero de los hispano-marroquíes que viven en Marruecos, cobran \"la paga\" española y votaron al PSOE en Melilla",
-          "title_key": "el agujero de los hispano marroquies que viven en marruecos cobran la paga espanola y votaron al psoe en melilla",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45VWxJOC1kLXdfMHlTRVFUOVpoTi1GNjkzMmdjSmNLbS1BT1NTdXNaazVsX09hY0ZfU2tCSExJRFlKOTRZc0VZOEV6U3ViQTgtR3ZzZ0xWT1pYM1JhOW5qZE5PbFFJSDZ1b3RGVXhETTF2cTlSdG5tV25R0gF6QVVfeXFMTjgzNWlScy0ydnVyM05KVlJ0QjFtR0RTVldXUEpWXzZIemVKMDhyQ2pIdHUzejJ5bnV3TjVQU1F1bzVTcU1nRHFfVllxWVZHbXY1MUhiNUY5b1VFOFJqNFA0emE4b3NsTUs5b3hGOWZRNUNKb1hhTl8wWUE",
-          "published_at": "2026-12-03T10:30:04Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -661,7 +679,7 @@
       "topic": "relations",
       "first_seen": "2026-11-28T19:26:03Z",
       "last_seen": "2026-12-01T09:09:58Z",
-      "headline": "Feijóo, sobre la relación de España con Marruecos: «No podemos considerarlo un aliado. Si no nos respeta, aplicaría la Constitución para desplegar el Ejército en la frontera»",
+      "headline": "Marruecos ante un nuevo Gobierno PP-VOX: Ceuta, la invasión migratoria, el Sáhara y el Mundial, en el tablero de una relación bilateral bajo presión",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -679,42 +697,6 @@
         "unknown"
       ],
       "articles": [
-        {
-          "article_id": "art_d84227c03025e6f7",
-          "title": "Feijóo, sobre la relación de España con Marruecos: «No podemos considerarlo un aliado. Si no nos respeta, aplicaría la Constitución para desplegar el Ejército en la frontera»",
-          "title_key": "feijoo sobre la relacion de espana con marruecos no podemos considerarlo un aliado si no nos respeta aplicaria la constitucion para desplegar el ejercito en la frontera",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHo5QVJja1g3bElCaGpCUWV4U2t3cTdLZmR5M2o5U1NPS1hmbmF1dHdOSGtCSFoyS1UzaVBtZXZocjBrLUVjb0VwVjQtelU5LTQtZ1ZRYmV4eHM4dlJaUEdHMnNjcU16UlU4NjVXMU50a0ZQTEVZT29CVldWamZjdW1qUkkxYi05SkJBbjNsUnVhdTc0dkV2QzkwZXNFNjFqUTJpQWJ3SDVlX01r0gGyAUFVX3lxTFA2V2RSVVJnTGVZLVp2MzMzcjFwVGpZREVObENrR3hobUxiQVl6QjlCLW5EclhWcXotX3JKQVhhRlVVVXhPMnB5T2FmNXYxVnFMVkVaSl9NaF8wYlU0bC1JY3MtUzM5LUk0X0VBcGpCNXZmaTNCQkFQa1ZUX29VRW9pejNZSW9VYjREcjNhMEtQVjZxNloxWDRDaVpGb1JzS1dUbkhDWkZsOUM1UDRYM19ZbXc",
-          "published_at": "2026-11-28T13:00:04Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_3e806c52e8cc5483",
-          "title": "Marruecos pide al próximo Gobierno de España que mantenga la relación estratégica: \"Tenemos todo por ganar\"",
-          "title_key": "marruecos pide al proximo gobierno de espana que mantenga la relacion estrategica tenemos todo por ganar",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYmR5dElRME1XMmxtVnNSdF8wTWhYempsUVFKclhLZHlGZ3p5SEc0dkJJaUFaWlRCYTdCS01Db21CZ3UtOGdJU2JLOTRYaVZON0ZNZ0RSUXZXYy1PdDlKYjFqUUZsVk9YXzRiSHpxUHFPeXJuT00zZURVQ2h3TEQ1WDRWQVYwZGdvR1hmUi1xTEtJXzBrT2xRaHRBUjBaR2lackgwbzVWbUw1U3lBZVU0X21Ob204eXRlN3B2OHphTFBTempZUkZlWTBSbFAteklDem1mbEd2UHRfQXJPdlU2QnM0andycm1EYy1XSjFCTEbSAYQCQVVfeXFMTldPZng1U1NfczhZeVVza1NvYWx1MTVmV3pQUjgtSUkzazdGcW41YlpXTmEzUWZNd1dSMGZNWEl3cGMtdFVvempiSzhvZ3lPV1A0Qk5yaE14bUtuQXpTVExXbzlOczgwWG94RGVwdWFGS0NvblVBQUJFNVRDVUNHTjVsY3pRRjFsVXMtOS1BWkZBUF9Ja3BIVm9aSEJna3VqVEh1U1d4UlA0aXJtRWFSVVpna1M1VnF1QkNEUGZRUmstUVRJekdrdUJUQnFnc1B4aHRNV0cyOFA0OFF1WERIMjRqUlRnRzdmZXBCWW5FQmtZUDhnM0sta2kxbXpla1BBRWI4Ukw",
-          "published_at": "2026-11-28T19:26:03Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
         {
           "article_id": "art_079907b5bc447e5b",
           "title": "Marruecos guarda silencio tras la victoria de Feijóo y mira con cautela al nuevo Gobierno de España",
@@ -807,7 +789,7 @@
       "topic": "relations",
       "first_seen": "2026-11-30T13:55:18Z",
       "last_seen": "2026-11-30T18:33:45Z",
-      "headline": "La prensa marroquí, cautelosa ante el triunfo de la derecha en España y teme el peso de Vox",
+      "headline": "La prensa marroquí señala a Vox como una potencial amenaza para su relaciones con España",
       "classification": "DECLARATION",
       "verification_status": "DECLARATION_ONLY",
       "verification_reason": "The record is a declaration and is not treated as an operational fact.",
@@ -825,24 +807,6 @@
         "unknown"
       ],
       "articles": [
-        {
-          "article_id": "art_27cdbf0f4f9fae12",
-          "title": "La prensa marroquí, cautelosa ante el triunfo de la derecha en España y teme el peso de Vox",
-          "title_key": "la prensa marroqui cautelosa ante el triunfo de la derecha en espana y teme el peso de vox",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTkh5Nnh0bUU1V3AzdDZLWmFOR2NvQ2NjQzNxeTB6bm1ZdFlud1FpY2U5Uk04cXR0ZEdZV21JcHhDaVdPdXJxajllVEdVenBXc21Wek1GRlFSU2ZYX0taRFd3a2lhbDdqbERkaDROMXp2ZDhvOUN1TXc0cl95Y1lFS3B6bTQ",
-          "published_at": "2026-11-30T13:55:18Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
         {
           "article_id": "art_acb709e5131b1781",
           "title": "La prensa marroquí señala a Vox como una potencial amenaza para su relaciones con España",
@@ -913,10 +877,102 @@
       "operational_eligible": false
     },
     {
+      "event_id": "evt_0344d9d2e8119372",
+      "topic": "relations",
+      "first_seen": "2026-11-28T11:56:37Z",
+      "last_seen": "2026-11-28T11:56:37Z",
+      "headline": "EU tells Spain to approach Google directly over Ceuta and Melilla border markings - HESPRESS English - Morocco News",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_23b51cdb0be62e8b",
+          "title": "EU tells Spain to approach Google directly over Ceuta and Melilla border markings - HESPRESS English - Morocco News",
+          "title_key": "eu tells spain to approach google directly over ceuta and melilla border markings hespress english morocco news",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZmRBMWJDN1l3dGg1ajV0amFPMnVKck5fVWhwMkJqakZoUzJ3cFFZbGFSbE1ucFFFVFNsRTh2WVJnMWxjMWFOVnNSeVRHRmRsU21tMldJZ0R0U3prVGlhQS1sWEVOVGM3aGhDZWUzSy11ZjR6emliaEdPY0hGc3FIYjBkV2ZFTDQwNDZxOUJwclVSS3BlanBqUXJHQkVLem1aNnRjV3BQcjJqblVTM3B1UU5MSHBWZ3pS",
+          "published_at": "2026-11-28T11:56:37Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_1b939078b8f204e7",
+      "topic": "relations",
+      "first_seen": "2026-11-27T13:24:13Z",
+      "last_seen": "2026-11-27T13:24:13Z",
+      "headline": "What Spain’s election means for Morocco",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_7247fdd216db44c9",
+          "title": "What Spain’s election means for Morocco",
+          "title_key": "what spain s election means for morocco",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVzlQRVFiZ2U5VWhxSjRyc21LNWpTNXNwSW5vanhPU3o2eUVzVWhIc2NQVUl6YUpnd3gxTkVHUXdyRlZYZ0RQamtPcExTQmFhUnR2WlRZVmt6NTVuYkQ2cWNJa2EydzhLVHV2dVBhc1ZfcHJ1QkRiTXoyQmJxMkprZVNFcXFqbHE4QlppN9IBkgFBVV95cUxNblhOaFpOa0FscTdjbjhXOGx6OFdPbmlsT1dLMHJUUWd3S1NQQXREdlhtelU2akF4YnZ0SU0zUjZPVVJlOTVUNnB3c1RyblJSSzg2dG5qSl9FS3lSU1Y1WmFTcHdUcm5ycEZrWHEwb1M3RFRCel9YZnQ2Y0tURmVnNUdpb0lxWExZd001V1g5MW90dw",
+          "published_at": "2026-11-27T13:24:13Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
       "event_id": "evt_d34dd36b244822d2",
       "topic": "ceuta",
       "first_seen": "2026-11-24T08:00:00Z",
-      "last_seen": "2026-11-29T11:08:37Z",
+      "last_seen": "2026-11-24T08:00:00Z",
       "headline": "Ceuta: Layers of Politicization in a Border Crisis",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
@@ -940,7 +996,7 @@
           "title": "Ceuta: Layers of Politicization in a Border Crisis",
           "title_key": "ceuta layers of politicization in a border crisis",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uX1E4elQweVZEeFVqV2FqeGozaWR5bThhQlMta0VKeDZnZHBvbmEzLVpPVHNab1JGZThSdVIxN2doOTBUS1pWazRlekZiSlpMNzRqRg",
-          "published_at": "2026-11-29T11:08:37Z",
+          "published_at": "2026-11-24T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -965,9 +1021,9 @@
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 2,
     "SINGLE_SOURCE": 0,
-    "UNCONFIRMED": 9,
-    "TOTAL": 11
+    "UNCONFIRMED": 11,
+    "TOTAL": 13
   },
   "article_count": 36,
-  "event_count": 11
+  "event_count": 13
 }

@@ -1,37 +1,39 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "headline": "Ceuta y Melilla: qué aportan los titulares y qué falta comprobar",
   "summary": "Selección automática de 4 referencias de 4 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
-  "published_at": "2026-12-04T15:50+01:00",
-  "updated_at": "2026-12-04T15:50+01:00",
+  "published_at": "2026-12-05T16:37+01:00",
+  "updated_at": "2026-12-05T16:37+01:00",
   "source_count": 4,
   "indexable": false,
   "edition_label": "Cuaderno de las dos orillas",
   "edition_slug": "shores",
-  "fingerprint": "b0f058d133890817bb20",
+  "fingerprint": "c579490c9400b28bf57b",
   "editor_engine": "rules",
   "editor_assistant_status": "gemini-validation-es",
   "assistant_status": "gemini-validation-es",
   "validator_version": 2,
-  "factual_packet_hash": "d17f7e28ba35ec8469a443220af260b46bd15c812cb7870345741ee7686b5017",
+  "factual_packet_hash": "427f08518f28c18cde1b230f7c86d537ca34c10d975ff26aaff3afb4d10fd98a",
   "event_ids": [
-    "evt_00ea67ee6e95417d",
+    "evt_3a31941d514d6b97",
+    "evt_09527cbba96716ec",
     "evt_31b0ccf05af8c2a9"
   ],
   "source_ids": [
+    "euronews",
     "unknown"
   ],
-  "timestamp": "2026-12-04T14:50:26.841594+00:00",
+  "timestamp": "2026-12-05T15:37:36.159181+00:00",
   "fallback_used": true,
   "verification_summary": {
     "CONFIRMED_MULTI_SOURCE": 0,
     "CONFIRMED_PRIMARY": 0,
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 2,
-    "SINGLE_SOURCE": 0,
-    "UNCONFIRMED": 9,
-    "TOTAL": 11
+    "SINGLE_SOURCE": 1,
+    "UNCONFIRMED": 10,
+    "TOTAL": 13
   },
-  "date_label": "2026-12-04",
+  "date_label": "2026-12-05",
   "slug": "actual.html"
 }

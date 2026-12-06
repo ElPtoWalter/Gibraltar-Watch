@@ -1,7 +1,117 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T10:30:07.340011+00:00",
+  "generated_at": "2026-12-06T19:20:41.440195+00:00",
   "events": [
+    {
+      "event_id": "evt_8afe74ecde2da49e",
+      "topic": "melilla",
+      "first_seen": "2026-12-06T12:40:02Z",
+      "last_seen": "2026-12-06T12:40:02Z",
+      "headline": "Cruzar la frontera de Melilla con Marruecos supone, al menos, seis horas de espera - El Faro de Melilla",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_146543c2f8d1088a",
+          "title": "Cruzar la frontera de Melilla con Marruecos supone, al menos, seis horas de espera - El Faro de Melilla",
+          "title_key": "cruzar la frontera de melilla con marruecos supone al menos seis horas de espera el faro de melilla",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeHJQT0NxcDFsX291ZTA5NHYyZ3FQN3BiOEs1ODlsN0pKTTZaMW1vTUFudHBpU2V0QmJteHV3aEpxSjg0SmJ6WGRpdURQTmdwSy15NmNOazRFVGNiVkJjeDdrLWRCWFdudlZsQ1U3VU4wUmJFQndGNENsTnVOczVkMTdNWW56OWNBYWlqR0M5RmNCRFhYMkxyczJaVndzRjBjZzFtOG50d1JNY3ZR0gGyAUFVX3lxTFAxUkxzbk1fMF9sa2FwZ0pDOHZVUlB1b21DOTQ5TXlpVVBvZzh6YlBpNE8yeFY1cGQ0SDZmWlBOblhDcmg1WnFtRDJ0X0M1bTNhN0NLZzhWR3VFb3cwSEZsS2Q5aDFCYzF2YVZGUjM1Tlk0MFN1SzlJalBOOF9OVHJZdXU0aURHOG80WGN1SnlpRTZUVlFpaG5seVJXZUxaMHFnVy1SOUU2TWp6YVMzaVBreFE",
+          "published_at": "2026-12-06T12:40:02Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_001cafb35033a9ea",
+      "topic": "relations",
+      "first_seen": "2026-12-06T10:46:17Z",
+      "last_seen": "2026-12-06T11:29:00Z",
+      "headline": "Marruecos se convierte en el destino no europeo favorito de los españoles para el puente de diciembre pese a las tensiones con España en relación a la crisis de Ceuta",
+      "classification": "DECLARATION",
+      "verification_status": "DECLARATION_ONLY",
+      "verification_reason": "The record is a declaration and is not treated as an operational fact.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_05c1fd7d28ff7eb0",
+          "title": "Marruecos amenaza con poner en riesgo la cooperación con España tras las informaciones sobre sus agentes secretos en Ceuta",
+          "title_key": "marruecos amenaza con poner en riesgo la cooperacion con espana tras las informaciones sobre sus agentes secretos en ceuta",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQclZqZEJva1QxS3pVWGRockdPN1pJeWo0TkJWNHNpd3d0MFNyY2hRQ3ZUajBHSHg2c1ktMDZIbnBoTVVNbXB1NlFvM09yVk1HWTBZZWVtYTBFUVFSSUtLSDRITFE1SWJVbmp4RW0zVmZPeFhVaWhteEViNm1PdWE1UmxZdGhVT2Y2MEllVjhDOFdpdnRYM0xITlJwdGRBWmQ1azFCUDdKYTFuejNDWnBKR2g5TVk5RVIybU5kbWVtRUhCWDl4Q0ZybFRqUlRsS2dZQVhPNXJtRFdyVDc3cWc",
+          "published_at": "2026-12-06T10:46:17Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "DECLARATION",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_4399b9c9d95c4752",
+          "title": "Marruecos se convierte en el destino no europeo favorito de los españoles para el puente de diciembre pese a las tensiones con España en relación a la crisis de Ceuta",
+          "title_key": "marruecos se convierte en el destino no europeo favorito de los espanoles para el puente de diciembre pese a las tensiones con espana en relacion a la crisis de ceuta",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOMEo5ejRBRXVHejhRRmtGZDY5bUhpV0JPbzAwTl9xNHBvY1lISHhUa3dVd0ZTVkhPRzVTZlBueFBiajY1amVQbDVhMlNYUDkySzNKS3JEMUtGdE9IWmVzQWtBZXRJaEpOSGJabjZybkVDR2ZuQUxnam42RTFzUnpoQlhfT1ZQeEwtb0VDNFJHUVg0dTJ6bGo0TFZjWFdSU2hxZlgyTmpXRWNXa3gyZnpuTENoTFZnenFTNkxiNi1TaTRMWVpaZkpTazJGRWRiOHJGVUZDdTBnYWlseDFzWEotVFRnNEFxMDJhbzRkWnVJVnkwb2ZTYm00a0NmVmJQTlRGUldGTW96ZW9LZU4xT2hZYS1YNkZjUUdj",
+          "published_at": "2026-12-06T11:29:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 30,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
     {
       "event_id": "evt_3a31941d514d6b97",
       "topic": "ceuta",
@@ -145,6 +255,24 @@
       ],
       "articles": [
         {
+          "article_id": "art_09b07a1878cca170",
+          "title": "La frontera de Melilla registró más de 10.000 entradas y hubo que abrir cuatro carriles el 29N",
+          "title_key": "la frontera de melilla registro mas de 10 000 entradas y hubo que abrir cuatro carriles el 29n",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNVowakxtQUxtcFNlUWpkd3J1RFJqWGwtWEFRWGRhY2dOMjl5SXhlU3pXWjdaSnFYSjlzOEJzSTdabDlaQVk3U2dLYWViRUEzTGFPd1drSkt3eWVsXzVwTkpXS0hVY0tKc0trRHNIYk9OS01Ud3VhS1ZkdkNKUFF3TnJuemdzSk5HcDFzc3dTR0lEaW0xV2JqWGZGY0hoY3VGSWVoetIBqgFBVV95cUxOQnVKR2tHUDQ5Q21hRmtDRmtwbXNsNHlQQm1CUGNNVXI1R2ZrNkxiaUZ3V0hZRzNvVThTU1VuOWVCdHI0OXVnd1FyUGxHWm5EU3BQTW5Xdi1YTHpmcEl1Znk2ZVp0MWhReWdLbnROVGFNaWFZTUlkWWpMUUJ2blRaWXpCY2ctY0RxVG5pTXZpMVV5VUtpd2MxbGhtUC11cW56YklRQU1xdF9qdw",
+          "published_at": "2026-12-04T00:26:53Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
           "article_id": "art_743ed03738e8054d",
           "title": "Miguel Marín, vicepresidente de Melilla: \"Creemos que hubo compra de votos; el modus operandi es idéntico al de 2008\"",
           "title_key": "miguel marin vicepresidente de melilla creemos que hubo compra de votos el modus operandi es identico al de 2008",
@@ -172,7 +300,7 @@
       "topic": "melilla",
       "first_seen": "2026-12-01T09:22:27Z",
       "last_seen": "2026-12-04T04:11:38Z",
-      "headline": "La Policía denuncia una posible injerencia de Marruecos para facilitar el voto en Melilla y el Gobierno defiende que \"no hubo anomalías\"",
+      "headline": "Cobrar ayudas en España y vivir en Marruecos: el chollo de los marroquíes que votaron al PSOE en Melilla",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -191,47 +319,11 @@
       ],
       "articles": [
         {
-          "article_id": "art_dc91fdc69c67fd4a",
-          "title": "La Policía denuncia una posible injerencia de Marruecos para facilitar el voto en Melilla y el Gobierno defiende que \"no hubo anomalías\"",
-          "title_key": "la policia denuncia una posible injerencia de marruecos para facilitar el voto en melilla y el gobierno defiende que no hubo anomalias",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbXlNcXA3aXk3R25hVXY2UjdacGJSYTg2MGhVVkdXX241VXhwcF9RQmxnX1diVHpIQ2dSVjFsUFROLS1obXNkd2RBaVZsNGd5T3hmX1UtbzBTLXNGZHlIREFlYkNhNG9yVkRUM2dxbWdYUlltRGNMZ0hkbzJjZVdWLUxWbGMtMkQ3VGlUbXJWQkFXbURBRW0tTDBfdDRnSVZzVGlOcTR3dlk3Qk51SjMya2lNOENWc3hna21GaGpRYmhFTnBuS0gwZmtRZk1oVWNJZklNWVlKejZNUFBLTVU0aWs5Mmd4M3c",
-          "published_at": "2026-12-01T09:22:27Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_910a19b41a4ba633",
-          "title": "El agujero de los hispano-marroquíes que viven en Marruecos, cobran \"la paga\" española y votaron al PSOE en Melilla",
-          "title_key": "el agujero de los hispano marroquies que viven en marruecos cobran la paga espanola y votaron al psoe en melilla",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45VWxJOC1kLXdfMHlTRVFUOVpoTi1GNjkzMmdjSmNLbS1BT1NTdXNaazVsX09hY0ZfU2tCSExJRFlKOTRZc0VZOEV6U3ViQTgtR3ZzZ0xWT1pYM1JhOW5qZE5PbFFJSDZ1b3RGVXhETTF2cTlSdG5tV25R0gF6QVVfeXFMTjgzNWlScy0ydnVyM05KVlJ0QjFtR0RTVldXUEpWXzZIemVKMDhyQ2pIdHUzejJ5bnV3TjVQU1F1bzVTcU1nRHFfVllxWVZHbXY1MUhiNUY5b1VFOFJqNFA0emE4b3NsTUs5b3hGOWZRNUNKb1hhTl8wWUE",
-          "published_at": "2026-12-03T10:30:04Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_09b07a1878cca170",
-          "title": "La frontera de Melilla registró más de 10.000 entradas y hubo que abrir cuatro carriles el 29N",
-          "title_key": "la frontera de melilla registro mas de 10 000 entradas y hubo que abrir cuatro carriles el 29n",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNVowakxtQUxtcFNlUWpkd3J1RFJqWGwtWEFRWGRhY2dOMjl5SXhlU3pXWjdaSnFYSjlzOEJzSTdabDlaQVk3U2dLYWViRUEzTGFPd1drSkt3eWVsXzVwTkpXS0hVY0tKc0trRHNIYk9OS01Ud3VhS1ZkdkNKUFF3TnJuemdzSk5HcDFzc3dTR0lEaW0xV2JqWGZGY0hoY3VGSWVoetIBqgFBVV95cUxOQnVKR2tHUDQ5Q21hRmtDRmtwbXNsNHlQQm1CUGNNVXI1R2ZrNkxiaUZ3V0hZRzNvVThTU1VuOWVCdHI0OXVnd1FyUGxHWm5EU3BQTW5Xdi1YTHpmcEl1Znk2ZVp0MWhReWdLbnROVGFNaWFZTUlkWWpMUUJ2blRaWXpCY2ctY0RxVG5pTXZpMVV5VUtpd2MxbGhtUC11cW56YklRQU1xdF9qdw",
-          "published_at": "2026-12-04T00:26:53Z",
+          "article_id": "art_db1fdb6187ffaa4f",
+          "title": "Una orden del Ministerio favorece cobrar el IMV pasando la jornada en Marruecos - El Faro de Melilla",
+          "title_key": "una orden del ministerio favorece cobrar el imv pasando la jornada en marruecos el faro de melilla",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdm1lWnFUdkpHOEVtaUdYWUNFTG5YTXZCZmMybnhmMjNrNmQ1OEhlRGdrY3VMVGZ5VURqVS03cGxnMVphRWRMeVE1bUZwc0J1b29MNy1keTVIQzNOWVdFdDl1bUNIWFo4aXhVT0sxWFdTbXpIZ0J5ZnpHamFJNmNId1FkOG5tWVlfMGMydjRJNlVseHk0ZXBFNXRyLTMxUjN0SGloWFlCUGl3QWPSAbABQVVfeXFMTTZNYkVmV29HTzdpMVg0RHlQYzg4Z3Zpbm9IRDRHRUhVVENvcEFoeHlHMklnMjVBLTZRanV6M0ZIcXY4TDRHNE9Cd1JsZGVPSkpMNXpZU3VZbVBFNGI0QU5hZkE0eFJfVFBQYTNvOHhud0JreWVab2pUMlNIWllJb0F1UFZTOHZRcWtvXy01UXM3Y3hwdGxiZWdpOGR4dlR1bk5RcDh0aml1UEVCVWVrcVc",
+          "published_at": "2026-12-01T15:14:24Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -488,6 +580,70 @@
       "operational_eligible": false
     },
     {
+      "event_id": "evt_72c0e3bbea6855ba",
+      "topic": "melilla",
+      "first_seen": "2026-12-01T17:39:22Z",
+      "last_seen": "2026-12-03T10:30:04Z",
+      "headline": "El Gobierno de Sánchez autorizó que marroquíes con nacionalidad española cobraran el IMV sin residir en territorio nacional",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_6be6989f847bd2bc",
+          "title": "El Gobierno de Sánchez autorizó que marroquíes con nacionalidad española cobraran el IMV sin residir en territorio nacional",
+          "title_key": "el gobierno de sanchez autorizo que marroquies con nacionalidad espanola cobraran el imv sin residir en territorio nacional",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMDFRdWk2bUZ5M3ZsakFOTmx1eWQzQ1lrUkRVaXBiTks0aFZ5dW1Bb0ZscWprVXYtZVpSaHlDM0dYeHd2azE3VGlYb19RZC16LVJ5cTh1elJHVDYwVlNtajU3c0EzNC1kay1BMjVtaEhNbHhCSU9vel90ZEdmTEdKLXZXeEhiT0ZRZzEwSEJLa3NCNEJ3TE1VN1hGSXJ0dzRuVm1teFc3MVZXTFgtSW91Tzd6Yk9HUUpVYzAwVjVRdWJUSy1FMFNDcmZGekF3ZUN5WnY3QnJYa0JnYXBKdVg3OWVwelhyS211dUF1cUcwaUtnbUtvY0piMnNYcF9UTHBr0gGUAkFVX3lxTFBsaC1ObU5aSFE1WUhiUnFqUEdRNFlra0hZUXlSU20zalhRdXg0ZENqQm1ZaklFeC1HeWtkd2lVdzVhbVlHbjdLU2xQUWJKWkhqLUJVVlRKQlZxTVZmZFRLUFlORlIwaDhId2lLazBoUGlaX3NXNTNVeFVvSE56dlJYcXhCM2tuWEJCVXM1OTdCZTJFMjRmYk1yTmxMTjJ3emtrSC0yMkZKUWtmSjNGMTRzVXhpSVhxN3FoRHdROWt4Q2EyM29zeXhaMmliT0poZTktMmx2d0dpUHFmMFNSSUtSUlpoT205OTdiQS13VDhaOVEzSXZTd09yRE9UVHptZXVORzI0c0c5V0YzSHlVWHFaUXZWWQ",
+          "published_at": "2026-12-01T17:39:22Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_910a19b41a4ba633",
+          "title": "El agujero de los hispano-marroquíes que viven en Marruecos, cobran \"la paga\" española y votaron al PSOE en Melilla",
+          "title_key": "el agujero de los hispano marroquies que viven en marruecos cobran la paga espanola y votaron al psoe en melilla",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45VWxJOC1kLXdfMHlTRVFUOVpoTi1GNjkzMmdjSmNLbS1BT1NTdXNaazVsX09hY0ZfU2tCSExJRFlKOTRZc0VZOEV6U3ViQTgtR3ZzZ0xWT1pYM1JhOW5qZE5PbFFJSDZ1b3RGVXhETTF2cTlSdG5tV25R0gF6QVVfeXFMTjgzNWlScy0ydnVyM05KVlJ0QjFtR0RTVldXUEpWXzZIemVKMDhyQ2pIdHUzejJ5bnV3TjVQU1F1bzVTcU1nRHFfVllxWVZHbXY1MUhiNUY5b1VFOFJqNFA0emE4b3NsTUs5b3hGOWZRNUNKb1hhTl8wWUE",
+          "published_at": "2026-12-03T10:30:04Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
       "event_id": "evt_09527cbba96716ec",
       "topic": "melilla",
       "first_seen": "2026-12-01T09:22:27Z",
@@ -673,24 +829,6 @@
           "description": ""
         },
         {
-          "article_id": "art_2129559255b6241c",
-          "title": "La delegada niega que las FyCSE estén investigando unas supuestas injerencias de Marruecos en las elecciones del 29N",
-          "title_key": "la delegada niega que las fycse esten investigando unas supuestas injerencias de marruecos en las elecciones del 29n",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdHBMZUZOSkdtNzVlRWVmY0tYZl9kRzAxZ2MwVi1uREkzekFtUTVBZFFuRFRkOTNqUTlsSGNjMkJwQjlWejJHdGMtVGt4TzNUTGVHbENYekRvRWhjbmtvTzBJUXZxUHVHU200c2dwQW9vVTh5dVlwa0g5S1gyRml6eEtBUWMweDk3RTFzVC1ldHFhQU00REVZNnRWb2UwdjlXQzJFanhXY0ZrVTRabTdXcE9LSFhWMU5tdXJXOGliWkMzeWVkaG9mSmd2aVYxNUNoVUlGeFNB0gHbAUFVX3lxTFBMS1pyMVdaREItcFlaREo4RDZ2c2ZheXRKNjBQM2hpNC00b0RSd0haMEg5b3NwWDdnaHdQSklGWXVYX1dxTXFMNXdpUllRM056UzBuLXR4QlE0bldPWHB4Y3Q0ZlNQUm83bW5yeE9feDhlaVU0SWtlVThXM2xlclVlQkVVdXQwUi1PVHhsajM5YlZqQmlPS0RVdHNSZnVIVWY3aEU5YWFzaGRfNUNSTUlUYnZzcm8xX0ZqUHhqZXFoUWM3NnFLUXZtbERtQjR3LUVjeHRIa2VYQkV6Zw",
-          "published_at": "2026-12-02T06:37:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
           "article_id": "art_6280a910cc63719a",
           "title": "La frontera de Melilla, bajo sospecha: ¿se facilitó el paso desde Nador para votar el 29N?",
           "title_key": "la frontera de melilla bajo sospecha se facilito el paso desde nador para votar el 29n",
@@ -709,11 +847,11 @@
           "description": ""
         },
         {
-          "article_id": "art_0ef5af951afaad4f",
-          "title": "La rastrera victoria del PSOE en Melilla: Marruecos dejó pasar a todo el mundo - El Imparcial - Diario liberal e independiente",
-          "title_key": "la rastrera victoria del psoe en melilla marruecos dejo pasar a todo el mundo el imparcial diario liberal e independiente",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObFdDYTlMRVJTV0RsWEJtaWRrRFZ4UU9EWEZEMWgzMDNET3Y1akpmZXN2T2Z2blpIa000TTloRmEzUFBwX0Z5TGh3Q1czV2R1RnpPa1E3Ni04dmRmWUpya3RobGNsUnlKQ3BXWUZMMGc5aFpjYmZWdW1ldWtXZ1JrVVlJaVFZeTNMZDlYekw5eDZlTXZxdmJlenFfa2lwcFVQQUo1cllLUnR5elNITk1LelhoVlh3QXVhSjdfYnlKVGFpeFRqTC1sNTB4VUVmdw",
-          "published_at": "2026-12-02T18:07:00Z",
+          "article_id": "art_7f79b7b754838256",
+          "title": "Imbroda reitera que “mucha gente” pasó la frontera desde Marruecos para votar en Melilla",
+          "title_key": "imbroda reitera que mucha gente paso la frontera desde marruecos para votar en melilla",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVl95cURjS1dEQ1Z6WUtCWk5xajdfVGVYYXhMYVQtZ2dRRVBrLVdIT0o2YXhtNE81X1ZHWVlTMUJVYnNWQ3FUcVBVanY2UTUwekpqay04Q1ZWMkV5WDM4TFB6S0tWallsQ04xVmM1ZGsxNnZPNEgtdV82cVY4N1N6WG5pblZOR1RrQzhTOURMWVZ6WDdaVTNPazNYeVV6aG1ZRmR4VnVLQ1l6dHpyTVg3SmgwZkkzV2VPa2JwYVNzMkdjTnFTM2FRM0ZfTnpVMGJUNFNKM9IB7wFBVV95cUxQdDlpZTNTY3pMU0hpMWdaTWUtdVNXbXVXWTgtSG9vam1sX3o5enlKVFNQWVJ5NnBNVUZOWV96dVFEdDRyZURpN0gyTFl6VVpSSjZCMGFpTHVwRDN0ZERjek4zUEFKakF2MEVibTV1NDBIVW55dWNWeHV2NDc4ZE1WUkFxa2VYbUxQZm9jZkNtOUNzQkNCVlRacVlORmRtdkZXbFJNX0I4TFEtSW5VRHpYTDdoeEVIekx0QzRZcUd3QzE0MzVSRi1FMktmMTl2QVhZcnVZb0Y4Y05CYzk3T2NZemJJaGxXaVMzV05WMXdNVQ",
+          "published_at": "2026-12-02T17:47:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -768,98 +906,6 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_5dd2310f1a6a3bea",
-      "topic": "melilla",
-      "first_seen": "2026-12-01T17:39:22Z",
-      "last_seen": "2026-12-01T17:39:22Z",
-      "headline": "El Gobierno de Sánchez autorizó que marroquíes con nacionalidad española cobraran el IMV sin residir en territorio nacional",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_6be6989f847bd2bc",
-          "title": "El Gobierno de Sánchez autorizó que marroquíes con nacionalidad española cobraran el IMV sin residir en territorio nacional",
-          "title_key": "el gobierno de sanchez autorizo que marroquies con nacionalidad espanola cobraran el imv sin residir en territorio nacional",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMDFRdWk2bUZ5M3ZsakFOTmx1eWQzQ1lrUkRVaXBiTks0aFZ5dW1Bb0ZscWprVXYtZVpSaHlDM0dYeHd2azE3VGlYb19RZC16LVJ5cTh1elJHVDYwVlNtajU3c0EzNC1kay1BMjVtaEhNbHhCSU9vel90ZEdmTEdKLXZXeEhiT0ZRZzEwSEJLa3NCNEJ3TE1VN1hGSXJ0dzRuVm1teFc3MVZXTFgtSW91Tzd6Yk9HUUpVYzAwVjVRdWJUSy1FMFNDcmZGekF3ZUN5WnY3QnJYa0JnYXBKdVg3OWVwelhyS211dUF1cUcwaUtnbUtvY0piMnNYcF9UTHBr0gGUAkFVX3lxTFBsaC1ObU5aSFE1WUhiUnFqUEdRNFlra0hZUXlSU20zalhRdXg0ZENqQm1ZaklFeC1HeWtkd2lVdzVhbVlHbjdLU2xQUWJKWkhqLUJVVlRKQlZxTVZmZFRLUFlORlIwaDhId2lLazBoUGlaX3NXNTNVeFVvSE56dlJYcXhCM2tuWEJCVXM1OTdCZTJFMjRmYk1yTmxMTjJ3emtrSC0yMkZKUWtmSjNGMTRzVXhpSVhxN3FoRHdROWt4Q2EyM29zeXhaMmliT0poZTktMmx2d0dpUHFmMFNSSUtSUlpoT205OTdiQS13VDhaOVEzSXZTd09yRE9UVHptZXVORzI0c0c5V0YzSHlVWHFaUXZWWQ",
-          "published_at": "2026-12-01T17:39:22Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_36be1cd83ed7f13b",
-      "topic": "melilla",
-      "first_seen": "2026-12-01T15:14:24Z",
-      "last_seen": "2026-12-01T15:14:24Z",
-      "headline": "Una orden del Ministerio favorece cobrar el IMV pasando la jornada en Marruecos - El Faro de Melilla",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_db1fdb6187ffaa4f",
-          "title": "Una orden del Ministerio favorece cobrar el IMV pasando la jornada en Marruecos - El Faro de Melilla",
-          "title_key": "una orden del ministerio favorece cobrar el imv pasando la jornada en marruecos el faro de melilla",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdm1lWnFUdkpHOEVtaUdYWUNFTG5YTXZCZmMybnhmMjNrNmQ1OEhlRGdrY3VMVGZ5VURqVS03cGxnMVphRWRMeVE1bUZwc0J1b29MNy1keTVIQzNOWVdFdDl1bUNIWFo4aXhVT0sxWFdTbXpIZ0J5ZnpHamFJNmNId1FkOG5tWVlfMGMydjRJNlVseHk0ZXBFNXRyLTMxUjN0SGloWFlCUGl3QWPSAbABQVVfeXFMTTZNYkVmV29HTzdpMVg0RHlQYzg4Z3Zpbm9IRDRHRUhVVENvcEFoeHlHMklnMjVBLTZRanV6M0ZIcXY4TDRHNE9Cd1JsZGVPSkpMNXpZU3VZbVBFNGI0QU5hZkE0eFJfVFBQYTNvOHhud0JreWVab2pUMlNIWllJb0F1UFZTOHZRcWtvXy01UXM3Y3hwdGxiZWdpOGR4dlR1bk5RcDh0aml1UEVCVWVrcVc",
-          "published_at": "2026-12-01T15:14:24Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
       "event_id": "evt_4de9cfdb98acd44c",
       "topic": "relations",
       "first_seen": "2026-11-28T19:26:03Z",
@@ -882,24 +928,6 @@
         "unknown"
       ],
       "articles": [
-        {
-          "article_id": "art_3e806c52e8cc5483",
-          "title": "Marruecos pide al próximo Gobierno de España que mantenga la relación estratégica: \"Tenemos todo por ganar\"",
-          "title_key": "marruecos pide al proximo gobierno de espana que mantenga la relacion estrategica tenemos todo por ganar",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYmR5dElRME1XMmxtVnNSdF8wTWhYempsUVFKclhLZHlGZ3p5SEc0dkJJaUFaWlRCYTdCS01Db21CZ3UtOGdJU2JLOTRYaVZON0ZNZ0RSUXZXYy1PdDlKYjFqUUZsVk9YXzRiSHpxUHFPeXJuT00zZURVQ2h3TEQ1WDRWQVYwZGdvR1hmUi1xTEtJXzBrT2xRaHRBUjBaR2lackgwbzVWbUw1U3lBZVU0X21Ob204eXRlN3B2OHphTFBTempZUkZlWTBSbFAteklDem1mbEd2UHRfQXJPdlU2QnM0andycm1EYy1XSjFCTEbSAYQCQVVfeXFMTldPZng1U1NfczhZeVVza1NvYWx1MTVmV3pQUjgtSUkzazdGcW41YlpXTmEzUWZNd1dSMGZNWEl3cGMtdFVvempiSzhvZ3lPV1A0Qk5yaE14bUtuQXpTVExXbzlOczgwWG94RGVwdWFGS0NvblVBQUJFNVRDVUNHTjVsY3pRRjFsVXMtOS1BWkZBUF9Ja3BIVm9aSEJna3VqVEh1U1d4UlA0aXJtRWFSVVpna1M1VnF1QkNEUGZRUmstUVRJekdrdUJUQnFnc1B4aHRNV0cyOFA0OFF1WERIMjRqUlRnRzdmZXBCWW5FQmtZUDhnM0sta2kxbXpla1BBRWI4Ukw",
-          "published_at": "2026-11-28T19:26:03Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
         {
           "article_id": "art_079907b5bc447e5b",
           "title": "Marruecos guarda silencio tras la victoria de Feijóo y mira con cautela al nuevo Gobierno de España",
@@ -1084,11 +1112,11 @@
     "CONFIRMED_MULTI_SOURCE": 0,
     "CONFIRMED_PRIMARY": 0,
     "CONFLICTING": 0,
-    "DECLARATION_ONLY": 2,
+    "DECLARATION_ONLY": 3,
     "SINGLE_SOURCE": 1,
     "UNCONFIRMED": 12,
-    "TOTAL": 15
+    "TOTAL": 16
   },
   "article_count": 36,
-  "event_count": 15
+  "event_count": 16
 }

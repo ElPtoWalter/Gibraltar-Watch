@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T19:20:36.482349+00:00",
+  "generated_at": "2026-12-06T01:45:17.656433+00:00",
   "events": [
     {
       "event_id": "evt_3a31941d514d6b97",
@@ -468,6 +468,52 @@
           "official": false,
           "weight": 1.0,
           "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_45cc51c711d0a5a3",
+      "topic": "melilla",
+      "first_seen": "2026-12-03T11:57:00Z",
+      "last_seen": "2026-12-03T11:57:00Z",
+      "headline": "Felipe VI califica de “gravísimo atentado” la entrada masiva en Ceuta y celebra que Europa cumpla su “deuda” con el primer Comité de las Regiones con las ciudades autónomas",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_7ec1fccf16d7ea05",
+          "title": "Felipe VI califica de “gravísimo atentado” la entrada masiva en Ceuta y celebra que Europa cumpla su “deuda” con el primer Comité de las Regiones con las ciudades autónomas",
+          "title_key": "felipe vi califica de gravisimo atentado la entrada masiva en ceuta y celebra que europa cumpla su deuda con el primer comite de las regiones con las ciudades autonomas",
+          "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNVEJDNXBSY2lXR21kYWRCOHVweXdEYU1GZTdKbEl2V3Zkc09RX0xpRXIxanNCNkN5cFY2U1h1MkR4WnRDS3BvRGdGNTNQcmFiM2wyUEdXUGdPOUxlVEhKUjl4OUJzaUR2WUpPV2JBQnhnSWRaNVRvT3U1cWtwdGZfQThtc2gwOWV1c21PdGdZNVlCdTZBZXh6MVJTLTY2ekpwXzRzMnRKUW91M3hRSWRLbDBESGVTUlJrZEhNTjV5VEctZzVEZy1mTFdaeXRzUkZ2WGxZNmgyLWRKUWRPb2FhVG9YRXlKVDB2cWhSN1cwM1ZmUl84VnZlRlR3ckdoMUdEdkdjbktsLXRycV9tS2RsOWNmTVRvRHd3V0o4b3p0dmhGN3RwUGtjTnZVcENMTVFIZHBndF9n0gHQAkFVX3lxTE5uQlpsZndLa3FhOE9lT2FMVF9na29QY2c0V184R0xodFdsVktWZE9EUVd0VEdQZjcwZ0c0eG14X21WVXEwQ1JjTVVMNG5LelNfWWtSdS03TXRTWmtmcmxjOEl5UEJNbEUxU1BpZHJUdjU0MUd4MjJQYzlyU2RpOGxSMEEtR0h3LWJza0c4NV9aM3V1cUc5SS02MFB6X3dtX3dIblN4VXlZSUVPTGZoUm10TW1fSko5S1Z5a0o3YkJDR09lOC1EanNBelR4WXliX2xyTERxTnh5Tkw3NWtobDRKeG1YNXVPMFlaT053cjZaczV0ZmI4Q0ItaVJabmlCeGZvTU9ZOGhHdVdkQ0RfemtjLWQ2RFdKZW5aaGZxOWhoR2hWSjJIbmxsdUotSWdXR0pPT1IzZmFYLVdTT2R2Z2VoMzVXMDhRc2d1T04tZWQ2dQ",
+          "published_at": "2026-12-03T11:57:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
@@ -1003,52 +1049,6 @@
       ],
       "importance": 55,
       "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_df672f3419c4b638",
-      "topic": "ceuta",
-      "first_seen": "2026-11-29T11:08:37Z",
-      "last_seen": "2026-11-29T11:08:37Z",
-      "headline": "Ceuta: Layers of Politicization in a Border Crisis",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_52d4ab20fd8dfd34",
-          "title": "Ceuta: Layers of Politicization in a Border Crisis",
-          "title_key": "ceuta layers of politicization in a border crisis",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uX1E4elQweVZEeFVqV2FqeGozaWR5bThhQlMta0VKeDZnZHBvbmEzLVpPVHNab1JGZThSdVIxN2doOTBUS1pWazRlekZiSlpMNzRqRg",
-          "published_at": "2026-11-29T11:08:37Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
       "operational_eligible": false
     }
   ],

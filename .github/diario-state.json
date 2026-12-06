@@ -1,9 +1,9 @@
 {
   "version": 4,
   "latest_entry": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "headline": "Ceuta y Melilla: qué aportan los titulares y qué falta comprobar",
-    "summary": "Selección automática de 4 referencias de 4 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
+    "summary": "Selección automática de 2 referencias de 2 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
     "url": "diario/actual.html",
     "material_archive": false,
     "status_snapshot": {
@@ -25,18 +25,16 @@
       }
     },
     "source_keys": [
-      "7236229c7bd144b46fd6",
-      "743ed03738e8054de7e3",
-      "a7da971bcfef1764ba8d",
-      "a82697b5ca229fe3c561"
+      "0af768ed2844b7b5005a",
+      "7236229c7bd144b46fd6"
     ],
-    "published_at": "2026-12-05T16:37+01:00",
-    "updated_at": "2026-12-05T16:37+01:00",
-    "published_rfc822": "Sat, 05 Dec 2026 16:37:00 +0100",
-    "source_count": 4,
-    "fingerprint": "c579490c9400b28bf57b",
+    "published_at": "2026-12-06T16:39+01:00",
+    "updated_at": "2026-12-06T16:39+01:00",
+    "published_rfc822": "Sun, 06 Dec 2026 16:39:00 +0100",
+    "source_count": 2,
+    "fingerprint": "c473aef9f569598230c7",
     "mode": "brief",
-    "significance": 40,
+    "significance": 15,
     "significance_reasons": [
       "novedades recientes sin cambio estructural"
     ],
@@ -46,7 +44,7 @@
     "editor_assistant_status": "gemini-validation-es",
     "editorial_trace": {
       "validator_version": 2,
-      "factual_packet_sha256": "427f08518f28c18cde1b230f7c86d537ca34c10d975ff26aaff3afb4d10fd98a",
+      "factual_packet_sha256": "2c7b5dfb26401d93d8edd197ef7d269f6c6cbf879c44eeab11189c9854c2f9ad",
       "provider": "rules",
       "status": "gemini-validation-es",
       "attempts": [
@@ -55,7 +53,7 @@
           "model": "gemini-3.5-flash-lite"
         }
       ],
-      "factual_packet_hash": "427f08518f28c18cde1b230f7c86d537ca34c10d975ff26aaff3afb4d10fd98a",
+      "factual_packet_hash": "2c7b5dfb26401d93d8edd197ef7d269f6c6cbf879c44eeab11189c9854c2f9ad",
       "event_ids": [
         "evt_3a31941d514d6b97",
         "evt_09527cbba96716ec",
@@ -71,14 +69,14 @@
         "CONFLICTING": 0,
         "DECLARATION_ONLY": 2,
         "SINGLE_SOURCE": 1,
-        "UNCONFIRMED": 10,
-        "TOTAL": 13
+        "UNCONFIRMED": 12,
+        "TOTAL": 15
       },
-      "timestamp": "2026-12-05T15:37:36.159181+00:00",
+      "timestamp": "2026-12-06T15:39:20.272070+00:00",
       "fallback_used": true
     },
     "validator_version": 2,
-    "factual_packet_hash": "427f08518f28c18cde1b230f7c86d537ca34c10d975ff26aaff3afb4d10fd98a",
+    "factual_packet_hash": "2c7b5dfb26401d93d8edd197ef7d269f6c6cbf879c44eeab11189c9854c2f9ad",
     "event_ids": [
       "evt_3a31941d514d6b97",
       "evt_09527cbba96716ec",
@@ -88,7 +86,7 @@
       "euronews",
       "unknown"
     ],
-    "timestamp": "2026-12-05T15:37:36.159181+00:00",
+    "timestamp": "2026-12-06T15:39:20.272070+00:00",
     "fallback_used": true,
     "verification_summary": {
       "CONFIRMED_MULTI_SOURCE": 0,
@@ -96,8 +94,8 @@
       "CONFLICTING": 0,
       "DECLARATION_ONLY": 2,
       "SINGLE_SOURCE": 1,
-      "UNCONFIRMED": 10,
-      "TOTAL": 13
+      "UNCONFIRMED": 12,
+      "TOTAL": 15
     },
     "edition_label": "Cuaderno de las dos orillas",
     "edition_slug": "shores"

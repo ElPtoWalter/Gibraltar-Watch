@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T01:55:08.444442+00:00",
+  "generated_at": "2026-12-07T11:42:08.730882+00:00",
   "events": [
     {
       "event_id": "evt_8afe74ecde2da49e",
@@ -116,8 +116,8 @@
       "event_id": "evt_3a31941d514d6b97",
       "topic": "ceuta",
       "first_seen": "2026-12-04T21:51:14Z",
-      "last_seen": "2026-12-05T14:10:00Z",
-      "headline": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
+      "last_seen": "2026-12-06T07:53:14Z",
+      "headline": "Moroccan spies identified in Ceuta a day before mass migrant crossing",
       "classification": "OPERATIONAL_SIGNAL",
       "verification_status": "SINGLE_SOURCE",
       "verification_reason": "Supported by one usable source; independent corroboration is pending.",
@@ -146,7 +146,7 @@
       "articles": [
         {
           "article_id": "art_a82697b5ca229fe3",
-          "title": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
+          "title": "Moroccan spies identified in Ceuta a day before mass migrant crossing",
           "title_key": "moroccan spies identified in ceuta a day before mass migrant crossing",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSU9IdWE5M2c4RnM4ZDhpZE5wYWRVSnVRMEhRNmZjWVFYa2M4aTdIQkpTR20xOHN0Wk5ZdzFQdGw5eTNfdXViVGE5UzR3WFFsR3lRcU9GQkMzRkVJcDJjazBxUzVUMHhOeFRIUHBjNnR2R0EyaE9wMVVYc0VaVHhFR1EzdjZYYVBIR05IcXZDS2tJd2ExWDFyYWVWQU5OQmZJTVE3cDFtejNOb0kyYVUxR0RpY3dPOVVTcUVfaXRR",
           "published_at": "2026-12-04T21:51:14Z",
@@ -179,41 +179,13 @@
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
-        }
-      ],
-      "importance": 66,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_28e16e6964f3cc3a",
-      "topic": "melilla",
-      "first_seen": "2026-12-05T05:30:00Z",
-      "last_seen": "2026-12-05T05:30:00Z",
-      "headline": "Marruecos condena a 20 años a dos jóvenes por intentar entrar en Melilla",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
+        },
         {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_7236229c7bd144b4",
-          "title": "Marruecos condena a 20 años a dos jóvenes por intentar entrar en Melilla",
-          "title_key": "marruecos condena a 20 anos a dos jovenes por intentar entrar en melilla",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX2hid09yOFU4cUVsTUdNeVFyRWRfRm53MXptcTNHNU0wblNyUGlMQklXdU1qRzltdWFiU3RwV0dudDU5OElxcjBvanBXOWJRT2lsZl9qZHozRkVMX21hSU5RbGsyWmE4aUZ3R3U5cS1VRmFtVHp3akdUV1B1UUpkSlVYX2szVzh5dFQwNllWRkJpNTFYS2loSmdyY0RvdmpwSGZwUjdpREF5d0tMVXY1Tl8wdE1mc0pMUE5ZNUk2bk10TEp5anN0T2JkeG1vdjB4YVFRNExR0gHbAUFVX3lxTE56N2h6cE9aSEJMZkNrNm5BdkluWExFNGFoQ3Jxb3Q2d09JVmxEN1FidTBwVjBHVVdEVU9oSHc0bll6MXA0Yk1haERlNUprU3ZOUGVOMUktUThEdXJwTy1hZUc5dXk4Tzlyb0IzLXVqRk9ZS3pXeWhZVTJPaTQtQzZsRTRpMXl2WElZS0pJaTN2YzBCb2d1Y0xOcU1oUTJyS2NHSFF6dXpVQVBnVGxQbWJDa000LUJBYnBZZExHbmduaTBKNExWWllLT0wwY3RxTDJLZXNRM0RMU2JxZw",
-          "published_at": "2026-12-05T05:30:00Z",
+          "article_id": "art_1a7750b55695beaa",
+          "title": "Migrant Surge in Spain’s Ceuta Sparks Border Crisis",
+          "title_key": "migrant surge in spain s ceuta sparks border crisis",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTLUQzWnowUnVwV1BlMjZxenhIMVRhWGRPZGZINGpXVWEyZFFqRk5OaUJ3Q2t1WjUyUnlNQWJWSENCSWJWSlJ5b1NGNU45dw",
+          "published_at": "2026-12-06T07:53:14Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -221,21 +193,21 @@
           "tier": 1,
           "official": false,
           "weight": 1.0,
-          "topic": "melilla",
+          "topic": "ceuta",
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
         }
       ],
-      "importance": 4,
-      "operational_impact": "NONE",
+      "importance": 66,
+      "operational_impact": "POTENTIAL",
       "operational_eligible": false
     },
     {
       "event_id": "evt_0dacb0fd3458c604",
       "topic": "melilla",
       "first_seen": "2026-12-05T02:48:31Z",
-      "last_seen": "2026-12-05T02:48:31Z",
+      "last_seen": "2026-12-06T04:45:27Z",
       "headline": "Miguel Marín, vicepresidente de Melilla: \"Creemos que hubo compra de votos; el modus operandi es idéntico al de 2008\"",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
@@ -278,6 +250,70 @@
           "title_key": "miguel marin vicepresidente de melilla creemos que hubo compra de votos el modus operandi es identico al de 2008",
           "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORDhLRDBIcUh1Wng3LUVBUHMtV2drbFJZYUhrN1Fqbmw0MkoxY1VhSklhMzIwVDN6dlNuWFg4X1ptWEo5LWlfNktwd2ZyZ1RoM2ZUYTh0TUpodVV1LWJXZ2pFa0lPbDgweU85Zzd2X0RyenBUY01zTHFWWjdneG9xeGJwTVZFUXlDYlpfUzBEVm5LeGppNjRzZERLOGVNQ0N3LVdhNXRnc2JEUGlzRFZVODRnMWs2WWJ2Ry0zMGNwbGtCeDh4WHVHd3BRcGZCU3dRbms3WlhBYnRGZERCMElsNU02YzhUSGtsTVJDLVBnZmFEenpF0gGIAkFVX3lxTE5Xdy1BUmpGMTFqZjRLYmp4M21qLUlDd1lZanFMRnNfR1VHLVEwTTJqajQ1b0VoM1B3WVg3M29ncUFuc3J5aVFyWHJtVDU3SDQ2Z0pqUkc0UmVTSjZnc2pJbFh1SVZYUXZqMFRFRmpycHFUZ2E1YWRJMXRxMjdwWnVSNF9YaHdmQmZheEdqR09DaWoySDE4bzhSSHJ2djI1SENzdzF3b3U4ajRaeERyMmxqVWRMRFVRUklERzZXUHVjZHpxMllvQ2t6cTBKNmF0MUhMdW1LZ2t5QUhKTHE5OUFGSklZeXFGajRTY1N5X3ltRkc2Qm1TdTRWTWFOdTVqN0xPTk0xejgzLQ",
           "published_at": "2026-12-05T02:48:31Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_6183cd3d22f06ee7",
+          "title": "Cerca de 5.000 marroquíes que no vivían en Melilla llamaron al censo el 29-N para saber dónde tenían que vo...",
+          "title_key": "cerca de 5 000 marroquies que no vivian en melilla llamaron al censo el 29 n para saber donde tenian que vo",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOUs2bmZycjRwa3BDQWRERjFTNHM1OEtUSUN4eEVVZ2hoYlhxcUFyaHNBUG1qajlHYWROMmdjX0ZlSmVxNkNsMGM1Z1p1TjdGTnF1RkVLTGFhbldwLUFzcHBmTFRqS1Nrd0p1VGhUMkNjSTJYT0dEa180SlhIdFMwalN5M2hQSkpZdEpPQ24ybHJRM0QyajJISEUzU2FsSlc0Q0ljUkhXLVVpZnRqUGJBakY1OGpQTWg3RmZqWGtOakpRcld0M0FoUTkwaWo5YlhxSTV0WV9rNVDSAd4BQVVfeXFMUHlhSV9SYW5QNnM2WTVyZEhPcUN2a1lYRG43NWd4Y1RFTG95SUxYbllYRWVWVnctWWF6NEItYzBDamdsWnRJQ1Vaa0V4WWRhalVzZ09hOWtaS2lBRGZUZV9hWkZMaE1Jb2VXeDZDVDVXYW0tMWVneU5xbkU1Z1ZTcTIxamoyZHpnbGZ1dlE3TV9SVDZtbS1uTzlXQ3Qwb1l5QkZhNFJZYWNUa1M4RFl2TUpZaThTSDhYSks1ZDEzdlZlWEhrVXRzSlJzdWdXakNlYnpGRFkzMlVzSkdubTVR",
+          "published_at": "2026-12-06T04:45:27Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_28e16e6964f3cc3a",
+      "topic": "melilla",
+      "first_seen": "2026-12-05T05:30:00Z",
+      "last_seen": "2026-12-05T05:30:00Z",
+      "headline": "Marruecos condena a 20 años a dos jóvenes por intentar entrar en Melilla",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_7236229c7bd144b4",
+          "title": "Marruecos condena a 20 años a dos jóvenes por intentar entrar en Melilla",
+          "title_key": "marruecos condena a 20 anos a dos jovenes por intentar entrar en melilla",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX2hid09yOFU4cUVsTUdNeVFyRWRfRm53MXptcTNHNU0wblNyUGlMQklXdU1qRzltdWFiU3RwV0dudDU5OElxcjBvanBXOWJRT2lsZl9qZHozRkVMX21hSU5RbGsyWmE4aUZ3R3U5cS1VRmFtVHp3akdUV1B1UUpkSlVYX2szVzh5dFQwNllWRkJpNTFYS2loSmdyY0RvdmpwSGZwUjdpREF5d0tMVXY1Tl8wdE1mc0pMUE5ZNUk2bk10TEp5anN0T2JkeG1vdjB4YVFRNExR0gHbAUFVX3lxTE56N2h6cE9aSEJMZkNrNm5BdkluWExFNGFoQ3Jxb3Q2d09JVmxEN1FidTBwVjBHVVdEVU9oSHc0bll6MXA0Yk1haERlNUprU3ZOUGVOMUktUThEdXJwTy1hZUc5dXk4Tzlyb0IzLXVqRk9ZS3pXeWhZVTJPaTQtQzZsRTRpMXl2WElZS0pJaTN2YzBCb2d1Y0xOcU1oUTJyS2NHSFF6dXpVQVBnVGxQbWJDa000LUJBYnBZZExHbmduaTBKNExWWllLT0wwY3RxTDJLZXNRM0RMU2JxZw",
+          "published_at": "2026-12-05T05:30:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -747,11 +783,11 @@
           "description": ""
         },
         {
-          "article_id": "art_254ae15c485a07ff",
+          "article_id": "art_df76bb3e6c61b3a2",
           "title": "La coalición PSOE-Marruecos arrasó en Melilla: todos los indicios de una nueva traición - El Imparcial - Diario liberal e independiente",
           "title_key": "la coalicion psoe marruecos arraso en melilla todos los indicios de una nueva traicion el imparcial diario liberal e independiente",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTNTeTMtYllhSXNYZFZYX2wtSUZoX2dnVC1kdTVmNmtNRFJXMzdCcTlVRnIzbjVaSXZBUkRQUmlEeldzT0RJdHlvRVZobnBZeGdMdW1hYy1LMVQ2NURHOTFxWEVGZHhRd0hqUkdDSmx3NWtkV2s1aXVJY25RRk5TVXg3ZGw1aWUtQXVHc1gzM1owSVpNcDF5eW44a3VtNzAwMEM1SHZfekxsNE00MUlaanJUNTNqNnF3Snd3RHBnX3I1RS02c2JIRnphd21WNU9LQXRNM0QxcGtFQQ",
-          "published_at": "2026-12-02T18:08:04Z",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN3BMcDFnSmxlSy02eEFxb2V6U1lkMy1xczJkcXd0a0xuMlBuNXFOOHp6M2xfR1dXVkdxRHUta2JsMmh2Z1h0c3RnNkZRZXVSSDVBNnUzM0lxdXFCQ2N5V1NUWVA0R0RKYkhqaHI3Q2Z1dnprOFhSTW1DZFZjSjNqM1haNDJqNFdGLWJLTk95bnNnYkZzeEpQZmxOQ0VtUnBxNTI5WllzN2VZTGY4VjZrcndheVNsekNSb0FwY2hHcGxIajJjZ1pCbWp0ZVcydw",
+          "published_at": "2026-12-02T18:15:47Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -888,52 +924,6 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_72c0e3bbea6855ba",
-      "topic": "melilla",
-      "first_seen": "2026-12-01T17:39:22Z",
-      "last_seen": "2026-12-01T17:39:22Z",
-      "headline": "El Gobierno de Sánchez autorizó que marroquíes con nacionalidad española cobraran el IMV sin residir en territorio nacional",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_6be6989f847bd2bc",
-          "title": "El Gobierno de Sánchez autorizó que marroquíes con nacionalidad española cobraran el IMV sin residir en territorio nacional",
-          "title_key": "el gobierno de sanchez autorizo que marroquies con nacionalidad espanola cobraran el imv sin residir en territorio nacional",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMDFRdWk2bUZ5M3ZsakFOTmx1eWQzQ1lrUkRVaXBiTks0aFZ5dW1Bb0ZscWprVXYtZVpSaHlDM0dYeHd2azE3VGlYb19RZC16LVJ5cTh1elJHVDYwVlNtajU3c0EzNC1kay1BMjVtaEhNbHhCSU9vel90ZEdmTEdKLXZXeEhiT0ZRZzEwSEJLa3NCNEJ3TE1VN1hGSXJ0dzRuVm1teFc3MVZXTFgtSW91Tzd6Yk9HUUpVYzAwVjVRdWJUSy1FMFNDcmZGekF3ZUN5WnY3QnJYa0JnYXBKdVg3OWVwelhyS211dUF1cUcwaUtnbUtvY0piMnNYcF9UTHBr0gGUAkFVX3lxTFBsaC1ObU5aSFE1WUhiUnFqUEdRNFlra0hZUXlSU20zalhRdXg0ZENqQm1ZaklFeC1HeWtkd2lVdzVhbVlHbjdLU2xQUWJKWkhqLUJVVlRKQlZxTVZmZFRLUFlORlIwaDhId2lLazBoUGlaX3NXNTNVeFVvSE56dlJYcXhCM2tuWEJCVXM1OTdCZTJFMjRmYk1yTmxMTjJ3emtrSC0yMkZKUWtmSjNGMTRzVXhpSVhxN3FoRHdROWt4Q2EyM29zeXhaMmliT0poZTktMmx2d0dpUHFmMFNSSUtSUlpoT205OTdiQS13VDhaOVEzSXZTd09yRE9UVHptZXVORzI0c0c5V0YzSHlVWHFaUXZWWQ",
-          "published_at": "2026-12-01T17:39:22Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
       "event_id": "evt_4de9cfdb98acd44c",
       "topic": "relations",
       "first_seen": "2026-11-28T19:26:03Z",
@@ -956,24 +946,6 @@
         "unknown"
       ],
       "articles": [
-        {
-          "article_id": "art_079907b5bc447e5b",
-          "title": "Marruecos guarda silencio tras la victoria de Feijóo y mira con cautela al nuevo Gobierno de España",
-          "title_key": "marruecos guarda silencio tras la victoria de feijoo y mira con cautela al nuevo gobierno de espana",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTzF5RHJZNEFEbjJBQ0t3TUpHYVc1ZnJuLUg4a0phM1ZHVG5DbkNiS25nUUNOX0FjbFdteGJkSFBkVS1JcFRJaWlsdk5XMDRrUXZMYWZHSmdEZUpkSW5tcFlKREt0VkxBcWdGbjdpeVZKcE16OGVmT0htSmJVaGU4cEVZbFZqUTJXT2hDZjV2dEVHX0d4R2xTQ1RlV1JpNUhkNU5iVFNSNmxkdElTOXhpQXB30gG3AUFVX3lxTE1aSWhxS0JBMlR1ZE1hMUduUmxTbXlGMW9ILWdZbEVnYVhnOC1HSDhNeFpic25UOThRanVrNVVYN3E4YXMyek9wOWVBeU5sN0F6a00tRWhVZkh4YmlsUlY0N2VRakZNeGdWbjJNSVJTRllyX2JpZjF1Y1pldlVhSUtXSDQ3VTVtRk5CaE5wVzB2ckg3SzFFdUs3OVVacGlSQjlaaWMtUHJ5REdxM3p1SHRtNjZEZWVXWQ",
-          "published_at": "2026-11-30T10:23:37Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
         {
           "article_id": "art_36940de48b791ecb",
           "title": "Marruecos ante un nuevo Gobierno PP-VOX: Ceuta, la invasión migratoria, el Sáhara y el Mundial, en el tablero de una relación bilateral bajo presión",
@@ -1142,9 +1114,9 @@
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 3,
     "SINGLE_SOURCE": 1,
-    "UNCONFIRMED": 13,
-    "TOTAL": 17
+    "UNCONFIRMED": 12,
+    "TOTAL": 16
   },
   "article_count": 36,
-  "event_count": 17
+  "event_count": 16
 }

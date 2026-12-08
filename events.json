@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T02:12:03.935044+00:00",
+  "generated_at": "2026-12-08T13:22:09.629347+00:00",
   "events": [
     {
       "event_id": "evt_8afe74ecde2da49e",
       "topic": "melilla",
       "first_seen": "2026-12-06T12:40:02Z",
-      "last_seen": "2026-12-08T00:37:15Z",
+      "last_seen": "2026-12-08T00:37:36Z",
       "headline": "Tres furgonetas trasladaban a votantes residentes en Marruecos desde la frontera hasta su colegio electoral en Melilla",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
@@ -49,6 +49,24 @@
           "title_key": "tres furgonetas trasladaban a votantes residentes en marruecos desde la frontera hasta su colegio electoral en melilla",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeTMyZ0RFanJEaURnb1Q5YlVXUnl0b0tvYlBhNVZkUUZrYVhhb183VGE0RjRQVloxODJLN2IzV1RVTzAyUXhPSEV6YVF0ajBYV2dIa1MzN3Z1NjdqUVkwNTFfUnRYZDgyRU9PVTJnbWk2YnVySkFXZUZLNWswMHA2bTBleDhpdXl2MERpeGtSc0lUdy1aYkNRNUtWdDJRZDMtM3ZUbFp1czRMTHpId3N1Tmd1dTdZQdIBuwFBVV95cUxNR2pSQnhlMWNPbUdheU1NTVh6Y2hxNzBIX3dWQ25ST1QxVnFXNzdoRE5iMWt1UFE0VzN4MXdKaU1sdGx4MmR4dk5GUW0wdVlSSTFSbVRSMUhzbE5ncVF5T1Z3bDljSkt4MER6OUZvTFZZYnh5bzFuYWlQMW5pYl9JVHdHNVJjeFM1aVdaUTZwcGJOOXlxZ1NhM3hodGNtbGtkNjJ4alNCZ3VveXR1MHdfSjdQTE9MTFVoUVFV",
           "published_at": "2026-12-08T00:37:15Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_e6c266366f1ad4e5",
+          "title": "Propietarios de viviendas en Melilla facilitan a residentes en Marruecos poder cobrar ayudas como el ingreso mínimo",
+          "title_key": "propietarios de viviendas en melilla facilitan a residentes en marruecos poder cobrar ayudas como el ingreso minimo",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTkZVdk83YnI5Y19oVFNoRlppdWFWUW9WWmdoamF5RWZSNDYzaVlQZGlYZjdENFVpSnI4M2JxaElPcmpBWjFCMUh3cDFPSnh4N3BRdk9oZWxORkY0Nk5DYXlORmhNUjNyb2pKRzRnZ01FbVkwYzU0cDBKb0dDV0MyYVVoN2dIWlgxN3YycThGYXQ5SnFpc2F4d3JVU1d0SlR3SXMyV1lSU3pKZnRlYWdUZTQxcEdlSGfSAbwBQVVfeXFMTnU2OXd4Wm93NWRpT1lrb21UNzdnLUJxS3RpbTQyVk9nTkdJQlV1MnBHUXR4VW9yMHNpNF81SDhWa0lWeXY2UWZQRVdLa1ZUekVRUnkzWXdPbWVDaTgxa2pGNXJyUXhyM09YLS1vbWRaSnVuR09XSVlXQ1dsYk82SngzMFMtQmFKaVhxSE1TSFVFS1FZMi1UNmhva19TMHlFMXZMLU5yeUlBQnlIMW1FQVBUX3ljOTJlbUtXMkU",
+          "published_at": "2026-12-08T00:37:36Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -131,97 +149,6 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_3a31941d514d6b97",
-      "topic": "ceuta",
-      "first_seen": "2026-12-04T21:51:14Z",
-      "last_seen": "2026-12-06T07:53:14Z",
-      "headline": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
-      "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "SINGLE_SOURCE",
-      "verification_reason": "Supported by one usable source; independent corroboration is pending.",
-      "sources": [
-        {
-          "source_id": "euronews",
-          "source_name": "Euronews",
-          "source_domain": "euronews.com",
-          "tier": 3,
-          "official": false,
-          "weight": 3.0
-        },
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "euronews",
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_a82697b5ca229fe3",
-          "title": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
-          "title_key": "moroccan spies identified in ceuta a day before mass migrant crossing",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSU9IdWE5M2c4RnM4ZDhpZE5wYWRVSnVRMEhRNmZjWVFYa2M4aTdIQkpTR20xOHN0Wk5ZdzFQdGw5eTNfdXViVGE5UzR3WFFsR3lRcU9GQkMzRkVJcDJjazBxUzVUMHhOeFRIUHBjNnR2R0EyaE9wMVVYc0VaVHhFR1EzdjZYYVBIR05IcXZDS2tJd2ExWDFyYWVWQU5OQmZJTVE3cDFtejNOb0kyYVUxR0RpY3dPOVVTcUVfaXRR",
-          "published_at": "2026-12-04T21:51:14Z",
-          "observed_at": "",
-          "source_id": "euronews",
-          "source_name": "Euronews",
-          "source_domain": "euronews.com",
-          "tier": 3,
-          "official": false,
-          "weight": 3.0,
-          "topic": "ceuta",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_0af768ed2844b7b5",
-          "title": "Spanish police identify suspected Moroccan spies in migrant surge hotspot Ceuta",
-          "title_key": "spanish police identify suspected moroccan spies in migrant surge hotspot ceuta",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTkctWUhJYkNTNE1Ga0V4WnVQWlVfbnVCVTBXaDNjdlM3endTa0xrbFRsQ0lzLW9vdmdWR3NCbE9Ub2E0ZXRKaE9Ib2FpSVNlX1FtaGZtM25DUTJ4dnhKN1hGM0pjRHVXdXRLTzB6azdsRUkxQ2xQOE45LV95dmYtM0o1bjZHVHM",
-          "published_at": "2026-12-05T14:10:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_1a7750b55695beaa",
-          "title": "Migrant Surge in Spain’s Ceuta Sparks Border Crisis",
-          "title_key": "migrant surge in spain s ceuta sparks border crisis",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTLUQzWnowUnVwV1BlMjZxenhIMVRhWGRPZGZINGpXVWEyZFFqRk5OaUJ3Q2t1WjUyUnlNQWJWSENCSWJWSlJ5b1NGNU45dw",
-          "published_at": "2026-12-06T07:53:14Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 66,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
       "event_id": "evt_d2b690d48c8766a2",
       "topic": "melilla",
       "first_seen": "2026-12-06T04:45:27Z",
@@ -265,6 +192,79 @@
       ],
       "importance": 4,
       "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_3a31941d514d6b97",
+      "topic": "ceuta",
+      "first_seen": "2026-12-04T21:51:14Z",
+      "last_seen": "2026-12-05T14:10:00Z",
+      "headline": "Moroccan spies identified in Ceuta a day before mass migrant crossing",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "SINGLE_SOURCE",
+      "verification_reason": "Supported by one usable source; independent corroboration is pending.",
+      "sources": [
+        {
+          "source_id": "euronews",
+          "source_name": "Euronews",
+          "source_domain": "euronews.com",
+          "tier": 3,
+          "official": false,
+          "weight": 3.0
+        },
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "euronews",
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_a82697b5ca229fe3",
+          "title": "Moroccan spies identified in Ceuta a day before mass migrant crossing",
+          "title_key": "moroccan spies identified in ceuta a day before mass migrant crossing",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSU9IdWE5M2c4RnM4ZDhpZE5wYWRVSnVRMEhRNmZjWVFYa2M4aTdIQkpTR20xOHN0Wk5ZdzFQdGw5eTNfdXViVGE5UzR3WFFsR3lRcU9GQkMzRkVJcDJjazBxUzVUMHhOeFRIUHBjNnR2R0EyaE9wMVVYc0VaVHhFR1EzdjZYYVBIR05IcXZDS2tJd2ExWDFyYWVWQU5OQmZJTVE3cDFtejNOb0kyYVUxR0RpY3dPOVVTcUVfaXRR",
+          "published_at": "2026-12-04T21:51:14Z",
+          "observed_at": "",
+          "source_id": "euronews",
+          "source_name": "Euronews",
+          "source_domain": "euronews.com",
+          "tier": 3,
+          "official": false,
+          "weight": 3.0,
+          "topic": "ceuta",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_0af768ed2844b7b5",
+          "title": "Spanish police identify suspected Moroccan spies in migrant surge hotspot Ceuta",
+          "title_key": "spanish police identify suspected moroccan spies in migrant surge hotspot ceuta",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTkctWUhJYkNTNE1Ga0V4WnVQWlVfbnVCVTBXaDNjdlM3endTa0xrbFRsQ0lzLW9vdmdWR3NCbE9Ub2E0ZXRKaE9Ib2FpSVNlX1FtaGZtM25DUTJ4dnhKN1hGM0pjRHVXdXRLTzB6azdsRUkxQ2xQOE45LV95dmYtM0o1bjZHVHM",
+          "published_at": "2026-12-05T14:10:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 66,
+      "operational_impact": "POTENTIAL",
       "operational_eligible": false
     },
     {
@@ -327,10 +327,10 @@
           "description": ""
         },
         {
-          "article_id": "art_a078ef196245ba86",
+          "article_id": "art_e678a0fd35bb6215",
           "title": "Luis Mayandía explica como Marruecos puso una \"alfombra roja\" en la frontera para influir en las elecciones de Melilla",
           "title_key": "luis mayandia explica como marruecos puso una alfombra roja en la frontera para influir en las elecciones de melilla",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOLXpzYUJLTHFaa2x5Z3NfN1J1aThVcjVBazVtSEFrdTZuenJ3UHktZDlaM3laRUwzSnF2cmpvYjJfZTBNbnpsNnlabzN1UlVUS1ZyM0FzZkpRN29oRDBJNGVEWnI0SkhQSm51NlNKN2g5emlMekd4TEJQX25OUTV3U0t0SGtwSWVrVDdOd0hZeVVMWFJXLWtTU3JyZGpWSEhRLTVFUks4QmItMkJ4a0pDbjh0SzliOTltTUN5RjlsUDJLZlhQcnFNSVM1TzMxdkJ1aDNRbl9SdGJxZHZJYVMwNXRuN0NtNUZ4Wndzb180cllZSXlzbV9lcUt2SzVyeWNqQU96aXFn0gGQAkFVX3lxTE50ejVoOC0zY2NYbVVLQmxiWmFEaVNDVC15MWU0Ny1zRVh0T3A0Sm92LV9wQW1ZeE44bXNjbnBXc2haQVZFR3BYUnI0aXUyQ2RCeHFBQW9GdlhHV2t3dTd1Q0M2X3pzV053Z0FwY01ZRGlBWkR0WTFKbGhwMlV4UWRteTNhNjlrYzluOWNOT0ZOdWVwYnpJUGpfdGtqOU9UVW5vWU1qM2RBeElyVE40THVrejVpNXlEd0hHNy1lMzVZbVg1aE1Td3FkcFEtVWJZR1RoSnlMNnRwUzBWSWZFNXhpME1Yb1dsb1FhVnpNVHVnQ1k5dFdtRlpxMVRkNW9SSi13a0gzSjlYR2ExdDFfOWt4",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOLXpzYUJLTHFaa2x5Z3NfN1J1aThVcjVBazVtSEFrdTZuenJ3UHktZDlaM3laRUwzSnF2cmpvYjJfZTBNbnpsNnlabzN1UlVUS1ZyM0FzZkpRN29oRDBJNGVEWnI0SkhQSm51NlNKN2g5emlMekd4TEJQX25OUTV3U0t0SGtwSWVrVDdOd0hZeVVMWFJXLWtTU3JyZGpWSEhRLTVFUks4QmItMkJ4a0pDbjh0SzliOTltTUN5RjlsUDJLZlhQcnFNSVM1TzMxdkJ1aDNRbl9SdGJxZHZJYVMwNXRuN0NtNUZ4Wndzb180cllZSXlzbV9lcUt2SzVyeWNqQU96aXFn",
           "published_at": "2026-12-02T21:36:39Z",
           "observed_at": "",
           "source_id": "unknown",
@@ -386,24 +386,6 @@
           "title_key": "mientras se vuelca con nador en la frontera con melilla marruecos se olvida de castillejos en la de ceuta",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOFgtd0YxZTB1MVpSaEFWZXAxcl9wQTZkRDVIdTRtcVRtU3FxVWpVbXBDRVJ5NnRoa3RMUnprRE80VEpodFo4aEMxazQwby02VVAyNmdtRnhaaER1ajU3bEpQZmxMVzdXWGl4a2hIOEZjOW1PNVNkcFQ2S0IxaGFLLUNoM3A1Sm5tUkpOS0dWY29BTWx2el9xWVZIaXVkWlFERG1reFBGVGdEWGVnOGpKMWlQQWtvNzVoVktyWDdpX1MxZFpiOG5DdmNHclF6VW15TFM1cFlfdDfSAewBQVVfeXFMT25FTmwxYlJWbFc2M3kzbzVHM25UVU1hdWJOM2gxb2NIX3lsR1phbnZuR0hhZHhBOGNoZFE5WFFnYlk5VllheUNKRzdaU1czR1lTZHFZUXlMR195WXluSkNFZTBlUlRVQjVuTDZ4SjhudDEwaDN3bkZVNzVTcnJ1UVBXYTAwWjFIdzZQN002R01tM1VaLUpCU0tfOWJTVGtxX1hyZXR2Tm56eldhMGY4SDVmWEVvckFzNlhVMlllRVBlckZ2LWRqNGR0MGxEN1dzOHhmQkJ3MG9TTTR1YmVvbDR4cDk0RUluUFFFa20",
           "published_at": "2026-12-03T13:30:46Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_324e9454d37f8997",
-          "title": "Vivas exige contundencia frente a Marruecos: «La soberanía de Ceuta y Melilla no se discute",
-          "title_key": "vivas exige contundencia frente a marruecos la soberania de ceuta y melilla no se discute",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVW9pTlNDUWQzWjB6Rlladk82UTBHMVlaaG0ybzZHb05KTmY2UEhQQ1dndTVURmY0WEtvNTBpMlZVVUNrWkUzS1MyZlM3cTBKeGRyVW5pa2gxbkZPckNfN21OVGFoeXJLU1ZILTFvbjQyR01RNFdCVklyM25ocWtyVVlrRUtFSThWeTdCckVLTzVsYzZSRmpoZ3NLLXh3QmZ2SjkxMGc0MHhFUTBKQnM1TnNB",
-          "published_at": "2026-12-03T20:52:49Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -660,52 +642,6 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_ef04974db66aa880",
-      "topic": "melilla",
-      "first_seen": "2026-12-02T18:15:47Z",
-      "last_seen": "2026-12-02T18:15:47Z",
-      "headline": "La coalición PSOE-Marruecos arrasó en Melilla: todos los indicios de una nueva traición - El Imparcial - Diario liberal e independiente",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_df76bb3e6c61b3a2",
-          "title": "La coalición PSOE-Marruecos arrasó en Melilla: todos los indicios de una nueva traición - El Imparcial - Diario liberal e independiente",
-          "title_key": "la coalicion psoe marruecos arraso en melilla todos los indicios de una nueva traicion el imparcial diario liberal e independiente",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN3BMcDFnSmxlSy02eEFxb2V6U1lkMy1xczJkcXd0a0xuMlBuNXFOOHp6M2xfR1dXVkdxRHUta2JsMmh2Z1h0c3RnNkZRZXVSSDVBNnUzM0lxdXFCQ2N5V1NUWVA0R0RKYkhqaHI3Q2Z1dnprOFhSTW1DZFZjSjNqM1haNDJqNFdGLWJLTk95bnNnYkZzeEpQZmxOQ0VtUnBxNTI5WllzN2VZTGY4VjZrcndheVNsekNSb0FwY2hHcGxIajJjZ1pCbWp0ZVcydw",
-          "published_at": "2026-12-02T18:15:47Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
       "event_id": "evt_23e392f5a940d7e5",
       "topic": "melilla",
       "first_seen": "2026-12-03T02:31:58Z",
@@ -752,6 +688,24 @@
           "title_key": "imbroda sobre la victoria del psoe en melilla marruecos facilito pasar la frontera facilmente",
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOcmhtRDhZUkdmdi1qbHo5Qno2Tnhjb3RUOEdMVDc3RzhmaEF5N2ktR2lJZE56Z3dmR0FXT0pvU1RmNEgtbkx4czNpclFMUzAyWGFZdVN6WEJudnJHSk1qLV9UMXhzWFdxNXJyT1hlcjJIeG4xTnVSUkxFQjZyNWxXSVdOYmhlbHB6SW1YbXJQalRWVnNGRHZqY3JRVF9QX3VieWU0YVkwaVlrdmlvTUFIaEN6UnZzOVFtc1hlZHpuMGdOaElkRFBEUFRwS3JXRDdPUm0wbmVZUGR2enBFU29DMk9mcmprTVVDSXBUeFp1ZXBmQQ",
           "published_at": "2026-11-30T17:41:59Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_22a640ca43f38a1c",
+          "title": "Marruecos facilitó el cruce de votantes a Melilla, donde Sánchez logró un histórico 50%: \"Entraron, votaron y se fueron\"",
+          "title_key": "marruecos facilito el cruce de votantes a melilla donde sanchez logro un historico 50 entraron votaron y se fueron",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbkhRRWoxTmg2bTRxbm40TndxQjhRTEo5bVNaVTN3TW5tbWxrSks1TTYyTzdhQWpnUE1zVUhhd0NGb2pybGJndWJWOHJ1a2ZHcVVaRV9fMDBWWVVGWVNnWEdIWEw1dVhxZk1JODhKSkZiSVU0dTVLbUNLTE9ZMXQyMDhpQU1kZTRTckJra01ibXpZYVkyVmpQeFhSb1Y4bFBXS3l4UG4tQV90X05jWGh5SlY0S08wZ3BrS0NpRFNHMGZSeFhfS3lMX3ljZjJPenE3djFRdVBNQ2xzX2VNZDUybDhkVdIB6AFBVV95cUxPVVRUcm5CdkRoSlc5RklLVHdiNlZYUXdWNzM4dVdpMVYxWUlUbWNBbzRKdi1KYUFHMkFxNDdQYjhHYXdJZklmSFVYaDRTcmlUZ2NMZnJ2R21WSElmdGc0bU1SNFJBR3c0Q1NjaVlEaXVHRzBzMUl4QkhvQ09lQ0tIakVNdzVSbzNPUVlQSDZxVUpaMG5pSW04aEVsMllPaU4wVlBJSXZpYWl5aXc2MTFBTkhnQlZMbDlsOVZVRkhoSUhXODhhdWRyc1RFQTlQQVMxbE9CTXZTTUx0b1BKaXZyWWZoX1JMSTVZ",
+          "published_at": "2026-12-01T04:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -824,9 +778,9 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_4de9cfdb98acd44c",
+      "event_id": "evt_2a7389fbab5ca0a7",
       "topic": "relations",
-      "first_seen": "2026-11-28T19:26:03Z",
+      "first_seen": "2026-12-01T09:09:58Z",
       "last_seen": "2026-12-01T09:09:58Z",
       "headline": "Marruecos ante un nuevo Gobierno PP-VOX: Ceuta, la invasión migratoria, el Sáhara y el Mundial, en el tablero de una relación bilateral bajo presión",
       "classification": "UNCONFIRMED",
@@ -846,42 +800,6 @@
         "unknown"
       ],
       "articles": [
-        {
-          "article_id": "art_3e806c52e8cc5483",
-          "title": "Marruecos pide al próximo Gobierno de España que mantenga la relación estratégica: \"Tenemos todo por ganar\"",
-          "title_key": "marruecos pide al proximo gobierno de espana que mantenga la relacion estrategica tenemos todo por ganar",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYmR5dElRME1XMmxtVnNSdF8wTWhYempsUVFKclhLZHlGZ3p5SEc0dkJJaUFaWlRCYTdCS01Db21CZ3UtOGdJU2JLOTRYaVZON0ZNZ0RSUXZXYy1PdDlKYjFqUUZsVk9YXzRiSHpxUHFPeXJuT00zZURVQ2h3TEQ1WDRWQVYwZGdvR1hmUi1xTEtJXzBrT2xRaHRBUjBaR2lackgwbzVWbUw1U3lBZVU0X21Ob204eXRlN3B2OHphTFBTempZUkZlWTBSbFAteklDem1mbEd2UHRfQXJPdlU2QnM0andycm1EYy1XSjFCTEbSAYQCQVVfeXFMTldPZng1U1NfczhZeVVza1NvYWx1MTVmV3pQUjgtSUkzazdGcW41YlpXTmEzUWZNd1dSMGZNWEl3cGMtdFVvempiSzhvZ3lPV1A0Qk5yaE14bUtuQXpTVExXbzlOczgwWG94RGVwdWFGS0NvblVBQUJFNVRDVUNHTjVsY3pRRjFsVXMtOS1BWkZBUF9Ja3BIVm9aSEJna3VqVEh1U1d4UlA0aXJtRWFSVVpna1M1VnF1QkNEUGZRUmstUVRJekdrdUJUQnFnc1B4aHRNV0cyOFA0OFF1WERIMjRqUlRnRzdmZXBCWW5FQmtZUDhnM0sta2kxbXpla1BBRWI4Ukw",
-          "published_at": "2026-11-28T19:26:03Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_079907b5bc447e5b",
-          "title": "Marruecos guarda silencio tras la victoria de Feijóo y mira con cautela al nuevo Gobierno de España",
-          "title_key": "marruecos guarda silencio tras la victoria de feijoo y mira con cautela al nuevo gobierno de espana",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTzF5RHJZNEFEbjJBQ0t3TUpHYVc1ZnJuLUg4a0phM1ZHVG5DbkNiS25nUUNOX0FjbFdteGJkSFBkVS1JcFRJaWlsdk5XMDRrUXZMYWZHSmdEZUpkSW5tcFlKREt0VkxBcWdGbjdpeVZKcE16OGVmT0htSmJVaGU4cEVZbFZqUTJXT2hDZjV2dEVHX0d4R2xTQ1RlV1JpNUhkNU5iVFNSNmxkdElTOXhpQXB30gG3AUFVX3lxTE1aSWhxS0JBMlR1ZE1hMUduUmxTbXlGMW9ILWdZbEVnYVhnOC1HSDhNeFpic25UOThRanVrNVVYN3E4YXMyek9wOWVBeU5sN0F6a00tRWhVZkh4YmlsUlY0N2VRakZNeGdWbjJNSVJTRllyX2JpZjF1Y1pldlVhSUtXSDQ3VTVtRk5CaE5wVzB2ckg3SzFFdUs3OVVacGlSQjlaaWMtUHJ5REdxM3p1SHRtNjZEZWVXWQ",
-          "published_at": "2026-11-30T10:23:37Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
         {
           "article_id": "art_36940de48b791ecb",
           "title": "Marruecos ante un nuevo Gobierno PP-VOX: Ceuta, la invasión migratoria, el Sáhara y el Mundial, en el tablero de una relación bilateral bajo presión",
@@ -1041,6 +959,88 @@
       ],
       "importance": 55,
       "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_4de9cfdb98acd44c",
+      "topic": "relations",
+      "first_seen": "2026-11-28T19:26:03Z",
+      "last_seen": "2026-11-30T10:23:37Z",
+      "headline": "Feijóo, sobre la relación de España con Marruecos: «No podemos considerarlo un aliado. Si no nos respeta, aplicaría la Constitución para desplegar el Ejército en la frontera»",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_d84227c03025e6f7",
+          "title": "Feijóo, sobre la relación de España con Marruecos: «No podemos considerarlo un aliado. Si no nos respeta, aplicaría la Constitución para desplegar el Ejército en la frontera»",
+          "title_key": "feijoo sobre la relacion de espana con marruecos no podemos considerarlo un aliado si no nos respeta aplicaria la constitucion para desplegar el ejercito en la frontera",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHo5QVJja1g3bElCaGpCUWV4U2t3cTdLZmR5M2o5U1NPS1hmbmF1dHdOSGtCSFoyS1UzaVBtZXZocjBrLUVjb0VwVjQtelU5LTQtZ1ZRYmV4eHM4dlJaUEdHMnNjcU16UlU4NjVXMU50a0ZQTEVZT29CVldWamZjdW1qUkkxYi05SkJBbjNsUnVhdTc0dkV2QzkwZXNFNjFqUTJpQWJ3SDVlX01r0gGyAUFVX3lxTFA2V2RSVVJnTGVZLVp2MzMzcjFwVGpZREVObENrR3hobUxiQVl6QjlCLW5EclhWcXotX3JKQVhhRlVVVXhPMnB5T2FmNXYxVnFMVkVaSl9NaF8wYlU0bC1JY3MtUzM5LUk0X0VBcGpCNXZmaTNCQkFQa1ZUX29VRW9pejNZSW9VYjREcjNhMEtQVjZxNloxWDRDaVpGb1JzS1dUbkhDWkZsOUM1UDRYM19ZbXc",
+          "published_at": "2026-11-28T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_3e806c52e8cc5483",
+          "title": "Marruecos pide al próximo Gobierno de España que mantenga la relación estratégica: \"Tenemos todo por ganar\"",
+          "title_key": "marruecos pide al proximo gobierno de espana que mantenga la relacion estrategica tenemos todo por ganar",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYmR5dElRME1XMmxtVnNSdF8wTWhYempsUVFKclhLZHlGZ3p5SEc0dkJJaUFaWlRCYTdCS01Db21CZ3UtOGdJU2JLOTRYaVZON0ZNZ0RSUXZXYy1PdDlKYjFqUUZsVk9YXzRiSHpxUHFPeXJuT00zZURVQ2h3TEQ1WDRWQVYwZGdvR1hmUi1xTEtJXzBrT2xRaHRBUjBaR2lackgwbzVWbUw1U3lBZVU0X21Ob204eXRlN3B2OHphTFBTempZUkZlWTBSbFAteklDem1mbEd2UHRfQXJPdlU2QnM0andycm1EYy1XSjFCTEbSAYQCQVVfeXFMTldPZng1U1NfczhZeVVza1NvYWx1MTVmV3pQUjgtSUkzazdGcW41YlpXTmEzUWZNd1dSMGZNWEl3cGMtdFVvempiSzhvZ3lPV1A0Qk5yaE14bUtuQXpTVExXbzlOczgwWG94RGVwdWFGS0NvblVBQUJFNVRDVUNHTjVsY3pRRjFsVXMtOS1BWkZBUF9Ja3BIVm9aSEJna3VqVEh1U1d4UlA0aXJtRWFSVVpna1M1VnF1QkNEUGZRUmstUVRJekdrdUJUQnFnc1B4aHRNV0cyOFA0OFF1WERIMjRqUlRnRzdmZXBCWW5FQmtZUDhnM0sta2kxbXpla1BBRWI4Ukw",
+          "published_at": "2026-11-28T19:26:03Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_079907b5bc447e5b",
+          "title": "Marruecos guarda silencio tras la victoria de Feijóo y mira con cautela al nuevo Gobierno de España",
+          "title_key": "marruecos guarda silencio tras la victoria de feijoo y mira con cautela al nuevo gobierno de espana",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTzF5RHJZNEFEbjJBQ0t3TUpHYVc1ZnJuLUg4a0phM1ZHVG5DbkNiS25nUUNOX0FjbFdteGJkSFBkVS1JcFRJaWlsdk5XMDRrUXZMYWZHSmdEZUpkSW5tcFlKREt0VkxBcWdGbjdpeVZKcE16OGVmT0htSmJVaGU4cEVZbFZqUTJXT2hDZjV2dEVHX0d4R2xTQ1RlV1JpNUhkNU5iVFNSNmxkdElTOXhpQXB30gG3AUFVX3lxTE1aSWhxS0JBMlR1ZE1hMUduUmxTbXlGMW9ILWdZbEVnYVhnOC1HSDhNeFpic25UOThRanVrNVVYN3E4YXMyek9wOWVBeU5sN0F6a00tRWhVZkh4YmlsUlY0N2VRakZNeGdWbjJNSVJTRllyX2JpZjF1Y1pldlVhSUtXSDQ3VTVtRk5CaE5wVzB2ckg3SzFFdUs3OVVacGlSQjlaaWMtUHJ5REdxM3p1SHRtNjZEZWVXWQ",
+          "published_at": "2026-11-30T10:23:37Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
       "operational_eligible": false
     },
     {

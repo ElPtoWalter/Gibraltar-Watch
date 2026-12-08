@@ -1,39 +1,40 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-08",
   "headline": "Ceuta y Melilla: qué aportan los titulares y qué falta comprobar",
-  "summary": "Selección automática de 2 referencias de 2 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
-  "published_at": "2026-12-06T16:39+01:00",
-  "updated_at": "2026-12-06T16:39+01:00",
+  "summary": "Selección automática de 2 referencias de 1 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
+  "published_at": "2026-12-08T19:25+01:00",
+  "updated_at": "2026-12-08T19:25+01:00",
   "source_count": 2,
   "indexable": false,
   "edition_label": "Cuaderno de las dos orillas",
   "edition_slug": "shores",
-  "fingerprint": "c473aef9f569598230c7",
+  "fingerprint": "fb3741bd8f306f7c0ba2",
   "editor_engine": "rules",
-  "editor_assistant_status": "gemini-validation-es",
-  "assistant_status": "gemini-validation-es",
+  "editor_assistant_status": "insufficient-sources",
+  "assistant_status": "insufficient-sources",
   "validator_version": 2,
-  "factual_packet_hash": "2c7b5dfb26401d93d8edd197ef7d269f6c6cbf879c44eeab11189c9854c2f9ad",
+  "factual_packet_hash": "1df543797f03f3e5b86e42e96917fad8df00ec9495e0732391f209d18228c212",
   "event_ids": [
+    "evt_001cafb35033a9ea",
     "evt_3a31941d514d6b97",
-    "evt_09527cbba96716ec",
+    "evt_23e392f5a940d7e5",
     "evt_31b0ccf05af8c2a9"
   ],
   "source_ids": [
     "euronews",
     "unknown"
   ],
-  "timestamp": "2026-12-06T15:39:20.272070+00:00",
+  "timestamp": "2026-12-08T18:25:10.851102+00:00",
   "fallback_used": true,
   "verification_summary": {
     "CONFIRMED_MULTI_SOURCE": 0,
     "CONFIRMED_PRIMARY": 0,
     "CONFLICTING": 0,
-    "DECLARATION_ONLY": 2,
+    "DECLARATION_ONLY": 3,
     "SINGLE_SOURCE": 1,
-    "UNCONFIRMED": 12,
-    "TOTAL": 15
+    "UNCONFIRMED": 13,
+    "TOTAL": 17
   },
-  "date_label": "2026-12-06",
+  "date_label": "2026-12-08",
   "slug": "actual.html"
 }

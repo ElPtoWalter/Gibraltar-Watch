@@ -1,7 +1,135 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T13:22:09.629347+00:00",
+  "generated_at": "2026-12-09T00:48:34.877812+00:00",
   "events": [
+    {
+      "event_id": "evt_54cd5f5bd3eb9517",
+      "topic": "melilla",
+      "first_seen": "2026-12-08T23:30:27Z",
+      "last_seen": "2026-12-08T23:30:27Z",
+      "headline": "El tufo del pucherazo en Melilla y el voto exterior",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_7b06823aca9e70da",
+          "title": "El tufo del pucherazo en Melilla y el voto exterior",
+          "title_key": "el tufo del pucherazo en melilla y el voto exterior",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWDhsVVNHRFF4aUN3aWxKc3U0ZnNvaXRHNExELW5uT0NvV3pBYmYyTExrT085RHZ3UHB1MTB5RFRnbGhvWmRNbHdSbHUxcm05Skl4Y2x1YzkxV3FsMUVVUFNwbFl2dzU0Mm83OFF0MFB3dTU4ZXctQmZZdkZMelBKQTRGM295cmR2WVowVTRkUF9vc3dPaHdLc04wclFQRVVwaU85TUUxSE7SAbwBQVVfeXFMTnJ4OW1xNFB0ZllFLU52N21STkxPN3RnVHhMTnZGUXlpM0QwU0luR0ZnZWdqNUxVbzJ6SmVqNFFJNXZQVDZIa1J1Zm5ERWowbjNfLUsxcnhtQ1d5bVVUeWtDWjdEYUlrZWFhOE5pWlFicnNDZVFrakdSSEVuZ1A1Z0dER2EyVWhDanZ6bDNNcmZpazA3SEZWZ29STWRfZmY4enhKQmpsUDVRdEU5UFRnSmMwaExzU3pCR0FTSDQ",
+          "published_at": "2026-12-08T23:30:27Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_001cafb35033a9ea",
+      "topic": "relations",
+      "first_seen": "2026-12-06T10:46:17Z",
+      "last_seen": "2026-12-08T16:44:43Z",
+      "headline": "Marruecos se convierte en el destino no europeo favorito de los españoles para el puente de diciembre pese a las tensiones con España en relación a la crisis de Ceuta",
+      "classification": "DECLARATION",
+      "verification_status": "DECLARATION_ONLY",
+      "verification_reason": "The record is a declaration and is not treated as an operational fact.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_05c1fd7d28ff7eb0",
+          "title": "Marruecos amenaza con poner en riesgo la cooperación con España tras las informaciones sobre sus agentes secretos en Ceuta",
+          "title_key": "marruecos amenaza con poner en riesgo la cooperacion con espana tras las informaciones sobre sus agentes secretos en ceuta",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQclZqZEJva1QxS3pVWGRockdPN1pJeWo0TkJWNHNpd3d0MFNyY2hRQ3ZUajBHSHg2c1ktMDZIbnBoTVVNbXB1NlFvM09yVk1HWTBZZWVtYTBFUVFSSUtLSDRITFE1SWJVbmp4RW0zVmZPeFhVaWhteEViNm1PdWE1UmxZdGhVT2Y2MEllVjhDOFdpdnRYM0xITlJwdGRBWmQ1azFCUDdKYTFuejNDWnBKR2g5TVk5RVIybU5kbWVtRUhCWDl4Q0ZybFRqUlRsS2dZQVhPNXJtRFdyVDc3cWc",
+          "published_at": "2026-12-06T10:46:17Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "DECLARATION",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_4399b9c9d95c4752",
+          "title": "Marruecos se convierte en el destino no europeo favorito de los españoles para el puente de diciembre pese a las tensiones con España en relación a la crisis de Ceuta",
+          "title_key": "marruecos se convierte en el destino no europeo favorito de los espanoles para el puente de diciembre pese a las tensiones con espana en relacion a la crisis de ceuta",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOMEo5ejRBRXVHejhRRmtGZDY5bUhpV0JPbzAwTl9xNHBvY1lISHhUa3dVd0ZTVkhPRzVTZlBueFBiajY1amVQbDVhMlNYUDkySzNKS3JEMUtGdE9IWmVzQWtBZXRJaEpOSGJabjZybkVDR2ZuQUxnam42RTFzUnpoQlhfT1ZQeEwtb0VDNFJHUVg0dTJ6bGo0TFZjWFdSU2hxZlgyTmpXRWNXa3gyZnpuTENoTFZnenFTNkxiNi1TaTRMWVpaZkpTazJGRWRiOHJGVUZDdTBnYWlseDFzWEotVFRnNEFxMDJhbzRkWnVJVnkwb2ZTYm00a0NmVmJQTlRGUldGTW96ZW9LZU4xT2hZYS1YNkZjUUdj",
+          "published_at": "2026-12-06T11:29:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_3641b288d85121f2",
+          "title": "¿Cómo deben ser las relaciones del nuevo Gobierno con Marruecos? Feijóo ha prometido que \"no consentirá\" otra entrada masiva en Ceuta",
+          "title_key": "como deben ser las relaciones del nuevo gobierno con marruecos feijoo ha prometido que no consentira otra entrada masiva en ceuta",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORmhzUGJoVjZacVdXaGpuVy10WFBBS2RmeGRKRENnNzJkeXRQOEM5Q2Z0ckVxZVN6am95YVIyS013UnN1d0tFLVVLY0c5b2YwQTNSb25ZV05RcjlWaldHQS04Tm9zdGkzaFJJQUNaWUlvdHJJRFVLR1Q2NF9oVWhlaVB4RHFZbjJRWEVCYzFnOWVpNV9pZDljN2R5NUt3T1UxTjlDQkpWWFotVmpwOGhVYi01cURwVk9UbVg3MjdublZVNkJRYWtyWjNqZ1lsWnlKTmR1N21zVXNxZjdHRUdHa1BxVjQ0RVpUMXBDT0ZDTVpxNWNlWmfSAfsBQVVfeXFMTi1iVTRfTlhSSGRxd0haM1VVVVZwVV9INEZ1MVlRM2xQN2FuMl9oZVBsSkZISTFiaUZRV1hVRi1VQkhZUndFQ1VXUW1uYzFSMlBuZ3REc21jTV9uWDNOUlBVZXJIbEpaYTBCNHBKUlJ6NmNyMDhzQW11ZEF3SW0yS0pYWUdhYWRMR2xTWUlOWHJmc1hpa0pmT1BUcHprLU1ZUnJfMUROaF9LdzdEMnR6TXMyTzJMdExiSXZidXhwQzhJTk5JQUFYNDJJXzRxRzNrVW1xclRZQVZ0TnZkYzZnTExTNVhYRUV1Z3ZPVUtNSWVtZE5NU3ZlRGM1anc",
+          "published_at": "2026-12-08T16:44:43Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "ANALYSIS",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 30,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
     {
       "event_id": "evt_8afe74ecde2da49e",
       "topic": "melilla",
@@ -85,14 +213,14 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_001cafb35033a9ea",
-      "topic": "relations",
-      "first_seen": "2026-12-06T10:46:17Z",
-      "last_seen": "2026-12-06T11:29:00Z",
-      "headline": "Marruecos se convierte en el destino no europeo favorito de los españoles para el puente de diciembre pese a las tensiones con España en relación a la crisis de Ceuta",
-      "classification": "DECLARATION",
-      "verification_status": "DECLARATION_ONLY",
-      "verification_reason": "The record is a declaration and is not treated as an operational fact.",
+      "event_id": "evt_8e6045b29ea097d4",
+      "topic": "ports",
+      "first_seen": "2026-12-07T21:14:08Z",
+      "last_seen": "2026-12-07T21:14:08Z",
+      "headline": "Marhaba 2026: Tánger Med impone un sistema de billetes cerrados para agilizar el tráfico estival",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
       "sources": [
         {
           "source_id": "unknown",
@@ -108,11 +236,11 @@
       ],
       "articles": [
         {
-          "article_id": "art_05c1fd7d28ff7eb0",
-          "title": "Marruecos amenaza con poner en riesgo la cooperación con España tras las informaciones sobre sus agentes secretos en Ceuta",
-          "title_key": "marruecos amenaza con poner en riesgo la cooperacion con espana tras las informaciones sobre sus agentes secretos en ceuta",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQclZqZEJva1QxS3pVWGRockdPN1pJeWo0TkJWNHNpd3d0MFNyY2hRQ3ZUajBHSHg2c1ktMDZIbnBoTVVNbXB1NlFvM09yVk1HWTBZZWVtYTBFUVFSSUtLSDRITFE1SWJVbmp4RW0zVmZPeFhVaWhteEViNm1PdWE1UmxZdGhVT2Y2MEllVjhDOFdpdnRYM0xITlJwdGRBWmQ1azFCUDdKYTFuejNDWnBKR2g5TVk5RVIybU5kbWVtRUhCWDl4Q0ZybFRqUlRsS2dZQVhPNXJtRFdyVDc3cWc",
-          "published_at": "2026-12-06T10:46:17Z",
+          "article_id": "art_d1d9e3efc4b28bc6",
+          "title": "Marhaba 2026: Tánger Med impone un sistema de billetes cerrados para agilizar el tráfico estival",
+          "title_key": "marhaba 2026 tanger med impone un sistema de billetes cerrados para agilizar el trafico estival",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNd2o4ekYwR1pwbER1em9YeHU1anF0R2xHRWdJR290S0JPTzF1UnRYdEV0cDNsSGhsRVpTWGZiOWRQSnM5V0p2dWZ5U3JJUFotc3RKaXBPVVdVTUNWS2hYY1hyMUVjaTNWS0RvQjYzNGtmdUFjeEVDQ1RlZkRZT1ViMHRpelpvNEV5aHVsNjJ2cUJoU3NyOXg3M2pBWWV1cXpld0duUDVuNkVZRENVTUtPVHI2ejVBYXJjT1pyTVE0bDIwSzV3ZFlpbFB3Q1FzeUxSQl9ySjR5Q1dLRDJieEtyWGFucS15UUE",
+          "published_at": "2026-12-07T21:14:08Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -120,31 +248,13 @@
           "tier": 1,
           "official": false,
           "weight": 1.0,
-          "topic": "relations",
-          "classification": "DECLARATION",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_4399b9c9d95c4752",
-          "title": "Marruecos se convierte en el destino no europeo favorito de los españoles para el puente de diciembre pese a las tensiones con España en relación a la crisis de Ceuta",
-          "title_key": "marruecos se convierte en el destino no europeo favorito de los espanoles para el puente de diciembre pese a las tensiones con espana en relacion a la crisis de ceuta",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOMEo5ejRBRXVHejhRRmtGZDY5bUhpV0JPbzAwTl9xNHBvY1lISHhUa3dVd0ZTVkhPRzVTZlBueFBiajY1amVQbDVhMlNYUDkySzNKS3JEMUtGdE9IWmVzQWtBZXRJaEpOSGJabjZybkVDR2ZuQUxnam42RTFzUnpoQlhfT1ZQeEwtb0VDNFJHUVg0dTJ6bGo0TFZjWFdSU2hxZlgyTmpXRWNXa3gyZnpuTENoTFZnenFTNkxiNi1TaTRMWVpaZkpTazJGRWRiOHJGVUZDdTBnYWlseDFzWEotVFRnNEFxMDJhbzRkWnVJVnkwb2ZTYm00a0NmVmJQTlRGUldGTW96ZW9LZU4xT2hZYS1YNkZjUUdj",
-          "published_at": "2026-12-06T11:29:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
+          "topic": "ports",
+          "classification": "OPERATIONAL_SIGNAL",
           "signal": "",
           "description": ""
         }
       ],
-      "importance": 30,
+      "importance": 55,
       "operational_impact": "POTENTIAL",
       "operational_eligible": false
     },
@@ -195,85 +305,12 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_3a31941d514d6b97",
-      "topic": "ceuta",
-      "first_seen": "2026-12-04T21:51:14Z",
-      "last_seen": "2026-12-05T14:10:00Z",
-      "headline": "Moroccan spies identified in Ceuta a day before mass migrant crossing",
-      "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "SINGLE_SOURCE",
-      "verification_reason": "Supported by one usable source; independent corroboration is pending.",
-      "sources": [
-        {
-          "source_id": "euronews",
-          "source_name": "Euronews",
-          "source_domain": "euronews.com",
-          "tier": 3,
-          "official": false,
-          "weight": 3.0
-        },
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "euronews",
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_a82697b5ca229fe3",
-          "title": "Moroccan spies identified in Ceuta a day before mass migrant crossing",
-          "title_key": "moroccan spies identified in ceuta a day before mass migrant crossing",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSU9IdWE5M2c4RnM4ZDhpZE5wYWRVSnVRMEhRNmZjWVFYa2M4aTdIQkpTR20xOHN0Wk5ZdzFQdGw5eTNfdXViVGE5UzR3WFFsR3lRcU9GQkMzRkVJcDJjazBxUzVUMHhOeFRIUHBjNnR2R0EyaE9wMVVYc0VaVHhFR1EzdjZYYVBIR05IcXZDS2tJd2ExWDFyYWVWQU5OQmZJTVE3cDFtejNOb0kyYVUxR0RpY3dPOVVTcUVfaXRR",
-          "published_at": "2026-12-04T21:51:14Z",
-          "observed_at": "",
-          "source_id": "euronews",
-          "source_name": "Euronews",
-          "source_domain": "euronews.com",
-          "tier": 3,
-          "official": false,
-          "weight": 3.0,
-          "topic": "ceuta",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_0af768ed2844b7b5",
-          "title": "Spanish police identify suspected Moroccan spies in migrant surge hotspot Ceuta",
-          "title_key": "spanish police identify suspected moroccan spies in migrant surge hotspot ceuta",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTkctWUhJYkNTNE1Ga0V4WnVQWlVfbnVCVTBXaDNjdlM3endTa0xrbFRsQ0lzLW9vdmdWR3NCbE9Ub2E0ZXRKaE9Ib2FpSVNlX1FtaGZtM25DUTJ4dnhKN1hGM0pjRHVXdXRLTzB6azdsRUkxQ2xQOE45LV95dmYtM0o1bjZHVHM",
-          "published_at": "2026-12-05T14:10:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 66,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
       "event_id": "evt_0dacb0fd3458c604",
       "topic": "melilla",
       "first_seen": "2026-12-05T02:48:31Z",
       "last_seen": "2026-12-05T02:48:31Z",
       "headline": "Luis Mayandía explica como Marruecos puso una \"alfombra roja\" en la frontera para influir en las elecciones de Melilla",
-      "classification": "ANALYSIS",
+      "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
       "sources": [
@@ -290,24 +327,6 @@
         "unknown"
       ],
       "articles": [
-        {
-          "article_id": "art_6280a910cc63719a",
-          "title": "La frontera de Melilla, bajo sospecha: ¿se facilitó el paso desde Nador para votar el 29N?",
-          "title_key": "la frontera de melilla bajo sospecha se facilito el paso desde nador para votar el 29n",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWUR4MUNyZkZWbUFfMmY1cGkzck84ZDA3b3U5TmxNb0l1U3k3R1d3cUhNbTZrTklrT2tIVjVCcHowd0V5UGdKSUJYQXhLcHBvRDFGY0NROS05dF9nS2RtSDhaUFIyVnJ3SU9rNnJPVGJqQkxocWl1a1NVR0stYTlpaDJJRlBpWF9ENUxQcjNOU3BzV2JxMkplZm9jT3Uxc1ljMXIzWHBtdw",
-          "published_at": "2026-12-02T10:42:47Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "ANALYSIS",
-          "signal": "",
-          "description": ""
-        },
         {
           "article_id": "art_7f79b7b754838256",
           "title": "Imbroda reitera que “mucha gente” pasó la frontera desde Marruecos para votar en Melilla",
@@ -435,54 +454,54 @@
           "description": ""
         }
       ],
-      "importance": 17,
-      "operational_impact": "CONTEXT",
+      "importance": 4,
+      "operational_impact": "NONE",
       "operational_eligible": false
     },
     {
-      "event_id": "evt_5439763e9a9f991b",
-      "topic": "melilla",
-      "first_seen": "2026-12-04T14:22:32Z",
-      "last_seen": "2026-12-04T14:22:32Z",
-      "headline": "El portavoz de JUPOL denuncia un posible \"pucherazo\" del PSOE en Melilla: \"Es una completa anomalía\"",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "event_id": "evt_3a31941d514d6b97",
+      "topic": "ceuta",
+      "first_seen": "2026-12-04T21:51:14Z",
+      "last_seen": "2026-12-04T21:51:14Z",
+      "headline": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "SINGLE_SOURCE",
+      "verification_reason": "Supported by one usable source; independent corroboration is pending.",
       "sources": [
         {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
+          "source_id": "euronews",
+          "source_name": "Euronews",
+          "source_domain": "euronews.com",
+          "tier": 3,
           "official": false,
-          "weight": 1.0
+          "weight": 3.0
         }
       ],
       "source_ids": [
-        "unknown"
+        "euronews"
       ],
       "articles": [
         {
-          "article_id": "art_373bbfc724260cad",
-          "title": "El portavoz de JUPOL denuncia un posible \"pucherazo\" del PSOE en Melilla: \"Es una completa anomalía\"",
-          "title_key": "el portavoz de jupol denuncia un posible pucherazo del psoe en melilla es una completa anomalia",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNOEYzNXVWalRTNWd1YnZsdjhlLU5lYnRtZUx2dzNRS0c5WFM0TUZYbE8xbTRfRVEyZ0FoQTNfdWNVRU9yUXo5Qzk4ZVdvVTJ0eHFxYVZSa2hRbXpzZVpaSU5Fc0l1QVBFSjVHR25VZWdSVjAwMTdkUzcwVmNPejV0cEFGXzluWGJrTHRac3pWQzNkZjRhYXNRVjZBOEpKd2w5N21XNkJhSGNEZm1NbmlLMnBvWlFjWi1RUXl4cDNENXJnT1RtVF9EM2t1bWFyU3g1WXBaRWhDX1gtUXBXakFhUVJjY2lfWlpyOE9WbkN4YnBkZmZVZnhxUVoyeTXSAfwBQVVfeXFMTV9zaXZoLTNKR1BXdWN0aEx5LXFuR05xNmZ0RzUtTFZjUWpXLUlLekxUX3B0WXllSzdQSDVEQjQ3NmVPX2Zua0hkbDdaWWwzZDNTNlVmcHZiQ2dZcWo3T1hiaS1OcnRIMDZkd3FVRmh4THp0QlJ1RUtDTmdGMlpET0VnUDNBbzNPbzNrN0VnR1BQZGQ1NDVxSmh4TXU0U293MGZpZ29EeElmYV9kbXcxMVRHRFR1LUhSUkhXNzJJSzdzdWh0X2Q5WWNVWV9fMlpaLXdxcFJEZjZhcDI5VV9DemNVcF81X1JvckYtNmJxRFlyQS1mMUFHTU9xRVRs",
-          "published_at": "2026-12-04T14:22:32Z",
+          "article_id": "art_a82697b5ca229fe3",
+          "title": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
+          "title_key": "moroccan spies identified in ceuta a day before mass migrant crossing",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSU9IdWE5M2c4RnM4ZDhpZE5wYWRVSnVRMEhRNmZjWVFYa2M4aTdIQkpTR20xOHN0Wk5ZdzFQdGw5eTNfdXViVGE5UzR3WFFsR3lRcU9GQkMzRkVJcDJjazBxUzVUMHhOeFRIUHBjNnR2R0EyaE9wMVVYc0VaVHhFR1EzdjZYYVBIR05IcXZDS2tJd2ExWDFyYWVWQU5OQmZJTVE3cDFtejNOb0kyYVUxR0RpY3dPOVVTcUVfaXRR",
+          "published_at": "2026-12-04T21:51:14Z",
           "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
+          "source_id": "euronews",
+          "source_name": "Euronews",
+          "source_domain": "euronews.com",
+          "tier": 3,
           "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
+          "weight": 3.0,
+          "topic": "ceuta",
+          "classification": "OPERATIONAL_SIGNAL",
           "signal": "",
           "description": ""
         }
       ],
-      "importance": 4,
-      "operational_impact": "NONE",
+      "importance": 63,
+      "operational_impact": "POTENTIAL",
       "operational_eligible": false
     },
     {
@@ -527,10 +546,10 @@
           "description": ""
         },
         {
-          "article_id": "art_3dd8bb1916457869",
+          "article_id": "art_a7da971bcfef1764",
           "title": "Cobrar ayudas en España y vivir en Marruecos: el chollo de los marroquíes que votaron al PSOE en Melilla",
           "title_key": "cobrar ayudas en espana y vivir en marruecos el chollo de los marroquies que votaron al psoe en melilla",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSTZHMHdUbmJaQjY0NUVkOEROLTFENVFUeWI5cUFFU1lBYVRuTHhQU3RmM0ZERXFhQkdqcW4yLXgwWlVkZW9oYUlkNFBjOGM5SVp3aFdlXy02LTUwQmgwb0xSUlMwcGRTLUN6bmVvNXI2T2c3X0d2YUdzeDJpZEl1VW5RTlJyWGROT284NktvNmVxa0hHNXRSbk4tVlpKZ2JmOWc0bDBJRFc2ZkViWWNIQ0pQSGlfcURoZUFSbzMwSUczaWxpMkRBWDR4SjBmaml5XzV4V1N2em5ra1FqckVHUnJfY1NxNlpiY0RoOU12aWRaTVdNQWlzOGwzbXZKQQ",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSTZHMHdUbmJaQjY0NUVkOEROLTFENVFUeWI5cUFFU1lBYVRuTHhQU3RmM0ZERXFhQkdqcW4yLXgwWlVkZW9oYUlkNFBjOGM5SVp3aFdlXy02LTUwQmgwb0xSUlMwcGRTLUN6bmVvNXI2T2c3X0d2YUdzeDJpZEl1VW5RTlJyWGROT284NktvNmVxa0hHNXRSbk4tVlpKZ2JmOWc0bDBJRFc2ZkViWWNIQ0pQSGlfcURoZUFSbzMwSUczaWxpMkRBWDR4SjBmaml5XzV4V1N2em5ra1FqckVHUnJfY1NxNlpiY0RoOU12aWRaTVdNQWlzOGwzbXZKQdIBiAJBVV95cUxNRHVKbU5Ea0NEQWhQMlp4MmltY3FxNURkTlgxSHJ6YWRCdHlabTk0NjI1WnpmWm5jYWM4WnIyaGFodVRXYXhsTjJjT1hkLWVKY1U1VTQ0ZlZSRkVRbGhfMVpVRFpqblBHaXhIVUVnMVREcWctQkFCYmhpY01nWVhXazNZM051Y1ZObGpKdFI2cTJnSEs0RklXd0oyUVNONzBHY3dwa3dhUDhzb1RtdHNTZjZLaTVhUDVlQlBwOF9DU0JDOTB2TG16NWY0VXZ5cklaLVJtUmZfaWFVTHVPMVFHNmtaMHJoUjlKcEd3ZHFRcGQ2SjhvTllJcEN3b2hkYUdTUWFpOGZ5cVM",
           "published_at": "2026-12-04T04:11:38Z",
           "observed_at": "",
           "source_id": "unknown",
@@ -688,24 +707,6 @@
           "title_key": "imbroda sobre la victoria del psoe en melilla marruecos facilito pasar la frontera facilmente",
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOcmhtRDhZUkdmdi1qbHo5Qno2Tnhjb3RUOEdMVDc3RzhmaEF5N2ktR2lJZE56Z3dmR0FXT0pvU1RmNEgtbkx4czNpclFMUzAyWGFZdVN6WEJudnJHSk1qLV9UMXhzWFdxNXJyT1hlcjJIeG4xTnVSUkxFQjZyNWxXSVdOYmhlbHB6SW1YbXJQalRWVnNGRHZqY3JRVF9QX3VieWU0YVkwaVlrdmlvTUFIaEN6UnZzOVFtc1hlZHpuMGdOaElkRFBEUFRwS3JXRDdPUm0wbmVZUGR2enBFU29DMk9mcmprTVVDSXBUeFp1ZXBmQQ",
           "published_at": "2026-11-30T17:41:59Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_22a640ca43f38a1c",
-          "title": "Marruecos facilitó el cruce de votantes a Melilla, donde Sánchez logró un histórico 50%: \"Entraron, votaron y se fueron\"",
-          "title_key": "marruecos facilito el cruce de votantes a melilla donde sanchez logro un historico 50 entraron votaron y se fueron",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbkhRRWoxTmg2bTRxbm40TndxQjhRTEo5bVNaVTN3TW5tbWxrSks1TTYyTzdhQWpnUE1zVUhhd0NGb2pybGJndWJWOHJ1a2ZHcVVaRV9fMDBWWVVGWVNnWEdIWEw1dVhxZk1JODhKSkZiSVU0dTVLbUNLTE9ZMXQyMDhpQU1kZTRTckJra01ibXpZYVkyVmpQeFhSb1Y4bFBXS3l4UG4tQV90X05jWGh5SlY0S08wZ3BrS0NpRFNHMGZSeFhfS3lMX3ljZjJPenE3djFRdVBNQ2xzX2VNZDUybDhkVdIB6AFBVV95cUxPVVRUcm5CdkRoSlc5RklLVHdiNlZYUXdWNzM4dVdpMVYxWUlUbWNBbzRKdi1KYUFHMkFxNDdQYjhHYXdJZklmSFVYaDRTcmlUZ2NMZnJ2R21WSElmdGc0bU1SNFJBR3c0Q1NjaVlEaXVHRzBzMUl4QkhvQ09lQ0tIakVNdzVSbzNPUVlQSDZxVUpaMG5pSW04aEVsMllPaU4wVlBJSXZpYWl5aXc2MTFBTkhnQlZMbDlsOVZVRkhoSUhXODhhdWRyc1RFQTlQQVMxbE9CTXZTTUx0b1BKaXZyWWZoX1JMSTVZ",
-          "published_at": "2026-12-01T04:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -1134,6 +1135,52 @@
       "importance": 4,
       "operational_impact": "NONE",
       "operational_eligible": false
+    },
+    {
+      "event_id": "evt_1b939078b8f204e7",
+      "topic": "relations",
+      "first_seen": "2026-11-27T13:24:13Z",
+      "last_seen": "2026-11-27T13:24:13Z",
+      "headline": "What Spain’s election means for Morocco",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_7247fdd216db44c9",
+          "title": "What Spain’s election means for Morocco",
+          "title_key": "what spain s election means for morocco",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVzlQRVFiZ2U5VWhxSjRyc21LNWpTNXNwSW5vanhPU3o2eUVzVWhIc2NQVUl6YUpnd3gxTkVHUXdyRlZYZ0RQamtPcExTQmFhUnR2WlRZVmt6NTVuYkQ2cWNJa2EydzhLVHV2dVBhc1ZfcHJ1QkRiTXoyQmJxMkprZVNFcXFqbHE4QlppN9IBkgFBVV95cUxNblhOaFpOa0FscTdjbjhXOGx6OFdPbmlsT1dLMHJUUWd3S1NQQXREdlhtelU2akF4YnZ0SU0zUjZPVVJlOTVUNnB3c1RyblJSSzg2dG5qSl9FS3lSU1Y1WmFTcHdUcm5ycEZrWHEwb1M3RFRCel9YZnQ2Y0tURmVnNUdpb0lxWExZd001V1g5MW90dw",
+          "published_at": "2026-11-27T13:24:13Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
     }
   ],
   "verification_summary": {
@@ -1142,9 +1189,9 @@
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 3,
     "SINGLE_SOURCE": 1,
-    "UNCONFIRMED": 13,
-    "TOTAL": 17
+    "UNCONFIRMED": 15,
+    "TOTAL": 19
   },
   "article_count": 36,
-  "event_count": 17
+  "event_count": 19
 }

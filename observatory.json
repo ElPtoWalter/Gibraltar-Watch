@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T19:53:34Z",
+  "generated_at": "2026-12-10T22:42:22Z",
   "state": {
     "code": "watch",
     "label_es": "VIGILANCIA",
@@ -45,8 +45,8 @@
     "ope_passengers_day": 59877,
     "ope_vehicles_day": 15464,
     "ope_rotations_day": 179,
-    "diary_date": "2026-12-09",
-    "diary_source_count": 2
+    "diary_date": "2026-12-10",
+    "diary_source_count": 7
   },
   "anomalies": [],
   "changes": {
@@ -60,24 +60,24 @@
   },
   "health": {
     "overall": "HEALTHY",
-    "generated_at": "2026-12-10T19:53:34Z"
+    "generated_at": "2026-12-10T22:42:22Z"
   },
   "latest_diary": {
-    "date": "2026-12-09",
-    "headline": "Ceuta y Melilla: qué aportan los titulares y qué falta comprobar",
-    "summary": "Selección automática de 2 referencias de 2 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
-    "published_at": "2026-12-09T21:57+01:00",
-    "updated_at": "2026-12-09T21:57+01:00",
-    "source_count": 2,
+    "date": "2026-12-10",
+    "headline": "España–Marruecos: qué aportan los titulares y qué falta comprobar",
+    "summary": "Selección automática de 7 referencias de 6 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
+    "published_at": "2026-12-10T23:42+01:00",
+    "updated_at": "2026-12-10T23:42+01:00",
+    "source_count": 7,
     "indexable": false,
-    "edition_label": "Cuaderno de las dos orillas",
-    "edition_slug": "shores",
-    "fingerprint": "585549da4042f4541713",
-    "editor_engine": "rules",
-    "editor_assistant_status": "gemini-http-503",
-    "assistant_status": "gemini-http-503",
+    "edition_label": "Cuaderno diplomático",
+    "edition_slug": "relations",
+    "fingerprint": "a561bfd20535c3ad8636",
+    "editor_engine": "gemini",
+    "editor_assistant_status": "ok",
+    "assistant_status": "ok",
     "validator_version": 2,
-    "factual_packet_hash": "6f8b6852a8566a3a239c8d33a5b49ccef3c12e0822ee55825acd114beaad0432",
+    "factual_packet_hash": "9645652378a9799eebb69bbb9c9a5aa1398e889f6bc577ae04872015b0dd0d2c",
     "event_ids": [
       "evt_001cafb35033a9ea",
       "evt_3a31941d514d6b97",
@@ -87,18 +87,18 @@
       "euronews",
       "unknown"
     ],
-    "timestamp": "2026-12-09T20:57:44.920233+00:00",
-    "fallback_used": true,
+    "timestamp": "2026-12-10T22:42:20.569431+00:00",
+    "fallback_used": false,
     "verification_summary": {
       "CONFIRMED_MULTI_SOURCE": 0,
       "CONFIRMED_PRIMARY": 0,
       "CONFLICTING": 0,
       "DECLARATION_ONLY": 2,
       "SINGLE_SOURCE": 1,
-      "UNCONFIRMED": 15,
-      "TOTAL": 18
+      "UNCONFIRMED": 17,
+      "TOTAL": 20
     },
-    "date_label": "2026-12-09",
+    "date_label": "2026-12-10",
     "slug": "actual.html"
   },
   "latest_ope": {

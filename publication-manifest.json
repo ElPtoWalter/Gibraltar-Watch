@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T10:20:49Z",
+  "generated_at": "2026-12-11T23:29:47Z",
   "git": {
-    "sha_before_commit": "882b96f75a17259fc1dde029f1e938ebb1175f21",
-    "run_id": "48762664961"
+    "sha_before_commit": "9052a99c60a7e89ad4c8f46a37efdfba1e32d46a",
+    "run_id": "48898288120"
   },
   "recovery": {
     "method": "git-history",
@@ -59,20 +59,20 @@
       "bytes": 15886
     },
     "observatory.json": {
-      "sha256": "5b6feb94f9ea53f7ff750250e5b432013fddfd12a54941efb149d43d3ef06222",
-      "bytes": 4154
+      "sha256": "9956465c2c92497935f44094fb101d008bde8aeff39d36c088a063d3b52aef05",
+      "bytes": 4399
     },
     "health.json": {
-      "sha256": "613fe8bb10b57c19cfc655e131a95a0f0b9c6313aff5d08235bdb5050c2749f6",
-      "bytes": 4483
+      "sha256": "0a02330af926dba7cdb8de3cce8b840774febe3a18cbc090d376eee6b943a0bf",
+      "bytes": 4507
     },
     "timeline.json": {
       "sha256": "a85781e22b093e741a288b56d3109aeb71554d9b6a6ddbce6569b32f23f868d0",
       "bytes": 54625
     },
     "observatory-history.json": {
-      "sha256": "95e685168edec1fc5267d479afd657874d87529e5505a4bb202070effea3abd3",
-      "bytes": 60145
+      "sha256": "3ee86f06d146e545b6b383535177379dd37c04e5a5fcc39fcae3fd053b4b6dd7",
+      "bytes": 60682
     },
     "observatory-feed.xml": {
       "sha256": "4344736a6d5057929afc42d1a5e2c593a023b496586bc66454f00617c44835a8",
@@ -91,11 +91,11 @@
       "bytes": 1243
     },
     "newsletter/latest.html": {
-      "sha256": "8dc84ecc4af2f1a690b64f68fdfee1e1374fdccd3e9eed7f0b920c9e8dab2133",
+      "sha256": "74ab1f1ba60949197232d805965fd3fb78e16a52bc8b4aec7b79ef2fd76b59f7",
       "bytes": 2128
     },
     "newsletter/latest.txt": {
-      "sha256": "69890170be4a7db7e2e6857d1f2853e80730864687a2b4707a1de114d1116683",
+      "sha256": "a1a51e580cc729c54197f4dc94681a8c0a2fb437a560ff97ff70ed4e92c8706f",
       "bytes": 739
     },
     "newsletter/latest.json": {

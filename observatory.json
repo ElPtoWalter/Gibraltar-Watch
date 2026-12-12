@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T19:51:58Z",
+  "generated_at": "2026-12-12T22:10:23Z",
   "state": {
     "code": "watch",
     "label_es": "VIGILANCIA",
     "color": "yellow",
     "severity": 1,
-    "summary_es": "La situación requiere seguimiento, pero no aparecen señales suficientes para elevar el nivel operativo. Parte de las fuentes necesita actualización, por lo que la lectura debe interpretarse con cautela.",
+    "summary_es": "La situación requiere seguimiento, pero no aparecen señales suficientes para elevar el nivel operativo.",
     "layers": {
       "maritime": {
         "value": "SIN CONFIRMACIÓN RECIENTE",
@@ -26,10 +26,8 @@
       }
     },
     "confidence": "BAJA",
-    "confidence_explanation_es": "Confianza baja porque necesitan actualización o revisión: Diario del Estrecho. El estado operativo se mantiene separado de la frescura de esas fuentes.",
-    "sources_pending": [
-      "Diario del Estrecho"
-    ],
+    "confidence_explanation_es": "Confianza baja: la información disponible no permite una corroboración reciente suficiente.",
+    "sources_pending": [],
     "alert_level": {
       "code": "informational",
       "label_es": "INFORMATIVO",
@@ -37,7 +35,7 @@
     }
   },
   "metrics": {
-    "news_24h": 2,
+    "news_24h": 1,
     "news_sources": 26,
     "seismic_24h": 0,
     "seismic_7d": 0,
@@ -47,8 +45,8 @@
     "ope_passengers_day": 59877,
     "ope_vehicles_day": 15464,
     "ope_rotations_day": 179,
-    "diary_date": "2026-12-10",
-    "diary_source_count": 7
+    "diary_date": "2026-12-12",
+    "diary_source_count": 3
   },
   "anomalies": [],
   "changes": {
@@ -58,49 +56,52 @@
   },
   "since_yesterday": {
     "reference_date": "2026-12-11",
-    "summary_es": "El nivel general se mantiene en VIGILANCIA. El monitor recoge 2 referencias menos en la ventana de 24 horas."
+    "summary_es": "El nivel general se mantiene en VIGILANCIA. El monitor recoge 3 referencias menos en la ventana de 24 horas."
   },
   "health": {
-    "overall": "DEGRADED",
-    "generated_at": "2026-12-12T19:51:58Z"
+    "overall": "HEALTHY",
+    "generated_at": "2026-12-12T22:10:23Z"
   },
   "latest_diary": {
-    "date": "2026-12-10",
+    "date": "2026-12-12",
     "headline": "España–Marruecos: qué aportan los titulares y qué falta comprobar",
-    "summary": "Selección automática de 7 referencias de 6 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
-    "published_at": "2026-12-10T23:42+01:00",
-    "updated_at": "2026-12-10T23:42+01:00",
-    "source_count": 7,
+    "summary": "Selección automática de 3 referencias de 3 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
+    "published_at": "2026-12-12T23:10+01:00",
+    "updated_at": "2026-12-12T23:10+01:00",
+    "source_count": 3,
     "indexable": false,
     "edition_label": "Cuaderno diplomático",
     "edition_slug": "relations",
-    "fingerprint": "a561bfd20535c3ad8636",
-    "editor_engine": "gemini",
-    "editor_assistant_status": "ok",
-    "assistant_status": "ok",
+    "fingerprint": "ae0e1eb518b1e140babe",
+    "editor_engine": "rules",
+    "editor_assistant_status": "gemini-validation-es",
+    "assistant_status": "gemini-validation-es",
     "validator_version": 2,
-    "factual_packet_hash": "9645652378a9799eebb69bbb9c9a5aa1398e889f6bc577ae04872015b0dd0d2c",
+    "factual_packet_hash": "31b48cae06d47f0ba1c365f5985f99bfdd38922d00d098b13e80ef8e21c9567a",
     "event_ids": [
-      "evt_001cafb35033a9ea",
+      "evt_f630988236207133",
+      "evt_cfdc3a0a3af48f71",
       "evt_3a31941d514d6b97",
-      "evt_0dacb0fd3458c604"
+      "evt_993a3bd64606ac51"
     ],
     "source_ids": [
+      "elpais",
       "euronews",
+      "rtve",
       "unknown"
     ],
-    "timestamp": "2026-12-10T22:42:20.569431+00:00",
-    "fallback_used": false,
+    "timestamp": "2026-12-12T22:10:22.564050+00:00",
+    "fallback_used": true,
     "verification_summary": {
       "CONFIRMED_MULTI_SOURCE": 0,
       "CONFIRMED_PRIMARY": 0,
       "CONFLICTING": 0,
-      "DECLARATION_ONLY": 2,
-      "SINGLE_SOURCE": 1,
-      "UNCONFIRMED": 17,
-      "TOTAL": 20
+      "DECLARATION_ONLY": 1,
+      "SINGLE_SOURCE": 3,
+      "UNCONFIRMED": 13,
+      "TOTAL": 17
     },
-    "date_label": "2026-12-10",
+    "date_label": "2026-12-12",
     "slug": "actual.html"
   },
   "latest_ope": {

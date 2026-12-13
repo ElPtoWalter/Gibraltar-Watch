@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T19:51:58.296789+00:00",
+  "generated_at": "2026-12-13T08:40:42.867771+00:00",
   "events": [
     {
       "event_id": "evt_fbf82d536b2183bb",
@@ -57,6 +57,52 @@
           "official": false,
           "weight": 1.0,
           "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_fcec754cbd50568e",
+      "topic": "melilla",
+      "first_seen": "2026-12-12T00:22:33Z",
+      "last_seen": "2026-12-12T00:22:33Z",
+      "headline": "Melilla revisará el censo para desempadronar a los que están en situación irregular",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_c3b5f0a240955d96",
+          "title": "Melilla revisará el censo para desempadronar a los que están en situación irregular",
+          "title_key": "melilla revisara el censo para desempadronar a los que estan en situacion irregular",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaWhlZXl4bFdhV0J6Ry1yLV9HMmtnbnV2ZlBhdjJSU181ZkZUdnBucldtRGl5eFdOcjZvT0w1bHdXUUhFWGNzMUp0QXI1Y2RmTWtnNHgwN2VCekRBZXhRZlFrU1lCUnBPUGRxWkxVNGRONEdRWkxfY1g2S3ZIcy1oZFJmZUVoem50b0daeURFcnMxNWtlRTlQNWxsa3Y2aHhNb1MwRnFQdlNRYV90dlgyRElPY9IBuAFBVV95cUxNVlRLN0xfQ2RKckdSNkNzM3BTeGdKUlRPaXBuX1FWbERQZzlaRXJER0U4TzYwaXVEVHBlQmZsVGRwOTJlY3dpRkhXVV9COHdpNlNVaUttazRnbUNBbHNvekM5WVo1REJ2UGdBYV9KQllVZ1k4VGRJQUxYcVQybGZTUnpjS3dScmdzLUgyVmJUd1E4Q3ZzQjZERzE4R1pCYW0xeG5PQk16b2NEUWF1RjFabDE3X3JHaUFt",
+          "published_at": "2026-12-12T00:22:33Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
@@ -222,92 +268,10 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_f8a079a4a851c799",
-      "topic": "melilla",
-      "first_seen": "2026-12-10T04:46:17Z",
-      "last_seen": "2026-12-10T21:15:46Z",
-      "headline": "Más de 4.000 marroquíes con DNI español cruzaron la frontera en Melilla para votar cuando sólo hay 378 cens...",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_68fa5352ee2e2bad",
-          "title": "La líder del PSOE en Melilla mantiene una relación «más que profesional» con el nº2 de la Guardia Civil que...",
-          "title_key": "la lider del psoe en melilla mantiene una relacion mas que profesional con el no2 de la guardia civil que",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNV3BSeE1xUFlYeDhlbXNOY1VhdUt0NkxCMW52aElQbmJtRkNwaVZZZldKdERlblBhZDJrWDFILXJLVDE5dmQtY010Y0RFR1ZZSXpoLW1uTU9qSmNvSm0tSWJOQ3lqaDR0UUQ1ZEpLVUNJYnJlc3lHdUl6WnVIRnVUSHM4cTh4dDdZS3VzX2dNVTkzQ29yaEFvSnp3dzVLM3RYaTdsS294RzYtT1V2SktKeG45N252b1NLNkgzM1pubHBpbHM5VVQ0alBQMGRsZW1wS0drZ0dRT3VvNjlpWm1KVjAtY3FYS3Zn0gHuAUFVX3lxTE5mV1J5RU5yc0xTd2F5QktOamwxUWlmMVVCeVFTVFFFV0szZ1NFcDFYU1VfOXhfQV92ZW9QSi1oMmdOell3emQzOFZjd29Td19LVTNTRnFWYXdnbG5aaTU2Q01SUkl3ZFU5dGpsbG1hZXhyUnNTc1NGVE9JdW1kLXlpWUQzZlVaRjN0OVdqeC0yZEVpQ1pjMWhISHV1TlF6STR6ZzlBVDZaM3ZMV1ozbE82M1k1WG11bDNDMWdEem1tbGdMM2xPM2thelBBU3RyREwwT1JlaGstUkppckRjWGxpenZVU1N0RUZ3SUhXOVE",
-          "published_at": "2026-12-10T04:46:17Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_4e9c6adda6703739",
-          "title": "Más de 4.000 marroquíes con DNI español cruzaron la frontera en Melilla para votar cuando sólo hay 378 cens...",
-          "title_key": "mas de 4 000 marroquies con dni espanol cruzaron la frontera en melilla para votar cuando solo hay 378 cens",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdVlGX1NjbFNPa0ViWmdVV0JmTllMSU5CWFBOTkNNTVNEeDhRTHNoV05IZkl6VDdfZjFMRXM1YXk1ekFSZEY1NVlBMVp5aHVaRlhOSG9DUGU0X0gzS3BtSGp4TF9iZE9sZzdFTEhqMW9ZN2Jza3VJMng3cGRwSk9COVUxMkFrMjFNU3JiN3ZmN2ZtNnNmRTZlOGltVlR1dG9MUUw1YzlFWElVTm9KdHl3bEpTdmxYOThiRVBNYW15OEZNMTU5Rk9QZm9UbDJrRlV3clHSAdcBQVVfeXFMUF9vMTMzSDQybm9QNjU4aFQ4bEZvcVd2YVRwTFNVaWpOV2J0SklyVkF1ZUIwTnhvcE02UXREWE9tZGZ1U09Sb0E4NWs3M205bE1WMkcxUHFtejN0cWxTa0pLLWRRY095ckFELUZVVTBJRTJnQkxZS0ZkSFJwbkxmUzZ6N2FYRXJENzh6VkhLbTMwcDhvLTYtaklHeDVhVFBVcFdBUF9iblBTQ01nWDNfSkE5MEIyaGNnN3RmMk5vZW9jcExmdTNISE1nZEdPYW1WRUV0aGxqRXM",
-          "published_at": "2026-12-10T04:48:29Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_17b69af4d1deec8c",
-          "title": "Se espera la visita del Rey de Marruecos a la frontera con Melilla - El Faro de Melilla",
-          "title_key": "se espera la visita del rey de marruecos a la frontera con melilla el faro de melilla",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTHRybWVRY0FKYmNxOWpNeHpZc2c5QU1qWjFrQnlnYjVDVFlCc0RrYnJtcGFzV1BZQTRaNGR6RWtkUWRLb1dtb0J5dDNtSVE3ZDlxd19yZ28zS0YtZE9UOUJYU1BTNzFpd1pzaGpyMEhreFBGWVhuaFJUUGRVU3M5bU9TQzgtMGxNb0tBYXNOaFluQ2g3NG40cDJR0gGfAUFVX3lxTE1lMV9EQ25DMEF1TjVGWXVYMnlURUFRQTBwc2pkQmtRTlBDYU9KangxSmJ4bHBpRUIzelZUY01teWpSS2pMcEJOWkxtZTdkRmxJaDY1RnoxZjR2S3NHN1VBSkllMXcwSzlndXdFaXRtQTlnV2RxTUdtRVpQZGJQUW1iM1dxa0UtZUllOUNKd0NsSEZDd0ZjdzB6c1U1RWFVVQ",
-          "published_at": "2026-12-10T21:15:46Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
       "event_id": "evt_082b875103dd5fec",
       "topic": "ceuta",
       "first_seen": "2026-12-10T13:52:17Z",
-      "last_seen": "2026-12-10T13:52:17Z",
+      "last_seen": "2026-12-11T14:09:01Z",
       "headline": "Spanish police suspect Morocco government role in Ceuta border surge",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
@@ -340,6 +304,88 @@
           "official": false,
           "weight": 1.0,
           "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_b69b220cb9e24c77",
+          "title": "Spanish police suspect Morocco government role in Ceuta crisis",
+          "title_key": "spanish police suspect morocco government role in ceuta crisis",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc2JyWE5wNnNsV05ybXllcnNGWG5heUI1QjFybWRQRHFUUzAzVnNZRjgwZFB4Wi1BbjMyY0FxaWd5bVVReHdVZ3J2ZmczN3AzVjFuVmQxYlZlZWQxdjFCT2ltX0FtZGNTbUUxWXdDSWZ6bTg2R3I1aFJMRWEycmZqRUszUDZvcEpURDFRYjJfSS12bmUyZU1VYm5zaC1WQ05EbVRj0gGoAUFVX3lxTE51dThWZnM1VUVDb0J4b1JsZi1fT2RQZG5faC1WbzdMemhFODRPRzVsblpEcnk4ZndSWDJWTFVvb0tjNFZWbTIxNFMyNWhJOEFMQS1LdDVYQ08weTBRNzZFOUhkWWRpMmFqbUJMc0FGemo5T3FEYkx5clYtUFhjM1hiRzZHSE1hSFJkWUxTVmM0ajQwS2dubWhINC1pWW8wWXNVb0NDRE5rQQ",
+          "published_at": "2026-12-11T14:09:01Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_f8a079a4a851c799",
+      "topic": "melilla",
+      "first_seen": "2026-12-10T04:46:17Z",
+      "last_seen": "2026-12-10T21:15:46Z",
+      "headline": "Más de 4.000 marroquíes con DNI español cruzaron la frontera en Melilla para votar cuando sólo hay 378 cens...",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_4e9c6adda6703739",
+          "title": "Más de 4.000 marroquíes con DNI español cruzaron la frontera en Melilla para votar cuando sólo hay 378 cens...",
+          "title_key": "mas de 4 000 marroquies con dni espanol cruzaron la frontera en melilla para votar cuando solo hay 378 cens",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdVlGX1NjbFNPa0ViWmdVV0JmTllMSU5CWFBOTkNNTVNEeDhRTHNoV05IZkl6VDdfZjFMRXM1YXk1ekFSZEY1NVlBMVp5aHVaRlhOSG9DUGU0X0gzS3BtSGp4TF9iZE9sZzdFTEhqMW9ZN2Jza3VJMng3cGRwSk9COVUxMkFrMjFNU3JiN3ZmN2ZtNnNmRTZlOGltVlR1dG9MUUw1YzlFWElVTm9KdHl3bEpTdmxYOThiRVBNYW15OEZNMTU5Rk9QZm9UbDJrRlV3clHSAdcBQVVfeXFMUF9vMTMzSDQybm9QNjU4aFQ4bEZvcVd2YVRwTFNVaWpOV2J0SklyVkF1ZUIwTnhvcE02UXREWE9tZGZ1U09Sb0E4NWs3M205bE1WMkcxUHFtejN0cWxTa0pLLWRRY095ckFELUZVVTBJRTJnQkxZS0ZkSFJwbkxmUzZ6N2FYRXJENzh6VkhLbTMwcDhvLTYtaklHeDVhVFBVcFdBUF9iblBTQ01nWDNfSkE5MEIyaGNnN3RmMk5vZW9jcExmdTNISE1nZEdPYW1WRUV0aGxqRXM",
+          "published_at": "2026-12-10T04:48:29Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_17b69af4d1deec8c",
+          "title": "Se espera la visita del Rey de Marruecos a la frontera con Melilla - El Faro de Melilla",
+          "title_key": "se espera la visita del rey de marruecos a la frontera con melilla el faro de melilla",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTHRybWVRY0FKYmNxOWpNeHpZc2c5QU1qWjFrQnlnYjVDVFlCc0RrYnJtcGFzV1BZQTRaNGR6RWtkUWRLb1dtb0J5dDNtSVE3ZDlxd19yZ28zS0YtZE9UOUJYU1BTNzFpd1pzaGpyMEhreFBGWVhuaFJUUGRVU3M5bU9TQzgtMGxNb0tBYXNOaFluQ2g3NG40cDJR0gGfAUFVX3lxTE1lMV9EQ25DMEF1TjVGWXVYMnlURUFRQTBwc2pkQmtRTlBDYU9KangxSmJ4bHBpRUIzelZUY01teWpSS2pMcEJOWkxtZTdkRmxJaDY1RnoxZjR2S3NHN1VBSkllMXcwSzlndXdFaXRtQTlnV2RxTUdtRVpQZGJQUW1iM1dxa0UtZUllOUNKd0NsSEZDd0ZjdzB6c1U1RWFVVQ",
+          "published_at": "2026-12-10T21:15:46Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
@@ -580,7 +626,7 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_8afe74ecde2da49e",
+      "event_id": "evt_38d20799349521dd",
       "topic": "melilla",
       "first_seen": "2026-12-06T12:40:02Z",
       "last_seen": "2026-12-09T06:24:48Z",
@@ -626,24 +672,6 @@
           "title_key": "tres furgonetas trasladaban a votantes residentes en marruecos desde la frontera hasta su colegio electoral en melilla",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeTMyZ0RFanJEaURnb1Q5YlVXUnl0b0tvYlBhNVZkUUZrYVhhb183VGE0RjRQVloxODJLN2IzV1RVTzAyUXhPSEV6YVF0ajBYV2dIa1MzN3Z1NjdqUVkwNTFfUnRYZDgyRU9PVTJnbWk2YnVySkFXZUZLNWswMHA2bTBleDhpdXl2MERpeGtSc0lUdy1aYkNRNUtWdDJRZDMtM3ZUbFp1czRMTHpId3N1Tmd1dTdZQdIBuwFBVV95cUxNR2pSQnhlMWNPbUdheU1NTVh6Y2hxNzBIX3dWQ25ST1QxVnFXNzdoRE5iMWt1UFE0VzN4MXdKaU1sdGx4MmR4dk5GUW0wdVlSSTFSbVRSMUhzbE5ncVF5T1Z3bDljSkt4MER6OUZvTFZZYnh5bzFuYWlQMW5pYl9JVHdHNVJjeFM1aVdaUTZwcGJOOXlxZ1NhM3hodGNtbGtkNjJ4alNCZ3VveXR1MHdfSjdQTE9MTFVoUVFV",
           "published_at": "2026-12-08T00:37:15Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_e6c266366f1ad4e5",
-          "title": "Propietarios de viviendas en Melilla facilitan a residentes en Marruecos poder cobrar ayudas como el ingreso mínimo",
-          "title_key": "propietarios de viviendas en melilla facilitan a residentes en marruecos poder cobrar ayudas como el ingreso minimo",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTkZVdk83YnI5Y19oVFNoRlppdWFWUW9WWmdoamF5RWZSNDYzaVlQZGlYZjdENFVpSnI4M2JxaElPcmpBWjFCMUh3cDFPSnh4N3BRdk9oZWxORkY0Nk5DYXlORmhNUjNyb2pKRzRnZ01FbVkwYzU0cDBKb0dDV0MyYVVoN2dIWlgxN3YycThGYXQ5SnFpc2F4d3JVU1d0SlR3SXMyV1lSU3pKZnRlYWdUZTQxcEdlSGfSAbwBQVVfeXFMTnU2OXd4Wm93NWRpT1lrb21UNzdnLUJxS3RpbTQyVk9nTkdJQlV1MnBHUXR4VW9yMHNpNF81SDhWa0lWeXY2UWZQRVdLa1ZUekVRUnkzWXdPbWVDaTgxa2pGNXJyUXhyM09YLS1vbWRaSnVuR09XSVlXQ1dsYk82SngzMFMtQmFKaVhxSE1TSFVFS1FZMi1UNmhva19TMHlFMXZMLU5yeUlBQnlIMW1FQVBUX3ljOTJlbUtXMkU",
-          "published_at": "2026-12-08T00:37:36Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -741,6 +769,70 @@
       ],
       "importance": 17,
       "operational_impact": "CONTEXT",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_8afe74ecde2da49e",
+      "topic": "melilla",
+      "first_seen": "2026-12-06T12:40:02Z",
+      "last_seen": "2026-12-08T00:37:36Z",
+      "headline": "Melilla, la ciudad de las 15.238 \"paguitas\": el fraude de cobrar 1.600 € en ayudas españolas, vivir en Nador e ir a votar al PSOE",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_d6095068cabafbd1",
+          "title": "Melilla, la ciudad de las 15.238 \"paguitas\": el fraude de cobrar 1.600 € en ayudas españolas, vivir en Nador e ir a votar al PSOE",
+          "title_key": "melilla la ciudad de las 15 238 paguitas el fraude de cobrar 1 600 en ayudas espanolas vivir en nador e ir a votar al psoe",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSjZ2cUkwZEFHeHlWRFBQYy1FYmpoc2U2XzVVRHNNOWRfVC1jNGdPa0tKN08xYlREaHFfOEVySjJrODR4azZMTHZxbWZJTUpmeWZEQlU5blVwRUI3REhJaG5aZEtaTHRCNDN1ZE9zbDZFNENpSzl6bVE5NnY5cEozblBYRDQ4TGk1dEdGVk84Y05aYmxKLUE4YVdSR0hhY21QMkFEOGwxakZ1TEhaTkxoVWI3M09jTUVCdzl3bktCWUw1SWthODIxUGNITDBjT0o1V3NaTldzLWwxbnI2OExYeGVuSWxDd9IB6wFBVV95cUxNR2h3RWs5NnVJRkZjMXpIYVRBRHcwMUxsZUpaNE5mM3RSdzNMVWdxT2xIX2xYejFmaXZjei1KNVhZNDZIVm1wNDB2Y25OQUhEOXdocHhNSzBWRDJaYU5DSTEzSm84cjc2SGVaSjlDMEJ0Q3ZwaXBkX3Y0SGFtS0RZam51WlJpNVZySXNVNEQ0ekFBU3NTdWR2ZVhZRDkzZzJ2aG14MjJXcm9oZVlURGtlSFBkQVhJdEY2dkNKLXZ2SzdVSkttQ2VtTmJ3bEFlUVpyd05sakFha3YxQnRfNkRWZlVhLXZpV0U5c0pj",
+          "published_at": "2026-12-06T04:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_e6c266366f1ad4e5",
+          "title": "Propietarios de viviendas en Melilla facilitan a residentes en Marruecos poder cobrar ayudas como el ingreso mínimo",
+          "title_key": "propietarios de viviendas en melilla facilitan a residentes en marruecos poder cobrar ayudas como el ingreso minimo",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTkZVdk83YnI5Y19oVFNoRlppdWFWUW9WWmdoamF5RWZSNDYzaVlQZGlYZjdENFVpSnI4M2JxaElPcmpBWjFCMUh3cDFPSnh4N3BRdk9oZWxORkY0Nk5DYXlORmhNUjNyb2pKRzRnZ01FbVkwYzU0cDBKb0dDV0MyYVVoN2dIWlgxN3YycThGYXQ5SnFpc2F4d3JVU1d0SlR3SXMyV1lSU3pKZnRlYWdUZTQxcEdlSGfSAbwBQVVfeXFMTnU2OXd4Wm93NWRpT1lrb21UNzdnLUJxS3RpbTQyVk9nTkdJQlV1MnBHUXR4VW9yMHNpNF81SDhWa0lWeXY2UWZQRVdLa1ZUekVRUnkzWXdPbWVDaTgxa2pGNXJyUXhyM09YLS1vbWRaSnVuR09XSVlXQ1dsYk82SngzMFMtQmFKaVhxSE1TSFVFS1FZMi1UNmhva19TMHlFMXZMLU5yeUlBQnlIMW1FQVBUX3ljOTJlbUtXMkU",
+          "published_at": "2026-12-08T00:37:36Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
       "operational_eligible": false
     },
     {
@@ -932,10 +1024,10 @@
       "topic": "melilla",
       "first_seen": "2026-12-01T09:22:27Z",
       "last_seen": "2026-12-03T08:00:00Z",
-      "headline": "La Guardia Civil afirma que Marruecos envió a prisión a migrantes que emplearon \"con mucha intensidad la violencia\" al tratar de entrar a Melilla",
-      "classification": "DECLARATION",
-      "verification_status": "DECLARATION_ONLY",
-      "verification_reason": "The record is a declaration and is not treated as an operational fact.",
+      "headline": "Luis Mayandía explica como Marruecos puso una \"alfombra roja\" en la frontera para influir en las elecciones de Melilla",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
       "sources": [
         {
           "source_id": "unknown",
@@ -969,82 +1061,10 @@
           "description": ""
         },
         {
-          "article_id": "art_7bf35490e8b05dbb",
-          "title": "Marruecos favoreció el vuelco en Melilla para el PSOE con puertas abiertas en la frontera",
-          "title_key": "marruecos favorecio el vuelco en melilla para el psoe con puertas abiertas en la frontera",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93Rk10V1laRHNQaGY5ZlQ2ajVhLW5rTFpWMTBTNUF2bWFTYV9vZ1dKRS1xNjQ4NXliSFRWOU5ZS29OOFQxSWc4ZTJfOFI4Tk56SGFxZDBIU3RsakJvcDhMUWxSTTdRZ2RrV3czQ3VFZmtxMlBNX045NEln0gF6QVVfeXFMTzFaWGl4LVVibnItMXhHd2VLZXlPa3VaZVoweDlJLXN5OEdwSlR1ejNKU1QtdFJhYUFVY3o2TFN3eUs2QVVqdDZQWTVKS05iTy04Sk44MVJld0dqOTMxRURudmVlYkluZkxrNGp2QXVPajk4X05VaEhUQ0E",
-          "published_at": "2026-12-01T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_22a640ca43f38a1c",
-          "title": "Marruecos facilitó el cruce de votantes a Melilla, donde Sánchez logró un histórico 50%: \"Entraron, votaron y se fueron\"",
-          "title_key": "marruecos facilito el cruce de votantes a melilla donde sanchez logro un historico 50 entraron votaron y se fueron",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbkhRRWoxTmg2bTRxbm40TndxQjhRTEo5bVNaVTN3TW5tbWxrSks1TTYyTzdhQWpnUE1zVUhhd0NGb2pybGJndWJWOHJ1a2ZHcVVaRV9fMDBWWVVGWVNnWEdIWEw1dVhxZk1JODhKSkZiSVU0dTVLbUNLTE9ZMXQyMDhpQU1kZTRTckJra01ibXpZYVkyVmpQeFhSb1Y4bFBXS3l4UG4tQV90X05jWGh5SlY0S08wZ3BrS0NpRFNHMGZSeFhfS3lMX3ljZjJPenE3djFRdVBNQ2xzX2VNZDUybDhkVdIB6AFBVV95cUxPVVRUcm5CdkRoSlc5RklLVHdiNlZYUXdWNzM4dVdpMVYxWUlUbWNBbzRKdi1KYUFHMkFxNDdQYjhHYXdJZklmSFVYaDRTcmlUZ2NMZnJ2R21WSElmdGc0bU1SNFJBR3c0Q1NjaVlEaXVHRzBzMUl4QkhvQ09lQ0tIakVNdzVSbzNPUVlQSDZxVUpaMG5pSW04aEVsMllPaU4wVlBJSXZpYWl5aXc2MTFBTkhnQlZMbDlsOVZVRkhoSUhXODhhdWRyc1RFQTlQQVMxbE9CTXZTTUx0b1BKaXZyWWZoX1JMSTVZ",
-          "published_at": "2026-12-01T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
           "article_id": "art_a078ef196245ba86",
           "title": "Luis Mayandía explica como Marruecos puso una \"alfombra roja\" en la frontera para influir en las elecciones de Melilla",
           "title_key": "luis mayandia explica como marruecos puso una alfombra roja en la frontera para influir en las elecciones de melilla",
           "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOLXpzYUJLTHFaa2x5Z3NfN1J1aThVcjVBazVtSEFrdTZuenJ3UHktZDlaM3laRUwzSnF2cmpvYjJfZTBNbnpsNnlabzN1UlVUS1ZyM0FzZkpRN29oRDBJNGVEWnI0SkhQSm51NlNKN2g5emlMekd4TEJQX25OUTV3U0t0SGtwSWVrVDdOd0hZeVVMWFJXLWtTU3JyZGpWSEhRLTVFUks4QmItMkJ4a0pDbjh0SzliOTltTUN5RjlsUDJLZlhQcnFNSVM1TzMxdkJ1aDNRbl9SdGJxZHZJYVMwNXRuN0NtNUZ4Wndzb180cllZSXlzbV9lcUt2SzVyeWNqQU96aXFn0gGQAkFVX3lxTE50ejVoOC0zY2NYbVVLQmxiWmFEaVNDVC15MWU0Ny1zRVh0T3A0Sm92LV9wQW1ZeE44bXNjbnBXc2haQVZFR3BYUnI0aXUyQ2RCeHFBQW9GdlhHV2t3dTd1Q0M2X3pzV053Z0FwY01ZRGlBWkR0WTFKbGhwMlV4UWRteTNhNjlrYzluOWNOT0ZOdWVwYnpJUGpfdGtqOU9UVW5vWU1qM2RBeElyVE40THVrejVpNXlEd0hHNy1lMzVZbVg1aE1Td3FkcFEtVWJZR1RoSnlMNnRwUzBWSWZFNXhpME1Yb1dsb1FhVnpNVHVnQ1k5dFdtRlpxMVRkNW9SSi13a0gzSjlYR2ExdDFfOWt4",
-          "published_at": "2026-12-02T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_a2d7adb8fba31bf6",
-          "title": "La Guardia Civil afirma que Marruecos envió a prisión a migrantes que emplearon \"con mucha intensidad la violencia\" al tratar de entrar a Melilla",
-          "title_key": "la guardia civil afirma que marruecos envio a prision a migrantes que emplearon con mucha intensidad la violencia al tratar de entrar a melilla",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObzdqdXlFb0Z6TXVHUmJFSFRnb2NlR0JkNHRTTnlsYWJieENYN0RFbFprbFFna3VRQWFOVnJZa1VRZHozaTE4M1ZzTEYwVno3X29PZWMwWmE3ZjVjQmEta1doZHhWdnZOWXhnNzQzdTNRN09uazZodHFqTnRHQzRad2hmNTk1Z09ZU21xaUNXWmNFcDFPbWIwdC1Cd9IBmwFBVV95cUxNMExaUERmS3lOSlNpWGN4b3VrVXpONGxYMlJZdHJ0YkRiWW55OXZmZ284bktZSXZGeGsxVHJYRm1GVHM5cXVRd1lVb1BkV21hVkNsdmdFSFdadVYwZ0ZtTDc2eGluQi1WX2RnanJJLVJnbWRCRWJIUy1FeUY5Q1dKU0RoZDVwa1c4SVVYZmNNb3J5RGJkWWZ1MlV4QQ",
-          "published_at": "2026-12-02T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "DECLARATION",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_800e54cd6205b790",
-          "title": "El PSOE agitó en redes la llegada masiva de marroquíes con nacionalidad española para dar un vuelco en Meli...",
-          "title_key": "el psoe agito en redes la llegada masiva de marroquies con nacionalidad espanola para dar un vuelco en meli",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRjJaMWVueDliUWQ3cmJYQ1BqMzZ3NXNBbDV6ZGhqclpsQ3lYYUN5cXlDLTYxRWJmenNsdzJxbFJEc3NkckRkVjJtaHRzOVBNMTY2b25ZZ1BxRzV6QW5zbTBKRk0yRDZYdm9OTFU3RFVaZlFjSkozNUZDUFFCcE92QldFQmg2UEpVcUxGZldpZ3NPWmYxcXVoTWtwYU1FM3J3ODFNeTRKTnB1TkdhVlE5elNvY0xjMmltcmVtd0g0RmoteUHSAcgBQVVfeXFMT01yZXQ1S204cElPVTJzb3UwaTVRZmc4clBaNGZfMUlWdDBlV0ZCMTJfSldCMUhmQTE1aGFLY09Mekk2b2dXdUVGaUxlenV3TmpZb2FWU0huMTFTLTdfbEFlN3JIWnZ3TVJmU3QyY3NMVkJjZlhKTHN1NUhabXdPYUE1NjBwOElSSjM5SWxxNEx3ZkktOVdYT0l6dGVOZjZveWx3ZWUtaUl4akUwSFZVY2s5THVzbGRvNERXMEVmUWVOclp5VGNkYnI",
           "published_at": "2026-12-02T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
@@ -1131,8 +1151,100 @@
           "description": ""
         }
       ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_d2d68f23ab8279a4",
+      "topic": "melilla",
+      "first_seen": "2026-12-02T08:00:00Z",
+      "last_seen": "2026-12-02T08:00:00Z",
+      "headline": "La Guardia Civil afirma que Marruecos envió a prisión a migrantes que emplearon \"con mucha intensidad la violencia\" al tratar de entrar a Melilla",
+      "classification": "DECLARATION",
+      "verification_status": "DECLARATION_ONLY",
+      "verification_reason": "The record is a declaration and is not treated as an operational fact.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_a2d7adb8fba31bf6",
+          "title": "La Guardia Civil afirma que Marruecos envió a prisión a migrantes que emplearon \"con mucha intensidad la violencia\" al tratar de entrar a Melilla",
+          "title_key": "la guardia civil afirma que marruecos envio a prision a migrantes que emplearon con mucha intensidad la violencia al tratar de entrar a melilla",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObzdqdXlFb0Z6TXVHUmJFSFRnb2NlR0JkNHRTTnlsYWJieENYN0RFbFprbFFna3VRQWFOVnJZa1VRZHozaTE4M1ZzTEYwVno3X29PZWMwWmE3ZjVjQmEta1doZHhWdnZOWXhnNzQzdTNRN09uazZodHFqTnRHQzRad2hmNTk1Z09ZU21xaUNXWmNFcDFPbWIwdC1Cd9IBmwFBVV95cUxNMExaUERmS3lOSlNpWGN4b3VrVXpONGxYMlJZdHJ0YkRiWW55OXZmZ284bktZSXZGeGsxVHJYRm1GVHM5cXVRd1lVb1BkV21hVkNsdmdFSFdadVYwZ0ZtTDc2eGluQi1WX2RnanJJLVJnbWRCRWJIUy1FeUY5Q1dKU0RoZDVwa1c4SVVYZmNNb3J5RGJkWWZ1MlV4QQ",
+          "published_at": "2026-12-02T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "DECLARATION",
+          "signal": "",
+          "description": ""
+        }
+      ],
       "importance": 30,
       "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_bfd2c5ea7ffad15d",
+      "topic": "melilla",
+      "first_seen": "2026-12-02T08:00:00Z",
+      "last_seen": "2026-12-02T08:00:00Z",
+      "headline": "El PSOE agitó en redes la llegada masiva de marroquíes con nacionalidad española para dar un vuelco en Meli...",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_800e54cd6205b790",
+          "title": "El PSOE agitó en redes la llegada masiva de marroquíes con nacionalidad española para dar un vuelco en Meli...",
+          "title_key": "el psoe agito en redes la llegada masiva de marroquies con nacionalidad espanola para dar un vuelco en meli",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRjJaMWVueDliUWQ3cmJYQ1BqMzZ3NXNBbDV6ZGhqclpsQ3lYYUN5cXlDLTYxRWJmenNsdzJxbFJEc3NkckRkVjJtaHRzOVBNMTY2b25ZZ1BxRzV6QW5zbTBKRk0yRDZYdm9OTFU3RFVaZlFjSkozNUZDUFFCcE92QldFQmg2UEpVcUxGZldpZ3NPWmYxcXVoTWtwYU1FM3J3ODFNeTRKTnB1TkdhVlE5elNvY0xjMmltcmVtd0g0RmoteUHSAcgBQVVfeXFMT01yZXQ1S204cElPVTJzb3UwaTVRZmc4clBaNGZfMUlWdDBlV0ZCMTJfSldCMUhmQTE1aGFLY09Mekk2b2dXdUVGaUxlenV3TmpZb2FWU0huMTFTLTdfbEFlN3JIWnZ3TVJmU3QyY3NMVkJjZlhKTHN1NUhabXdPYUE1NjBwOElSSjM5SWxxNEx3ZkktOVdYT0l6dGVOZjZveWx3ZWUtaUl4akUwSFZVY2s5THVzbGRvNERXMEVmUWVOclp5VGNkYnI",
+          "published_at": "2026-12-02T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
       "operational_eligible": false
     }
   ],
@@ -1142,9 +1254,9 @@
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 1,
     "SINGLE_SOURCE": 3,
-    "UNCONFIRMED": 13,
-    "TOTAL": 17
+    "UNCONFIRMED": 17,
+    "TOTAL": 21
   },
   "article_count": 36,
-  "event_count": 17
+  "event_count": 21
 }

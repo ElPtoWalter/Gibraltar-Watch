@@ -1,36 +1,41 @@
 {
-  "date": "2026-12-16",
-  "headline": "Ceuta y Melilla: qué aportan los titulares y qué falta comprobar",
+  "date": "2026-12-17",
+  "headline": "Tráfico marítimo: qué aportan los titulares y qué falta comprobar",
   "summary": "Selección automática de 1 referencias de 1 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
-  "published_at": "2026-12-16T18:14+01:00",
-  "updated_at": "2026-12-16T18:14+01:00",
+  "published_at": "2026-12-17T14:03+01:00",
+  "updated_at": "2026-12-17T14:03+01:00",
   "source_count": 1,
   "indexable": false,
-  "edition_label": "Cuaderno de las dos orillas",
-  "edition_slug": "shores",
-  "fingerprint": "dc734e87fbeec751abfe",
+  "edition_label": "Cuaderno de navegación",
+  "edition_slug": "navigation",
+  "fingerprint": "37e098fb713b02ad4b0e",
   "editor_engine": "rules",
   "editor_assistant_status": "insufficient-sources",
   "assistant_status": "insufficient-sources",
   "validator_version": 2,
-  "factual_packet_hash": "31930b23dd7f2ec7b1311c83c0b45394719c2e642dbdb19f4e163b07a9d7270a",
+  "factual_packet_hash": "fcc87a7d69004ec62a09e7e34c999f43c061fbdc6e0660050df535deb0ddd589",
   "event_ids": [
-    "evt_f630988236207133"
+    "evt_f630988236207133",
+    "evt_cfdc3a0a3af48f71",
+    "evt_2eb16808042449d2"
   ],
   "source_ids": [
-    "rtve"
+    "elpais",
+    "euronews",
+    "rtve",
+    "unknown"
   ],
-  "timestamp": "2026-12-16T17:14:06.190310+00:00",
+  "timestamp": "2026-12-17T13:03:44.620464+00:00",
   "fallback_used": true,
   "verification_summary": {
     "CONFIRMED_MULTI_SOURCE": 0,
     "CONFIRMED_PRIMARY": 0,
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 0,
-    "SINGLE_SOURCE": 1,
-    "UNCONFIRMED": 16,
-    "TOTAL": 17
+    "SINGLE_SOURCE": 3,
+    "UNCONFIRMED": 19,
+    "TOTAL": 22
   },
-  "date_label": "2026-12-16",
+  "date_label": "2026-12-17",
   "slug": "actual.html"
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T13:19:20.572877+00:00",
+  "generated_at": "2026-12-17T19:04:32.501749+00:00",
   "events": [
     {
       "event_id": "evt_5899e32688781cd7",
@@ -205,10 +205,166 @@
       "operational_eligible": false
     },
     {
+      "event_id": "evt_e8b0d10337ea1156",
+      "topic": "relations",
+      "first_seen": "2026-12-13T04:20:00Z",
+      "last_seen": "2026-12-13T04:20:00Z",
+      "headline": "Marruecos ante Ceuta: las diferencias entre las crisis migratorias de 2021, 2024 y 2026",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_5ab2813c2a4c6c7f",
+          "title": "Marruecos ante Ceuta: las diferencias entre las crisis migratorias de 2021, 2024 y 2026",
+          "title_key": "marruecos ante ceuta las diferencias entre las crisis migratorias de 2021 2024 y 2026",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MTWZjazFrbXRqa1lWT0daaWJybkVYc1NaWkFsclk2NUVELU9tSjFEM2pxQzhGZi13eE1hblg1SjBHYmZQN00xb2RUM3NSbV9HVnpzejlQZ2RDQVh5LUM3NzFQRlEtN3Zxc2k1aThkZ21sZlY0",
+          "published_at": "2026-12-13T04:20:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_f630988236207133",
+      "topic": "relations",
+      "first_seen": "2026-12-10T23:22:00Z",
+      "last_seen": "2026-12-11T14:44:19Z",
+      "headline": "Marruecos mantiene su silencio sobre las elecciones en España - RTVE.es",
+      "classification": "FACT",
+      "verification_status": "SINGLE_SOURCE",
+      "verification_reason": "Supported by one usable source; independent corroboration is pending.",
+      "sources": [
+        {
+          "source_id": "rtve",
+          "source_name": "RTVE",
+          "source_domain": "rtve.es",
+          "tier": 4,
+          "official": false,
+          "weight": 4.0
+        }
+      ],
+      "source_ids": [
+        "rtve"
+      ],
+      "articles": [
+        {
+          "article_id": "art_32e1fb1e4219bc1e",
+          "title": "Marruecos mantiene su silencio sobre las elecciones en España - RTVE.es",
+          "title_key": "marruecos mantiene su silencio sobre las elecciones en espana",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUlRnekFKc0w3aDdFNzI5YXRKdHJkaGU0MjFmamlkMjdBeGVyNnFXbTFmNmd0SVBDWTI1ZFdHMHZsWGQta1BtVXVWci1JdURCcHZnem9fdmdMeWtJaTlNY2haXzVzY2ZuaEZtbkdlX1ZobzBPb0dkRG1UUWxTVGJZSW1uXzhDMjJCaF9IcGZZbU94UjNYQU9QbGV4dXJOSXowdWpNbUtidXpvSmVEczhQVExwbmw3NmJkNUpwbVpiekt4aEc1ZTJGRzR0Z2lLbHhuWXFrQXVySm5tNTUzZnR0Tm9DSQ",
+          "published_at": "2026-12-11T14:44:19Z",
+          "observed_at": "",
+          "source_id": "rtve",
+          "source_name": "RTVE",
+          "source_domain": "rtve.es",
+          "tier": 4,
+          "official": false,
+          "weight": 4.0,
+          "topic": "relations",
+          "classification": "FACT",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 43,
+      "operational_impact": "CONTEXT",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_082b875103dd5fec",
+      "topic": "ceuta",
+      "first_seen": "2026-12-10T13:52:17Z",
+      "last_seen": "2026-12-11T14:09:01Z",
+      "headline": "Spanish police suspect Morocco government role in Ceuta border surge",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_5947b571384cd6f0",
+          "title": "Spanish police suspect Morocco government role in Ceuta border surge",
+          "title_key": "spanish police suspect morocco government role in ceuta border surge",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONEZreDVkT3c1bEhTbXhQVWVqU2RLNmpQZE9aM1p6RUc4UFFEak42MnpQRGpHdHhNVDhUSF9aZVJKQXUxRVdVTS03cjlyQWc1YUw4VzBfbW0wczhrMEl4d2YwVkNqR1k1SW1IbGpnTTFncUlEVjNXQW1pOWk4OFRoSlZKZXdlX3VNTUN5NDNIVFRfaktERExlWmxCaVZHOTF6a0JlUVB4YmFjdldUUHE2QldB",
+          "published_at": "2026-12-10T13:52:17Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_b69b220cb9e24c77",
+          "title": "Spanish police suspect Morocco government role in Ceuta crisis",
+          "title_key": "spanish police suspect morocco government role in ceuta crisis",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc2JyWE5wNnNsV05ybXllcnNGWG5heUI1QjFybWRQRHFUUzAzVnNZRjgwZFB4Wi1BbjMyY0FxaWd5bVVReHdVZ3J2ZmczN3AzVjFuVmQxYlZlZWQxdjFCT2ltX0FtZGNTbUUxWXdDSWZ6bTg2R3I1aFJMRWEycmZqRUszUDZvcEpURDFRYjJfSS12bmUyZU1VYm5zaC1WQ05EbVRj0gGoAUFVX3lxTE51dThWZnM1VUVDb0J4b1JsZi1fT2RQZG5faC1WbzdMemhFODRPRzVsblpEcnk4ZndSWDJWTFVvb0tjNFZWbTIxNFMyNWhJOEFMQS1LdDVYQ08weTBRNzZFOUhkWWRpMmFqbUJMc0FGemo5T3FEYkx5clYtUFhjM1hiRzZHSE1hSFJkWUxTVmM0ajQwS2dubWhINC1pWW8wWXNVb0NDRE5rQQ",
+          "published_at": "2026-12-11T14:09:01Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
       "event_id": "evt_fbf82d536b2183bb",
       "topic": "relations",
       "first_seen": "2026-12-09T15:20:42Z",
-      "last_seen": "2026-12-12T10:58:00Z",
+      "last_seen": "2026-12-10T12:01:19Z",
       "headline": "Juan Jesús Vivas, presidente de Ceuta: \"Feijóo ha dejado claro que quiere unas buenas relaciones con Marruecos, pero nuestra soberanía y la de Melilla es irrenunciable\"",
       "classification": "ANALYSIS",
       "verification_status": "UNCONFIRMED",
@@ -262,120 +418,10 @@
           "classification": "ANALYSIS",
           "signal": "",
           "description": ""
-        },
-        {
-          "article_id": "art_7fbcbb60e53ac619",
-          "title": "Marruecos evita valorar la victoria del PP y destaca las relaciones \"privilegiadas\" con España",
-          "title_key": "marruecos evita valorar la victoria del pp y destaca las relaciones privilegiadas con espana",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObzRxR2lrV0dNUHdjNk1TNWtxRTM5d09jZmlzNmlHSXBQUnZ4alQ4Q2tQdGNQQ1RfT3M2SUZtbFAtQXZDNnN1bXVGQkJhME1rMWhxRUtid211aFNobmJycnJHZTh6RUY5dmJacGRpRUoydmw3X3hfd1I3MWoyZk9qTA",
-          "published_at": "2026-12-12T10:58:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
         }
       ],
       "importance": 17,
       "operational_impact": "CONTEXT",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_f630988236207133",
-      "topic": "relations",
-      "first_seen": "2026-12-10T23:22:00Z",
-      "last_seen": "2026-12-11T14:44:19Z",
-      "headline": "Marruecos mantiene su silencio sobre las elecciones en España - RTVE.es",
-      "classification": "FACT",
-      "verification_status": "SINGLE_SOURCE",
-      "verification_reason": "Supported by one usable source; independent corroboration is pending.",
-      "sources": [
-        {
-          "source_id": "rtve",
-          "source_name": "RTVE",
-          "source_domain": "rtve.es",
-          "tier": 4,
-          "official": false,
-          "weight": 4.0
-        }
-      ],
-      "source_ids": [
-        "rtve"
-      ],
-      "articles": [
-        {
-          "article_id": "art_32e1fb1e4219bc1e",
-          "title": "Marruecos mantiene su silencio sobre las elecciones en España - RTVE.es",
-          "title_key": "marruecos mantiene su silencio sobre las elecciones en espana",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUlRnekFKc0w3aDdFNzI5YXRKdHJkaGU0MjFmamlkMjdBeGVyNnFXbTFmNmd0SVBDWTI1ZFdHMHZsWGQta1BtVXVWci1JdURCcHZnem9fdmdMeWtJaTlNY2haXzVzY2ZuaEZtbkdlX1ZobzBPb0dkRG1UUWxTVGJZSW1uXzhDMjJCaF9IcGZZbU94UjNYQU9QbGV4dXJOSXowdWpNbUtidXpvSmVEczhQVExwbmw3NmJkNUpwbVpiekt4aEc1ZTJGRzR0Z2lLbHhuWXFrQXVySm5tNTUzZnR0Tm9DSQ",
-          "published_at": "2026-12-11T14:44:19Z",
-          "observed_at": "",
-          "source_id": "rtve",
-          "source_name": "RTVE",
-          "source_domain": "rtve.es",
-          "tier": 4,
-          "official": false,
-          "weight": 4.0,
-          "topic": "relations",
-          "classification": "FACT",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 43,
-      "operational_impact": "CONTEXT",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_082b875103dd5fec",
-      "topic": "ceuta",
-      "first_seen": "2026-12-10T13:52:17Z",
-      "last_seen": "2026-12-10T13:52:17Z",
-      "headline": "Spanish police suspect Morocco government role in Ceuta border surge",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_5947b571384cd6f0",
-          "title": "Spanish police suspect Morocco government role in Ceuta border surge",
-          "title_key": "spanish police suspect morocco government role in ceuta border surge",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONEZreDVkT3c1bEhTbXhQVWVqU2RLNmpQZE9aM1p6RUc4UFFEak42MnpQRGpHdHhNVDhUSF9aZVJKQXUxRVdVTS03cjlyQWc1YUw4VzBfbW0wczhrMEl4d2YwVkNqR1k1SW1IbGpnTTFncUlEVjNXQW1pOWk4OFRoSlZKZXdlX3VNTUN5NDNIVFRfaktERExlWmxCaVZHOTF6a0JlUVB4YmFjdldUUHE2QldB",
-          "published_at": "2026-12-10T13:52:17Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
       "operational_eligible": false
     },
     {
@@ -493,7 +539,7 @@
       "topic": "melilla",
       "first_seen": "2026-12-10T04:46:17Z",
       "last_seen": "2026-12-10T04:46:17Z",
-      "headline": "La líder del PSOE en Melilla mantiene una relación \"más que profesional\" con el nº2 de la Guardia Civil que dejó entrar a miles de marroquíes el 29-N",
+      "headline": "La líder del PSOE en Melilla mantiene una relación «más que profesional» con el nº2 de la Guardia Civil que...",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -512,10 +558,10 @@
       ],
       "articles": [
         {
-          "article_id": "art_1e5f69a323f30115",
-          "title": "La líder del PSOE en Melilla mantiene una relación \"más que profesional\" con el nº2 de la Guardia Civil que dejó entrar a miles de marroquíes el 29-N",
-          "title_key": "la lider del psoe en melilla mantiene una relacion mas que profesional con el no2 de la guardia civil que dejo entrar a miles de marroquies el 29 n",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNV3BSeE1xUFlYeDhlbXNOY1VhdUt0NkxCMW52aElQbmJtRkNwaVZZZldKdERlblBhZDJrWDFILXJLVDE5dmQtY010Y0RFR1ZZSXpoLW1uTU9qSmNvSm0tSWJOQ3lqaDR0UUQ1ZEpLVUNJYnJlc3lHdUl6WnVIRnVUSHM4cTh4dDdZS3VzX2dNVTkzQ29yaEFvSnp3dzVLM3RYaTdsS294RzYtT1V2SktKeG45N252b1NLNkgzM1pubHBpbHM5VVQ0alBQMGRsZW1wS0drZ0dRT3VvNjlpWm1KVjAtY3FYS3Zn",
+          "article_id": "art_68fa5352ee2e2bad",
+          "title": "La líder del PSOE en Melilla mantiene una relación «más que profesional» con el nº2 de la Guardia Civil que...",
+          "title_key": "la lider del psoe en melilla mantiene una relacion mas que profesional con el no2 de la guardia civil que",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNV3BSeE1xUFlYeDhlbXNOY1VhdUt0NkxCMW52aElQbmJtRkNwaVZZZldKdERlblBhZDJrWDFILXJLVDE5dmQtY010Y0RFR1ZZSXpoLW1uTU9qSmNvSm0tSWJOQ3lqaDR0UUQ1ZEpLVUNJYnJlc3lHdUl6WnVIRnVUSHM4cTh4dDdZS3VzX2dNVTkzQ29yaEFvSnp3dzVLM3RYaTdsS294RzYtT1V2SktKeG45N252b1NLNkgzM1pubHBpbHM5VVQ0alBQMGRsZW1wS0drZ0dRT3VvNjlpWm1KVjAtY3FYS3Zn0gHuAUFVX3lxTE5mV1J5RU5yc0xTd2F5QktOamwxUWlmMVVCeVFTVFFFV0szZ1NFcDFYU1VfOXhfQV92ZW9QSi1oMmdOell3emQzOFZjd29Td19LVTNTRnFWYXdnbG5aaTU2Q01SUkl3ZFU5dGpsbG1hZXhyUnNTc1NGVE9JdW1kLXlpWUQzZlVaRjN0OVdqeC0yZEVpQ1pjMWhISHV1TlF6STR6ZzlBVDZaM3ZMV1ozbE82M1k1WG11bDNDMWdEem1tbGdMM2xPM2thelBBU3RyREwwT1JlaGstUkppckRjWGxpenZVU1N0RUZ3SUhXOVE",
           "published_at": "2026-12-10T04:46:17Z",
           "observed_at": "",
           "source_id": "unknown",
@@ -1192,52 +1238,6 @@
           "official": false,
           "weight": 1.0,
           "topic": "ceuta",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_cf19a16ab0be6e70",
-      "topic": "melilla",
-      "first_seen": "2026-12-02T18:08:04Z",
-      "last_seen": "2026-12-02T18:08:04Z",
-      "headline": "La coalición PSOE-Marruecos arrasó en Melilla: todos los indicios de una nueva traición - El Imparcial - Diario liberal e independiente",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_254ae15c485a07ff",
-          "title": "La coalición PSOE-Marruecos arrasó en Melilla: todos los indicios de una nueva traición - El Imparcial - Diario liberal e independiente",
-          "title_key": "la coalicion psoe marruecos arraso en melilla todos los indicios de una nueva traicion el imparcial diario liberal e independiente",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTNTeTMtYllhSXNYZFZYX2wtSUZoX2dnVC1kdTVmNmtNRFJXMzdCcTlVRnIzbjVaSXZBUkRQUmlEeldzT0RJdHlvRVZobnBZeGdMdW1hYy1LMVQ2NURHOTFxWEVGZHhRd0hqUkdDSmx3NWtkV2s1aXVJY25RRk5TVXg3ZGw1aWUtQXVHc1gzM1owSVpNcDF5eW44a3VtNzAwMEM1SHZfekxsNE00MUlaanJUNTNqNnF3Snd3RHBnX3I1RS02c2JIRnphd21WNU9LQXRNM0QxcGtFQQ",
-          "published_at": "2026-12-02T18:08:04Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""

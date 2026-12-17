@@ -1,7 +1,53 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T18:01:53.224697+00:00",
+  "generated_at": "2026-12-17T00:14:45.001218+00:00",
   "events": [
+    {
+      "event_id": "evt_5899e32688781cd7",
+      "topic": "traffic",
+      "first_seen": "2026-12-16T15:14:53Z",
+      "last_seen": "2026-12-16T15:14:53Z",
+      "headline": "The Civil Guard reinforces the Strait of Gibraltar with three patrol boats: the first is already operating from Ceuta",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_d903b2f667f32e87",
+          "title": "The Civil Guard reinforces the Strait of Gibraltar with three patrol boats: the first is already operating from Ceuta",
+          "title_key": "the civil guard reinforces the strait of gibraltar with three patrol boats the first is already operating from ceuta",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTVZybVBiTFFuZE9kb291RlZTekd2cGNEYVdIY3NEeGpnYWtGWnNkbXJRMlNieURHRHNiNFJqM0R4LTA2WUJRT0hkNHZzR2lvWkJjZmFpejhRUG9iaFlZRWFEX1B6T0NQZDBzNjJfSngtdjBCVDh0VFh4VmUzRHJtbGxCRU9pRTlKeGhURzBVaG5IWmFCQ2VtcFEyRGFIam5wOXp5TGhYNGstSklOZWd2MWV2cnpIZF9na1V5SGZ3bmVkUnNZQ1JvcWZkbmxiX1JBUEgxenRIa1k3UdIB3wFBVV95cUxPUGFvcUEyOU9QcW9mRkFONHk0cG5TdnVNVVFramJETFdxTEQ2Ynl0U1ROc2RfUEFqVmlfVUx3YTRkZE1OeFBONFk1ck9rai1zM3JzaHFxbzBJejF2MGlaSDdiZzJCeFJSVkVoTXZJRjYwNG5qSUNmdDF3T3hlOHJlanVOZkd6OFFxYmkyN3ZueVk1SjdWdjFKaVF2YS01REJvaEUyUEk3VTl5Tl94S3ExNjFxQlVBcEdBR3hzTkM4NURVY3NZV0JYX0dPRjJQcDJOYnpiLThLSzJUbDJJNUlz",
+          "published_at": "2026-12-16T15:14:53Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "traffic",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
     {
       "event_id": "evt_f60b4bfb305ba611",
       "topic": "ceuta",
@@ -95,52 +141,6 @@
           "title_key": "feijoo exige informacion sobre las relaciones con marruecos la buena vecindad exige antes que nada verdad",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWGdfTnhWZXF0NFBzLVZTN3ljd3p4SFIwd1l6M2tmT3hjWmM0dkViN1YzS3ZMaVlJM3FsQWsxM05oUDUzS2hCbThHTGx5WXNjRWE1Rmt3eTNZUm1xQ2k5eDBYTzJRblNWeGZHazF5Tks2bldWV0hnQUpXZ2RmcGJSd1VBX1pybE1xWkFycHhlallURUluQjF4OFRscHUwZ1FEVWFVdWlmbTNIbVNZYlZiNE530gG3AUFVX3lxTE5NaDVOTkJrblpyTkVDU3VLMERoZEhJZVZzbk43QXFTbFJhYmROczdoR0IxN0l2dHo0UUtjbWdvNmdRR29zNVZJeFZtdFhFQ0x2LUNFc3E2TDJkU19fLXpPSG9abEhrQVlBVkI1Zkl6NFBNRHZhUWFzczhWb2E3RkR0T1pvNEJpUUY2Vm9hNnZ5XzB5a1JtdWswMEZrU1FkUi1RTDUzNXRYck8zY1dvYWY1cVJEWFZ6MA",
           "published_at": "2026-12-14T19:55:47Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_e8b0d10337ea1156",
-      "topic": "relations",
-      "first_seen": "2026-12-13T04:20:00Z",
-      "last_seen": "2026-12-13T04:20:00Z",
-      "headline": "Marruecos ante Ceuta: las diferencias entre las crisis migratorias de 2021, 2024 y 2026",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_5ab2813c2a4c6c7f",
-          "title": "Marruecos ante Ceuta: las diferencias entre las crisis migratorias de 2021, 2024 y 2026",
-          "title_key": "marruecos ante ceuta las diferencias entre las crisis migratorias de 2021 2024 y 2026",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MTWZjazFrbXRqa1lWT0daaWJybkVYc1NaWkFsclk2NUVELU9tSjFEM2pxQzhGZi13eE1hblg1SjBHYmZQN00xb2RUM3NSbV9HVnpzejlQZ2RDQVh5LUM3NzFQRlEtN3Zxc2k1aThkZ21sZlY0",
-          "published_at": "2026-12-13T04:20:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -290,7 +290,7 @@
       "event_id": "evt_082b875103dd5fec",
       "topic": "ceuta",
       "first_seen": "2026-12-10T13:52:17Z",
-      "last_seen": "2026-12-11T14:09:01Z",
+      "last_seen": "2026-12-10T13:52:17Z",
       "headline": "Spanish police suspect Morocco government role in Ceuta border surge",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
@@ -315,24 +315,6 @@
           "title_key": "spanish police suspect morocco government role in ceuta border surge",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONEZreDVkT3c1bEhTbXhQVWVqU2RLNmpQZE9aM1p6RUc4UFFEak42MnpQRGpHdHhNVDhUSF9aZVJKQXUxRVdVTS03cjlyQWc1YUw4VzBfbW0wczhrMEl4d2YwVkNqR1k1SW1IbGpnTTFncUlEVjNXQW1pOWk4OFRoSlZKZXdlX3VNTUN5NDNIVFRfaktERExlWmxCaVZHOTF6a0JlUVB4YmFjdldUUHE2QldB",
           "published_at": "2026-12-10T13:52:17Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_b69b220cb9e24c77",
-          "title": "Spanish police suspect Morocco government role in Ceuta crisis",
-          "title_key": "spanish police suspect morocco government role in ceuta crisis",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc2JyWE5wNnNsV05ybXllcnNGWG5heUI1QjFybWRQRHFUUzAzVnNZRjgwZFB4Wi1BbjMyY0FxaWd5bVVReHdVZ3J2ZmczN3AzVjFuVmQxYlZlZWQxdjFCT2ltX0FtZGNTbUUxWXdDSWZ6bTg2R3I1aFJMRWEycmZqRUszUDZvcEpURDFRYjJfSS12bmUyZU1VYm5zaC1WQ05EbVRj0gGoAUFVX3lxTE51dThWZnM1VUVDb0J4b1JsZi1fT2RQZG5faC1WbzdMemhFODRPRzVsblpEcnk4ZndSWDJWTFVvb0tjNFZWbTIxNFMyNWhJOEFMQS1LdDVYQ08weTBRNzZFOUhkWWRpMmFqbUJMc0FGemo5T3FEYkx5clYtUFhjM1hiRzZHSE1hSFJkWUxTVmM0ajQwS2dubWhINC1pWW8wWXNVb0NDRE5rQQ",
-          "published_at": "2026-12-11T14:09:01Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -666,7 +648,7 @@
       "event_id": "evt_38d20799349521dd",
       "topic": "melilla",
       "first_seen": "2026-12-06T12:40:02Z",
-      "last_seen": "2026-12-08T00:37:15Z",
+      "last_seen": "2026-12-08T08:00:00Z",
       "headline": "Tres furgonetas trasladaban a votantes residentes en Marruecos desde la frontera hasta su colegio electoral en Melilla",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
@@ -709,6 +691,24 @@
           "title_key": "tres furgonetas trasladaban a votantes residentes en marruecos desde la frontera hasta su colegio electoral en melilla",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeTMyZ0RFanJEaURnb1Q5YlVXUnl0b0tvYlBhNVZkUUZrYVhhb183VGE0RjRQVloxODJLN2IzV1RVTzAyUXhPSEV6YVF0ajBYV2dIa1MzN3Z1NjdqUVkwNTFfUnRYZDgyRU9PVTJnbWk2YnVySkFXZUZLNWswMHA2bTBleDhpdXl2MERpeGtSc0lUdy1aYkNRNUtWdDJRZDMtM3ZUbFp1czRMTHpId3N1Tmd1dTdZQdIBuwFBVV95cUxNR2pSQnhlMWNPbUdheU1NTVh6Y2hxNzBIX3dWQ25ST1QxVnFXNzdoRE5iMWt1UFE0VzN4MXdKaU1sdGx4MmR4dk5GUW0wdVlSSTFSbVRSMUhzbE5ncVF5T1Z3bDljSkt4MER6OUZvTFZZYnh5bzFuYWlQMW5pYl9JVHdHNVJjeFM1aVdaUTZwcGJOOXlxZ1NhM3hodGNtbGtkNjJ4alNCZ3VveXR1MHdfSjdQTE9MTFVoUVFV",
           "published_at": "2026-12-08T00:37:15Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_e6c266366f1ad4e5",
+          "title": "Propietarios de viviendas en Melilla facilitan a residentes en Marruecos poder cobrar ayudas como el ingreso mínimo",
+          "title_key": "propietarios de viviendas en melilla facilitan a residentes en marruecos poder cobrar ayudas como el ingreso minimo",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTkZVdk83YnI5Y19oVFNoRlppdWFWUW9WWmdoamF5RWZSNDYzaVlQZGlYZjdENFVpSnI4M2JxaElPcmpBWjFCMUh3cDFPSnh4N3BRdk9oZWxORkY0Nk5DYXlORmhNUjNyb2pKRzRnZ01FbVkwYzU0cDBKb0dDV0MyYVVoN2dIWlgxN3YycThGYXQ5SnFpc2F4d3JVU1d0SlR3SXMyV1lSU3pKZnRlYWdUZTQxcEdlSGfSAbwBQVVfeXFMTnU2OXd4Wm93NWRpT1lrb21UNzdnLUJxS3RpbTQyVk9nTkdJQlV1MnBHUXR4VW9yMHNpNF81SDhWa0lWeXY2UWZQRVdLa1ZUekVRUnkzWXdPbWVDaTgxa2pGNXJyUXhyM09YLS1vbWRaSnVuR09XSVlXQ1dsYk82SngzMFMtQmFKaVhxSE1TSFVFS1FZMi1UNmhva19TMHlFMXZMLU5yeUlBQnlIMW1FQVBUX3ljOTJlbUtXMkU",
+          "published_at": "2026-12-08T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -777,11 +777,19 @@
       "topic": "ceuta",
       "first_seen": "2026-12-05T14:10:00Z",
       "last_seen": "2026-12-05T14:10:00Z",
-      "headline": "Spanish police identify suspected Moroccan spies in migrant surge hotspot Ceuta",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "headline": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "SINGLE_SOURCE",
+      "verification_reason": "Supported by one usable source; independent corroboration is pending.",
       "sources": [
+        {
+          "source_id": "euronews",
+          "source_name": "Euronews",
+          "source_domain": "euronews.com",
+          "tier": 3,
+          "official": false,
+          "weight": 3.0
+        },
         {
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -792,9 +800,28 @@
         }
       ],
       "source_ids": [
+        "euronews",
         "unknown"
       ],
       "articles": [
+        {
+          "article_id": "art_a82697b5ca229fe3",
+          "title": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
+          "title_key": "moroccan spies identified in ceuta a day before mass migrant crossing",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSU9IdWE5M2c4RnM4ZDhpZE5wYWRVSnVRMEhRNmZjWVFYa2M4aTdIQkpTR20xOHN0Wk5ZdzFQdGw5eTNfdXViVGE5UzR3WFFsR3lRcU9GQkMzRkVJcDJjazBxUzVUMHhOeFRIUHBjNnR2R0EyaE9wMVVYc0VaVHhFR1EzdjZYYVBIR05IcXZDS2tJd2ExWDFyYWVWQU5OQmZJTVE3cDFtejNOb0kyYVUxR0RpY3dPOVVTcUVfaXRR",
+          "published_at": "2026-12-04T08:00:00Z",
+          "observed_at": "",
+          "source_id": "euronews",
+          "source_name": "Euronews",
+          "source_domain": "euronews.com",
+          "tier": 3,
+          "official": false,
+          "weight": 3.0,
+          "topic": "ceuta",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "",
+          "description": ""
+        },
         {
           "article_id": "art_0af768ed2844b7b5",
           "title": "Spanish police identify suspected Moroccan spies in migrant surge hotspot Ceuta",
@@ -814,8 +841,8 @@
           "description": ""
         }
       ],
-      "importance": 4,
-      "operational_impact": "NONE",
+      "importance": 66,
+      "operational_impact": "POTENTIAL",
       "operational_eligible": false
     },
     {
@@ -823,7 +850,7 @@
       "topic": "melilla",
       "first_seen": "2026-12-01T09:22:27Z",
       "last_seen": "2026-12-04T08:00:00Z",
-      "headline": "La coalición PSOE-Marruecos arrasó en Melilla: todos los indicios de una nueva traición - El Imparcial - Diario liberal e independiente",
+      "headline": "Luis Mayandía explica como Marruecos puso una \"alfombra roja\" en la frontera para influir en las elecciones de Melilla",
       "classification": "ANALYSIS",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -842,11 +869,11 @@
       ],
       "articles": [
         {
-          "article_id": "art_7bf35490e8b05dbb",
-          "title": "Marruecos favoreció el vuelco en Melilla para el PSOE con puertas abiertas en la frontera",
-          "title_key": "marruecos favorecio el vuelco en melilla para el psoe con puertas abiertas en la frontera",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93Rk10V1laRHNQaGY5ZlQ2ajVhLW5rTFpWMTBTNUF2bWFTYV9vZ1dKRS1xNjQ4NXliSFRWOU5ZS29OOFQxSWc4ZTJfOFI4Tk56SGFxZDBIU3RsakJvcDhMUWxSTTdRZ2RrV3czQ3VFZmtxMlBNX045NEln0gF6QVVfeXFMTzFaWGl4LVVibnItMXhHd2VLZXlPa3VaZVoweDlJLXN5OEdwSlR1ejNKU1QtdFJhYUFVY3o2TFN3eUs2QVVqdDZQWTVKS05iTy04Sk44MVJld0dqOTMxRURudmVlYkluZkxrNGp2QXVPajk4X05VaEhUQ0E",
-          "published_at": "2026-12-01T08:00:00Z",
+          "article_id": "art_a078ef196245ba86",
+          "title": "Luis Mayandía explica como Marruecos puso una \"alfombra roja\" en la frontera para influir en las elecciones de Melilla",
+          "title_key": "luis mayandia explica como marruecos puso una alfombra roja en la frontera para influir en las elecciones de melilla",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOLXpzYUJLTHFaa2x5Z3NfN1J1aThVcjVBazVtSEFrdTZuenJ3UHktZDlaM3laRUwzSnF2cmpvYjJfZTBNbnpsNnlabzN1UlVUS1ZyM0FzZkpRN29oRDBJNGVEWnI0SkhQSm51NlNKN2g5emlMekd4TEJQX25OUTV3U0t0SGtwSWVrVDdOd0hZeVVMWFJXLWtTU3JyZGpWSEhRLTVFUks4QmItMkJ4a0pDbjh0SzliOTltTUN5RjlsUDJLZlhQcnFNSVM1TzMxdkJ1aDNRbl9SdGJxZHZJYVMwNXRuN0NtNUZ4Wndzb180cllZSXlzbV9lcUt2SzVyeWNqQU96aXFn0gGQAkFVX3lxTE50ejVoOC0zY2NYbVVLQmxiWmFEaVNDVC15MWU0Ny1zRVh0T3A0Sm92LV9wQW1ZeE44bXNjbnBXc2haQVZFR3BYUnI0aXUyQ2RCeHFBQW9GdlhHV2t3dTd1Q0M2X3pzV053Z0FwY01ZRGlBWkR0WTFKbGhwMlV4UWRteTNhNjlrYzluOWNOT0ZOdWVwYnpJUGpfdGtqOU9UVW5vWU1qM2RBeElyVE40THVrejVpNXlEd0hHNy1lMzVZbVg1aE1Td3FkcFEtVWJZR1RoSnlMNnRwUzBWSWZFNXhpME1Yb1dsb1FhVnpNVHVnQ1k5dFdtRlpxMVRkNW9SSi13a0gzSjlYR2ExdDFfOWt4",
+          "published_at": "2026-12-02T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -864,24 +891,6 @@
           "title": "Imbroda reitera que “mucha gente” pasó la frontera desde Marruecos para votar en Melilla",
           "title_key": "imbroda reitera que mucha gente paso la frontera desde marruecos para votar en melilla",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVl95cURjS1dEQ1Z6WUtCWk5xajdfVGVYYXhMYVQtZ2dRRVBrLVdIT0o2YXhtNE81X1ZHWVlTMUJVYnNWQ3FUcVBVanY2UTUwekpqay04Q1ZWMkV5WDM4TFB6S0tWallsQ04xVmM1ZGsxNnZPNEgtdV82cVY4N1N6WG5pblZOR1RrQzhTOURMWVZ6WDdaVTNPazNYeVV6aG1ZRmR4VnVLQ1l6dHpyTVg3SmgwZkkzV2VPa2JwYVNzMkdjTnFTM2FRM0ZfTnpVMGJUNFNKM9IB7wFBVV95cUxQdDlpZTNTY3pMU0hpMWdaTWUtdVNXbXVXWTgtSG9vam1sX3o5enlKVFNQWVJ5NnBNVUZOWV96dVFEdDRyZURpN0gyTFl6VVpSSjZCMGFpTHVwRDN0ZERjek4zUEFKakF2MEVibTV1NDBIVW55dWNWeHV2NDc4ZE1WUkFxa2VYbUxQZm9jZkNtOUNzQkNCVlRacVlORmRtdkZXbFJNX0I4TFEtSW5VRHpYTDdoeEVIekx0QzRZcUd3QzE0MzVSRi1FMktmMTl2QVhZcnVZb0Y4Y05CYzk3T2NZemJJaGxXaVMzV05WMXdNVQ",
-          "published_at": "2026-12-02T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_a078ef196245ba86",
-          "title": "Luis Mayandía explica como Marruecos puso una \"alfombra roja\" en la frontera para influir en las elecciones de Melilla",
-          "title_key": "luis mayandia explica como marruecos puso una alfombra roja en la frontera para influir en las elecciones de melilla",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOLXpzYUJLTHFaa2x5Z3NfN1J1aThVcjVBazVtSEFrdTZuenJ3UHktZDlaM3laRUwzSnF2cmpvYjJfZTBNbnpsNnlabzN1UlVUS1ZyM0FzZkpRN29oRDBJNGVEWnI0SkhQSm51NlNKN2g5emlMekd4TEJQX25OUTV3U0t0SGtwSWVrVDdOd0hZeVVMWFJXLWtTU3JyZGpWSEhRLTVFUks4QmItMkJ4a0pDbjh0SzliOTltTUN5RjlsUDJLZlhQcnFNSVM1TzMxdkJ1aDNRbl9SdGJxZHZJYVMwNXRuN0NtNUZ4Wndzb180cllZSXlzbV9lcUt2SzVyeWNqQU96aXFn0gGQAkFVX3lxTE50ejVoOC0zY2NYbVVLQmxiWmFEaVNDVC15MWU0Ny1zRVh0T3A0Sm92LV9wQW1ZeE44bXNjbnBXc2haQVZFR3BYUnI0aXUyQ2RCeHFBQW9GdlhHV2t3dTd1Q0M2X3pzV053Z0FwY01ZRGlBWkR0WTFKbGhwMlV4UWRteTNhNjlrYzluOWNOT0ZOdWVwYnpJUGpfdGtqOU9UVW5vWU1qM2RBeElyVE40THVrejVpNXlEd0hHNy1lMzVZbVg1aE1Td3FkcFEtVWJZR1RoSnlMNnRwUzBWSWZFNXhpME1Yb1dsb1FhVnpNVHVnQ1k5dFdtRlpxMVRkNW9SSi13a0gzSjlYR2ExdDFfOWt4",
           "published_at": "2026-12-02T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
@@ -919,24 +928,6 @@
           "title_key": "imbroda insiste en que mucha gente cruzo desde marruecos para votar en melilla el 29n",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNWh2X0pDenN6MFNKWkt6a05xUjVCYjZRTjVUbktlX2MtQVBXejJ5dnpDTnJxeEFhTFFudS1zaGdtQy1wNEcxZk9GV0I1Nmh5dnprcThKa3VycnpzdHFzYnBuVjV6dnRyb0ZpQ21jbEVvclFaMzJ3SGs2SFBjV0M4R2hKWVRKOU5rMHVkTkUwcnljTDExUTlMODJ2X3ltd1F6ZUdTMV9tZWlIN0pVQWlpV0ZLOUdCbHdUdTE5VXdBUlgzODQ",
           "published_at": "2026-12-02T17:44:11Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_254ae15c485a07ff",
-          "title": "La coalición PSOE-Marruecos arrasó en Melilla: todos los indicios de una nueva traición - El Imparcial - Diario liberal e independiente",
-          "title_key": "la coalicion psoe marruecos arraso en melilla todos los indicios de una nueva traicion el imparcial diario liberal e independiente",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTNTeTMtYllhSXNYZFZYX2wtSUZoX2dnVC1kdTVmNmtNRFJXMzdCcTlVRnIzbjVaSXZBUkRQUmlEeldzT0RJdHlvRVZobnBZeGdMdW1hYy1LMVQ2NURHOTFxWEVGZHhRd0hqUkdDSmx3NWtkV2s1aXVJY25RRk5TVXg3ZGw1aWUtQXVHc1gzM1owSVpNcDF5eW44a3VtNzAwMEM1SHZfekxsNE00MUlaanJUNTNqNnF3Snd3RHBnX3I1RS02c2JIRnphd21WNU9LQXRNM0QxcGtFQQ",
-          "published_at": "2026-12-02T18:08:04Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -1153,6 +1144,52 @@
       "importance": 4,
       "operational_impact": "NONE",
       "operational_eligible": false
+    },
+    {
+      "event_id": "evt_ef04974db66aa880",
+      "topic": "melilla",
+      "first_seen": "2026-12-02T18:08:04Z",
+      "last_seen": "2026-12-02T18:08:04Z",
+      "headline": "La coalición PSOE-Marruecos arrasó en Melilla: todos los indicios de una nueva traición - El Imparcial - Diario liberal e independiente",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_254ae15c485a07ff",
+          "title": "La coalición PSOE-Marruecos arrasó en Melilla: todos los indicios de una nueva traición - El Imparcial - Diario liberal e independiente",
+          "title_key": "la coalicion psoe marruecos arraso en melilla todos los indicios de una nueva traicion el imparcial diario liberal e independiente",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTNTeTMtYllhSXNYZFZYX2wtSUZoX2dnVC1kdTVmNmtNRFJXMzdCcTlVRnIzbjVaSXZBUkRQUmlEeldzT0RJdHlvRVZobnBZeGdMdW1hYy1LMVQ2NURHOTFxWEVGZHhRd0hqUkdDSmx3NWtkV2s1aXVJY25RRk5TVXg3ZGw1aWUtQXVHc1gzM1owSVpNcDF5eW44a3VtNzAwMEM1SHZfekxsNE00MUlaanJUNTNqNnF3Snd3RHBnX3I1RS02c2JIRnphd21WNU9LQXRNM0QxcGtFQQ",
+          "published_at": "2026-12-02T18:08:04Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
     }
   ],
   "verification_summary": {
@@ -1160,10 +1197,10 @@
     "CONFIRMED_PRIMARY": 0,
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 0,
-    "SINGLE_SOURCE": 2,
+    "SINGLE_SOURCE": 3,
     "UNCONFIRMED": 16,
-    "TOTAL": 18
+    "TOTAL": 19
   },
   "article_count": 36,
-  "event_count": 18
+  "event_count": 19
 }

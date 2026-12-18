@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T02:26:34.422843+00:00",
+  "generated_at": "2026-12-18T09:45:37.874389+00:00",
   "events": [
     {
       "event_id": "evt_01fd6786213146b4",
@@ -581,52 +581,6 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_cfdc3a0a3af48f71",
-      "topic": "melilla",
-      "first_seen": "2026-12-10T04:30:01Z",
-      "last_seen": "2026-12-10T04:30:01Z",
-      "headline": "Los argumentos de PP y Vox contra el resultado de Melilla: supuesta “inscripción” de electores ausentes y un “triple” tránsito en frontera",
-      "classification": "FACT",
-      "verification_status": "SINGLE_SOURCE",
-      "verification_reason": "Supported by one usable source; independent corroboration is pending.",
-      "sources": [
-        {
-          "source_id": "elpais",
-          "source_name": "El País",
-          "source_domain": "elpais.com",
-          "tier": 3,
-          "official": false,
-          "weight": 3.0
-        }
-      ],
-      "source_ids": [
-        "elpais"
-      ],
-      "articles": [
-        {
-          "article_id": "art_0962d55b4cc527f7",
-          "title": "Los argumentos de PP y Vox contra el resultado de Melilla: supuesta “inscripción” de electores ausentes y un “triple” tránsito en frontera",
-          "title_key": "los argumentos de pp y vox contra el resultado de melilla supuesta inscripcion de electores ausentes y un triple transito en frontera",
-          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQNk83MFFKcnhiQjY4QnVkTnJtSHRuVzdXc1RsSGFrNEowVTRpRjk2T0JuRm10Vlg0cFFhbHhnaXUtNExpUWpZb1Nma1J4VEFCbUF6Q2Jva0JEcXpxVC1vTHNYUHNDQm8tSHlSdTRXMFFHT1ZwOF81eHBJNlJ5UGtlYUpVMDItSkJKblRJNEpTV0NqMldVNkNoeEFGeVYzZWtaaHVFNFZEbGp3WW56ZEJVck9SbGRlTkl1RzZHV0F4MkN0Sms3QzloQ05FUzVOWS1lb3F2RFhlclZJM1ctQWVGeTJNbDBtYXh1SktNZmx0eG8tUW1yQlNEYVRCcVNNTlBvM0t6SkxEZWpPV2hGMHRfS29UMmxoSXRMVjVjdEVrUktyZ9IBtgJBVV95cUxNODVnbGplakdFN2RVV0t4MWdjU01SUEJYTjVaNEdaVk9xNkdjVzBCQjUzTzhianZwVjZnNUN3WW56eEpRekRLazZLVHAyWVNranU4YVRqNVJyaURQRHhhVmJNbDhvbk1hb3FfVzdkTVhLWVpYTEcxZHdEa1B1Z19NekNLRU9OUXQ0WEVOTGx4VV82Y21tZWxJdVhIT01rT2p2VEdpV1dYMmY2emJHMWJqdHJIc3YtVnE1MHBlRWZ4c0JVWURWbVVGdEQxNmh4bHZ6R2cxLXZSZE84NTUzMjBHRVBpWWdJUlVUU095c0E3aTRwbWZYRFJ2cFlhbzdLdHpmaWFfS1hOdWZCYTUxMjJ4OEhlQzFPWTdKS1pvVjlsZjhJY0wyUmg2Z0llV0kycTRYT2w4SVVB",
-          "published_at": "2026-12-10T04:30:01Z",
-          "observed_at": "",
-          "source_id": "elpais",
-          "source_name": "El País",
-          "source_domain": "elpais.com",
-          "tier": 3,
-          "official": false,
-          "weight": 3.0,
-          "topic": "melilla",
-          "classification": "FACT",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 43,
-      "operational_impact": "CONTEXT",
-      "operational_eligible": false
-    },
-    {
       "event_id": "evt_6111ec6270fad44b",
       "topic": "relations",
       "first_seen": "2026-12-10T02:07:23Z",
@@ -670,6 +624,52 @@
       ],
       "importance": 17,
       "operational_impact": "CONTEXT",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_570e287828392136",
+      "topic": "melilla",
+      "first_seen": "2026-12-09T15:51:44Z",
+      "last_seen": "2026-12-09T15:51:44Z",
+      "headline": "Alerta en Melilla: Marruecos y el presunto plan para anexionar la ciudad española",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_e6f84af9d5566f4d",
+          "title": "Alerta en Melilla: Marruecos y el presunto plan para anexionar la ciudad española",
+          "title_key": "alerta en melilla marruecos y el presunto plan para anexionar la ciudad espanola",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdHpxbUU1NTBwdWl4NVFuTmdCMDgxRlV6UW9USFczU05pT3QtUkQ5a0lvZEJNbkd1YnpEd1pDSDFMZ2FNRng2amJINlNMWV9yREhvYVl2cTQ4VF9ZOE8wQzRjdUZVMGd4TmRGZWc5dlYwbkhpX1dXWnp3YUZPbGlsSW1HMVNpeDNlNGN6dTBsc2xxVmlvSkNJeHl1MWFHcXYxb1JxSWZ2RlhGY19wSm1teTNzNnZYNXI4cTBzTms5VE5XS1J0aFHSAcsBQVVfeXFMTXl0OWp0STFHa2lmNDFQNmhDc3c2ZTVGWnFHeTRjNElsWmRRT0xQemkzZTludDNoTW5Wc0c0a1ZPdklGMU5lTTljanVKcVkzUDRCdnVNWjM2emJBaldPenJSZnUyal9VUl9VbENweUM5YjA2ME90M2VTLWNYY003WGExR0NuWTRqSXJWSjR2ZHVLQ29uRHZ0dzIxbnZxQnRHOHdDQkZwMzVTempxZmtWSFhMOWNrZ0NWQmY4V0E4QlRBZnVsX3JTeHI2anM",
+          "published_at": "2026-12-09T15:51:44Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
       "operational_eligible": false
     },
     {
@@ -828,24 +828,6 @@
           "title": "Tres furgonetas trasladaban a votantes residentes en Marruecos desde la frontera hasta su colegio electoral en Melilla",
           "title_key": "tres furgonetas trasladaban a votantes residentes en marruecos desde la frontera hasta su colegio electoral en melilla",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeTMyZ0RFanJEaURnb1Q5YlVXUnl0b0tvYlBhNVZkUUZrYVhhb183VGE0RjRQVloxODJLN2IzV1RVTzAyUXhPSEV6YVF0ajBYV2dIa1MzN3Z1NjdqUVkwNTFfUnRYZDgyRU9PVTJnbWk2YnVySkFXZUZLNWswMHA2bTBleDhpdXl2MERpeGtSc0lUdy1aYkNRNUtWdDJRZDMtM3ZUbFp1czRMTHpId3N1Tmd1dTdZQdIBuwFBVV95cUxNR2pSQnhlMWNPbUdheU1NTVh6Y2hxNzBIX3dWQ25ST1QxVnFXNzdoRE5iMWt1UFE0VzN4MXdKaU1sdGx4MmR4dk5GUW0wdVlSSTFSbVRSMUhzbE5ncVF5T1Z3bDljSkt4MER6OUZvTFZZYnh5bzFuYWlQMW5pYl9JVHdHNVJjeFM1aVdaUTZwcGJOOXlxZ1NhM3hodGNtbGtkNjJ4alNCZ3VveXR1MHdfSjdQTE9MTFVoUVFV",
-          "published_at": "2026-12-08T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_e6c266366f1ad4e5",
-          "title": "Propietarios de viviendas en Melilla facilitan a residentes en Marruecos poder cobrar ayudas como el ingreso mínimo",
-          "title_key": "propietarios de viviendas en melilla facilitan a residentes en marruecos poder cobrar ayudas como el ingreso minimo",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTkZVdk83YnI5Y19oVFNoRlppdWFWUW9WWmdoamF5RWZSNDYzaVlQZGlYZjdENFVpSnI4M2JxaElPcmpBWjFCMUh3cDFPSnh4N3BRdk9oZWxORkY0Nk5DYXlORmhNUjNyb2pKRzRnZ01FbVkwYzU0cDBKb0dDV0MyYVVoN2dIWlgxN3YycThGYXQ5SnFpc2F4d3JVU1d0SlR3SXMyV1lSU3pKZnRlYWdUZTQxcEdlSGfSAbwBQVVfeXFMTnU2OXd4Wm93NWRpT1lrb21UNzdnLUJxS3RpbTQyVk9nTkdJQlV1MnBHUXR4VW9yMHNpNF81SDhWa0lWeXY2UWZQRVdLa1ZUekVRUnkzWXdPbWVDaTgxa2pGNXJyUXhyM09YLS1vbWRaSnVuR09XSVlXQ1dsYk82SngzMFMtQmFKaVhxSE1TSFVFS1FZMi1UNmhva19TMHlFMXZMLU5yeUlBQnlIMW1FQVBUX3ljOTJlbUtXMkU",
           "published_at": "2026-12-08T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
@@ -1246,6 +1228,52 @@
       "importance": 4,
       "operational_impact": "NONE",
       "operational_eligible": false
+    },
+    {
+      "event_id": "evt_f6eb2a5c250ceb91",
+      "topic": "melilla",
+      "first_seen": "2026-12-02T08:00:00Z",
+      "last_seen": "2026-12-02T08:00:00Z",
+      "headline": "La frontera de Melilla, bajo sospecha: ¿se facilitó el paso desde Nador para votar el 29N?",
+      "classification": "ANALYSIS",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_6280a910cc63719a",
+          "title": "La frontera de Melilla, bajo sospecha: ¿se facilitó el paso desde Nador para votar el 29N?",
+          "title_key": "la frontera de melilla bajo sospecha se facilito el paso desde nador para votar el 29n",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWUR4MUNyZkZWbUFfMmY1cGkzck84ZDA3b3U5TmxNb0l1U3k3R1d3cUhNbTZrTklrT2tIVjVCcHowd0V5UGdKSUJYQXhLcHBvRDFGY0NROS05dF9nS2RtSDhaUFIyVnJ3SU9rNnJPVGJqQkxocWl1a1NVR0stYTlpaDJJRlBpWF9ENUxQcjNOU3BzV2JxMkplZm9jT3Uxc1ljMXIzWHBtdw",
+          "published_at": "2026-12-02T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "ANALYSIS",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 17,
+      "operational_impact": "CONTEXT",
+      "operational_eligible": false
     }
   ],
   "verification_summary": {
@@ -1253,10 +1281,10 @@
     "CONFIRMED_PRIMARY": 0,
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 0,
-    "SINGLE_SOURCE": 3,
-    "UNCONFIRMED": 18,
-    "TOTAL": 21
+    "SINGLE_SOURCE": 2,
+    "UNCONFIRMED": 20,
+    "TOTAL": 22
   },
   "article_count": 36,
-  "event_count": 21
+  "event_count": 22
 }

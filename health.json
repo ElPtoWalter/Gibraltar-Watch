@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T09:45:38Z",
+  "generated_at": "2026-12-18T12:44:38Z",
   "overall": "HEALTHY",
   "components": [
     {
@@ -8,7 +8,7 @@
       "state": "fresh",
       "label_es": "ACTUALIZADO",
       "checked_at": "2026-12-18T09:45:15Z",
-      "age_minutes": 0,
+      "age_minutes": 179,
       "source": "USGS Earthquake Catalog",
       "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-18T09%3A45%3A15Z&endtime=2026-12-18T09%3A45%3A15Z&minlatitude=34.0&maxlatitude=38.0&minlongitude=-8.0&maxlongitude=-1.5&minmagnitude=1.0&orderby=time&limit=20000",
       "note_es": "Catálogo sísmico regional; no es una herramienta de predicción."
@@ -18,7 +18,7 @@
       "state": "fresh",
       "label_es": "ACTUALIZADO",
       "checked_at": "2026-12-18T09:45:28.534326+00:00",
-      "age_minutes": 0,
+      "age_minutes": 179,
       "source": "Monitor editorial de fuentes públicas",
       "url": "fuentes.html",
       "note_es": "Los titulares se usan como señales y requieren atribución."
@@ -28,7 +28,7 @@
       "state": "historical",
       "label_es": "TEMPORADA FINALIZADA",
       "checked_at": "2026-12-18T09:45:28Z",
-      "age_minutes": 0,
+      "age_minutes": 179,
       "source": "Secretaría General de Protección Civil y Emergencias",
       "url": "https://www.proteccioncivil.es/documents/20121/0/20260815_InformeOPE.pdf",
       "note_es": "Temporada finalizada · últimos datos oficiales archivados.",
@@ -39,8 +39,8 @@
       "name": "Diario del Estrecho",
       "state": "fresh",
       "label_es": "ACTUALIZADO",
-      "checked_at": "2026-12-17T13:03:00Z",
-      "age_minutes": 1242,
+      "checked_at": "2026-12-18T12:44:00Z",
+      "age_minutes": 0,
       "source": "Gibraltar Watch",
       "url": "diario/actual.html",
       "note_es": "Última edición publicada"
@@ -49,7 +49,7 @@
       "name": "Integridad del sitio",
       "state": "fresh",
       "label_es": "CORRECTA",
-      "checked_at": "2026-12-18T09:45:38Z",
+      "checked_at": "2026-12-18T12:44:38Z",
       "age_minutes": 0,
       "source": "Validador local",
       "note_es": "Todos los archivos críticos están presentes."
@@ -61,7 +61,7 @@
       "state": "fresh",
       "label_es": "ACTUALIZADO",
       "checked_at": "2026-12-18T09:45:15Z",
-      "age_minutes": 0,
+      "age_minutes": 179,
       "source": "USGS Earthquake Catalog",
       "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-18T09%3A45%3A15Z&endtime=2026-12-18T09%3A45%3A15Z&minlatitude=34.0&maxlatitude=38.0&minlongitude=-8.0&maxlongitude=-1.5&minmagnitude=1.0&orderby=time&limit=20000",
       "note_es": "Catálogo sísmico regional; no es una herramienta de predicción."
@@ -71,7 +71,7 @@
       "state": "fresh",
       "label_es": "ACTUALIZADO",
       "checked_at": "2026-12-18T09:45:28.534326+00:00",
-      "age_minutes": 0,
+      "age_minutes": 179,
       "source": "Monitor editorial de fuentes públicas",
       "url": "fuentes.html",
       "note_es": "Los titulares se usan como señales y requieren atribución."
@@ -81,7 +81,7 @@
       "state": "historical",
       "label_es": "TEMPORADA FINALIZADA",
       "checked_at": "2026-12-18T09:45:28Z",
-      "age_minutes": 0,
+      "age_minutes": 179,
       "source": "Secretaría General de Protección Civil y Emergencias",
       "url": "https://www.proteccioncivil.es/documents/20121/0/20260815_InformeOPE.pdf",
       "note_es": "Temporada finalizada · últimos datos oficiales archivados.",
@@ -92,8 +92,8 @@
       "name": "Diario del Estrecho",
       "state": "fresh",
       "label_es": "ACTUALIZADO",
-      "checked_at": "2026-12-17T13:03:00Z",
-      "age_minutes": 1242,
+      "checked_at": "2026-12-18T12:44:00Z",
+      "age_minutes": 0,
       "source": "Gibraltar Watch",
       "url": "diario/actual.html",
       "note_es": "Última edición publicada"
@@ -107,7 +107,7 @@
     "name": "Integridad del sitio",
     "state": "fresh",
     "label_es": "CORRECTA",
-    "checked_at": "2026-12-18T09:45:38Z",
+    "checked_at": "2026-12-18T12:44:38Z",
     "age_minutes": 0,
     "source": "Validador local",
     "note_es": "Todos los archivos críticos están presentes."
@@ -117,9 +117,9 @@
     "separate_from_source_health": true
   },
   "workflow": {
-    "run_id": "50269180413",
+    "run_id": "50297889323",
     "run_attempt": "1",
-    "sha": "875c73cdbd67",
+    "sha": "8fd72472eafe",
     "event": "schedule"
   }
 }

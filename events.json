@@ -1,7 +1,53 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T22:51:24.721673+00:00",
+  "generated_at": "2026-12-18T02:26:34.422843+00:00",
   "events": [
+    {
+      "event_id": "evt_01fd6786213146b4",
+      "topic": "relations",
+      "first_seen": "2026-12-17T18:42:18Z",
+      "last_seen": "2026-12-17T18:42:18Z",
+      "headline": "Elcano: “No se ha demostrado” que Marruecos organizara la crisis migratoria de Ceuta",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_98677e00bc033073",
+          "title": "Elcano: “No se ha demostrado” que Marruecos organizara la crisis migratoria de Ceuta",
+          "title_key": "elcano no se ha demostrado que marruecos organizara la crisis migratoria de ceuta",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR0FRbWVDUzAtRHFmbkVQZDdxaUUySk5Ldk5GWlRnV2pTbDRmSk9iRXBfaFZmUW1pTjFZa2ZVWWxJNTk1aFF4a0VDNXdHMnB5cm4tRTcxRThnelV4RGljYmFoWTRxZFc0aTI2YndSVHZpMTdsXzVrOE0yc3Yzamg1WmtmeVF2QXVKRlJFSk16alMwYXBSNjAyZmN2ZWxSSEdUcVkzc0tTX2JZN1B6UXhRajdiRTc",
+          "published_at": "2026-12-17T18:42:18Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
     {
       "event_id": "evt_5899e32688781cd7",
       "topic": "traffic",
@@ -475,71 +521,7 @@
       "topic": "melilla",
       "first_seen": "2026-12-09T09:57:43Z",
       "last_seen": "2026-12-10T04:48:29Z",
-      "headline": "¿«Tres furgonetas habrían trasladado a votantes desde la frontera con Marruecos hasta varios colegios electorales de Melilla durante las elecciones del 29 de noviembre»? · La Buloteca · Maldita.es",
-      "classification": "ANALYSIS",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_1738fbf483f413b5",
-          "title": "¿«Tres furgonetas habrían trasladado a votantes desde la frontera con Marruecos hasta varios colegios electorales de Melilla durante las elecciones del 29 de noviembre»? · La Buloteca · Maldita.es",
-          "title_key": "tres furgonetas habrian trasladado a votantes desde la frontera con marruecos hasta varios colegios electorales de melilla durante las elecciones del 29 de noviembre la buloteca maldita es",
-          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPTXhZZGVxWnZacTdZeVg3LVVOcHJFdkNUN3lJNFNSMXVrNTk3SjBHX2RwZElpQWdnaUtEbjdWcEhtcm5LQkdBQnRkc1h4eC1hcVNzcnZsMFJtVU81VzVETTdFdHNQMHAzbmZxcktGN1Q0emdMQTI5ZHEzdlB5OC1RUDRaaTRBSU1xb2kxMEpvak4waWN1TmFpS0NydUtZZFkySXVSbDFsNEM4b1JTQzcxZ256S3k4YnRtYWMzN01QVjBkQzV6cEpBN083NnJVWHJURVlVMXJUa3NXZW9VSzVhRW84cnFra2xzWnIwNUlSWjkxWDFLUWlWdFA1NE0tclYwMzlTVXJWckNMN1o3ZzFWY0NTUUR1MzZoRDFYWm9jbEhVSDBOLVE",
-          "published_at": "2026-12-09T09:57:43Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "ANALYSIS",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_4e9c6adda6703739",
-          "title": "Más de 4.000 marroquíes con DNI español cruzaron la frontera en Melilla para votar cuando sólo hay 378 cens...",
-          "title_key": "mas de 4 000 marroquies con dni espanol cruzaron la frontera en melilla para votar cuando solo hay 378 cens",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdVlGX1NjbFNPa0ViWmdVV0JmTllMSU5CWFBOTkNNTVNEeDhRTHNoV05IZkl6VDdfZjFMRXM1YXk1ekFSZEY1NVlBMVp5aHVaRlhOSG9DUGU0X0gzS3BtSGp4TF9iZE9sZzdFTEhqMW9ZN2Jza3VJMng3cGRwSk9COVUxMkFrMjFNU3JiN3ZmN2ZtNnNmRTZlOGltVlR1dG9MUUw1YzlFWElVTm9KdHl3bEpTdmxYOThiRVBNYW15OEZNMTU5Rk9QZm9UbDJrRlV3clHSAdcBQVVfeXFMUF9vMTMzSDQybm9QNjU4aFQ4bEZvcVd2YVRwTFNVaWpOV2J0SklyVkF1ZUIwTnhvcE02UXREWE9tZGZ1U09Sb0E4NWs3M205bE1WMkcxUHFtejN0cWxTa0pLLWRRY095ckFELUZVVTBJRTJnQkxZS0ZkSFJwbkxmUzZ6N2FYRXJENzh6VkhLbTMwcDhvLTYtaklHeDVhVFBVcFdBUF9iblBTQ01nWDNfSkE5MEIyaGNnN3RmMk5vZW9jcExmdTNISE1nZEdPYW1WRUV0aGxqRXM",
-          "published_at": "2026-12-10T04:48:29Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 17,
-      "operational_impact": "CONTEXT",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_0b042f66efeafca9",
-      "topic": "melilla",
-      "first_seen": "2026-12-10T04:46:17Z",
-      "last_seen": "2026-12-10T04:46:17Z",
-      "headline": "La líder del PSOE en Melilla mantiene una relación «más que profesional» con el nº2 de la Guardia Civil que...",
+      "headline": "Más de 4.000 marroquíes con DNI español cruzaron la frontera en Melilla para votar cuando sólo hay 378 cens...",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -563,6 +545,24 @@
           "title_key": "la lider del psoe en melilla mantiene una relacion mas que profesional con el no2 de la guardia civil que",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNV3BSeE1xUFlYeDhlbXNOY1VhdUt0NkxCMW52aElQbmJtRkNwaVZZZldKdERlblBhZDJrWDFILXJLVDE5dmQtY010Y0RFR1ZZSXpoLW1uTU9qSmNvSm0tSWJOQ3lqaDR0UUQ1ZEpLVUNJYnJlc3lHdUl6WnVIRnVUSHM4cTh4dDdZS3VzX2dNVTkzQ29yaEFvSnp3dzVLM3RYaTdsS294RzYtT1V2SktKeG45N252b1NLNkgzM1pubHBpbHM5VVQ0alBQMGRsZW1wS0drZ0dRT3VvNjlpWm1KVjAtY3FYS3Zn0gHuAUFVX3lxTE5mV1J5RU5yc0xTd2F5QktOamwxUWlmMVVCeVFTVFFFV0szZ1NFcDFYU1VfOXhfQV92ZW9QSi1oMmdOell3emQzOFZjd29Td19LVTNTRnFWYXdnbG5aaTU2Q01SUkl3ZFU5dGpsbG1hZXhyUnNTc1NGVE9JdW1kLXlpWUQzZlVaRjN0OVdqeC0yZEVpQ1pjMWhISHV1TlF6STR6ZzlBVDZaM3ZMV1ozbE82M1k1WG11bDNDMWdEem1tbGdMM2xPM2thelBBU3RyREwwT1JlaGstUkppckRjWGxpenZVU1N0RUZ3SUhXOVE",
           "published_at": "2026-12-10T04:46:17Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_4e9c6adda6703739",
+          "title": "Más de 4.000 marroquíes con DNI español cruzaron la frontera en Melilla para votar cuando sólo hay 378 cens...",
+          "title_key": "mas de 4 000 marroquies con dni espanol cruzaron la frontera en melilla para votar cuando solo hay 378 cens",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdVlGX1NjbFNPa0ViWmdVV0JmTllMSU5CWFBOTkNNTVNEeDhRTHNoV05IZkl6VDdfZjFMRXM1YXk1ekFSZEY1NVlBMVp5aHVaRlhOSG9DUGU0X0gzS3BtSGp4TF9iZE9sZzdFTEhqMW9ZN2Jza3VJMng3cGRwSk9COVUxMkFrMjFNU3JiN3ZmN2ZtNnNmRTZlOGltVlR1dG9MUUw1YzlFWElVTm9KdHl3bEpTdmxYOThiRVBNYW15OEZNMTU5Rk9QZm9UbDJrRlV3clHSAdcBQVVfeXFMUF9vMTMzSDQybm9QNjU4aFQ4bEZvcVd2YVRwTFNVaWpOV2J0SklyVkF1ZUIwTnhvcE02UXREWE9tZGZ1U09Sb0E4NWs3M205bE1WMkcxUHFtejN0cWxTa0pLLWRRY095ckFELUZVVTBJRTJnQkxZS0ZkSFJwbkxmUzZ6N2FYRXJENzh6VkhLbTMwcDhvLTYtaklHeDVhVFBVcFdBUF9iblBTQ01nWDNfSkE5MEIyaGNnN3RmMk5vZW9jcExmdTNISE1nZEdPYW1WRUV0aGxqRXM",
+          "published_at": "2026-12-10T04:48:29Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",

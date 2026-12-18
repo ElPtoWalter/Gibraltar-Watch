@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T16:19:29.054663+00:00",
+  "generated_at": "2026-12-18T21:12:38.230622+00:00",
   "events": [
     {
       "event_id": "evt_ff5088a08ecb53d5",
@@ -755,52 +755,6 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_8e6045b29ea097d4",
-      "topic": "ports",
-      "first_seen": "2026-12-07T21:14:08Z",
-      "last_seen": "2026-12-07T21:14:08Z",
-      "headline": "Marhaba 2026: Tánger Med impone un sistema de billetes cerrados para agilizar el tráfico estival",
-      "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_d1d9e3efc4b28bc6",
-          "title": "Marhaba 2026: Tánger Med impone un sistema de billetes cerrados para agilizar el tráfico estival",
-          "title_key": "marhaba 2026 tanger med impone un sistema de billetes cerrados para agilizar el trafico estival",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNd2o4ekYwR1pwbER1em9YeHU1anF0R2xHRWdJR290S0JPTzF1UnRYdEV0cDNsSGhsRVpTWGZiOWRQSnM5V0p2dWZ5U3JJUFotc3RKaXBPVVdVTUNWS2hYY1hyMUVjaTNWS0RvQjYzNGtmdUFjeEVDQ1RlZkRZT1ViMHRpelpvNEV5aHVsNjJ2cUJoU3NyOXg3M2pBWWV1cXpld0duUDVuNkVZRENVTUtPVHI2ejVBYXJjT1pyTVE0bDIwSzV3ZFlpbFB3Q1FzeUxSQl9ySjR5Q1dLRDJieEtyWGFucS15UUE",
-          "published_at": "2026-12-07T21:14:08Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ports",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 55,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
       "event_id": "evt_2eb16808042449d2",
       "topic": "ceuta",
       "first_seen": "2026-12-05T14:10:00Z",
@@ -1096,7 +1050,7 @@
       "topic": "ceuta",
       "first_seen": "2026-12-03T13:50:45Z",
       "last_seen": "2026-12-03T08:00:00Z",
-      "headline": "Felipe VI apunta a Marruecos al calificar de \"gravísimo atentado\" la crisis migratoria de Ceuta y reclama que la UE proteja sus fronteras",
+      "headline": "Marruecos ante un nuevo Gobierno PP-VOX: Ceuta, la invasión migratoria, el Sáhara y el Mundial, en el tablero de una relación bilateral bajo presión",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -1114,6 +1068,24 @@
         "unknown"
       ],
       "articles": [
+        {
+          "article_id": "art_36940de48b791ecb",
+          "title": "Marruecos ante un nuevo Gobierno PP-VOX: Ceuta, la invasión migratoria, el Sáhara y el Mundial, en el tablero de una relación bilateral bajo presión",
+          "title_key": "marruecos ante un nuevo gobierno pp vox ceuta la invasion migratoria el sahara y el mundial en el tablero de una relacion bilateral bajo presion",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcDNid2VWMl8xN05LNXNzMzRtWDI1TnJTYmt0SUJ1eDhMZFU1a2RuWFBtZElpZ1ZuazJZWlo0c3R1dWZCbzlGZ0lYblhnUnVNOG11akEtSlZhMUJjLWxwVzVkUDVNa085bnAzTXl0TmlEbm8zc0lNVkVPai05d3BlUVVYcS1OdGlDTktEenlLRTliaWY0cDlJLVlwWTlLR0pma2ZYX2JPNDQ3X1dpTEhTYXdWWkcxRk8wVGlkQ01TXzZrVmhqZG9PX1JwUm1EeGx5Rk0zYkp4X1luRnNxTUttWDNQN1FxVWpHc3JCeVpWQ2RMb2lLNEJLdlVRZUtFaEFrZlRkYlpmNXQ",
+          "published_at": "2026-12-01T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
         {
           "article_id": "art_11600050ba53d1cc",
           "title": "Felipe VI apunta a Marruecos al calificar de \"gravísimo atentado\" la crisis migratoria de Ceuta y reclama que la UE proteja sus fronteras",
@@ -1161,10 +1133,10 @@
       ],
       "articles": [
         {
-          "article_id": "art_a078ef196245ba86",
-          "title": "Luis Mayandía explica como Marruecos puso una \"alfombra roja\" en la frontera para influir en las elecciones de Melilla",
-          "title_key": "luis mayandia explica como marruecos puso una alfombra roja en la frontera para influir en las elecciones de melilla",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOLXpzYUJLTHFaa2x5Z3NfN1J1aThVcjVBazVtSEFrdTZuenJ3UHktZDlaM3laRUwzSnF2cmpvYjJfZTBNbnpsNnlabzN1UlVUS1ZyM0FzZkpRN29oRDBJNGVEWnI0SkhQSm51NlNKN2g5emlMekd4TEJQX25OUTV3U0t0SGtwSWVrVDdOd0hZeVVMWFJXLWtTU3JyZGpWSEhRLTVFUks4QmItMkJ4a0pDbjh0SzliOTltTUN5RjlsUDJLZlhQcnFNSVM1TzMxdkJ1aDNRbl9SdGJxZHZJYVMwNXRuN0NtNUZ4Wndzb180cllZSXlzbV9lcUt2SzVyeWNqQU96aXFn0gGQAkFVX3lxTE50ejVoOC0zY2NYbVVLQmxiWmFEaVNDVC15MWU0Ny1zRVh0T3A0Sm92LV9wQW1ZeE44bXNjbnBXc2haQVZFR3BYUnI0aXUyQ2RCeHFBQW9GdlhHV2t3dTd1Q0M2X3pzV053Z0FwY01ZRGlBWkR0WTFKbGhwMlV4UWRteTNhNjlrYzluOWNOT0ZOdWVwYnpJUGpfdGtqOU9UVW5vWU1qM2RBeElyVE40THVrejVpNXlEd0hHNy1lMzVZbVg1aE1Td3FkcFEtVWJZR1RoSnlMNnRwUzBWSWZFNXhpME1Yb1dsb1FhVnpNVHVnQ1k5dFdtRlpxMVRkNW9SSi13a0gzSjlYR2ExdDFfOWt4",
+          "article_id": "art_3ed86f3a44657595",
+          "title": "La patronal pide al nuevo Gobierno que blinde los beneficios fiscales de Melilla y definir la frontera con Marruecos",
+          "title_key": "la patronal pide al nuevo gobierno que blinde los beneficios fiscales de melilla y definir la frontera con marruecos",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdjJyOHhVYXRBOGl3SFdBSjVQR1hUVUhpUldZZ09IcXpPU3RpV2tzMFNNSDYyNG5Nc0VWblFXWFhzQ2lTdmRUZ3ZxOHJCMFpWV0JWZWlIY3NYOVVjSDBSa1g0Z1ZDRU5kVHl4N2NIOWhTeGlaUU1fQVU2a0oxdTlTOFA4SS15NkJ4b0NCd19vUjJET0hOdk5abEN1WFRHblhpUk5rTkpuazU4dmhxSE92cVA3WHoxbTc3QU41aFdBeGo5Q2xYelJneWp1ZWlmU0xIUENYc19n0gHbAUFVX3lxTE9TdXBGSG5IV2ZRY1Uxd3BWaE1HSlFYbVFVVmtoR1JDazNRYzlxanRoSFptX2dldkx6aE9uX09velVUWnVHSUUyOWdwZVk5MGJESkxNU05QdXVxUTF4Q1FYaUNaQ3lmS3UwTVZqdWxySG1HaU91bnNaRzBxNFJRcVhEYlVKbk9LT2xIUFktQzAzVzY2RHgxdGtyRFNVZTd0Z2tiSklaUzZvcVhDcEVOQ1hjbmRhcjNockk2VE5aOTVOQmRxR3dHVDFXVlNiemRkc2NoOGZVaGdXTWNjUQ",
           "published_at": "2026-12-02T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
@@ -1179,10 +1151,10 @@
           "description": ""
         },
         {
-          "article_id": "art_3ed86f3a44657595",
-          "title": "La patronal pide al nuevo Gobierno que blinde los beneficios fiscales de Melilla y definir la frontera con Marruecos",
-          "title_key": "la patronal pide al nuevo gobierno que blinde los beneficios fiscales de melilla y definir la frontera con marruecos",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdjJyOHhVYXRBOGl3SFdBSjVQR1hUVUhpUldZZ09IcXpPU3RpV2tzMFNNSDYyNG5Nc0VWblFXWFhzQ2lTdmRUZ3ZxOHJCMFpWV0JWZWlIY3NYOVVjSDBSa1g0Z1ZDRU5kVHl4N2NIOWhTeGlaUU1fQVU2a0oxdTlTOFA4SS15NkJ4b0NCd19vUjJET0hOdk5abEN1WFRHblhpUk5rTkpuazU4dmhxSE92cVA3WHoxbTc3QU41aFdBeGo5Q2xYelJneWp1ZWlmU0xIUENYc19n0gHbAUFVX3lxTE9TdXBGSG5IV2ZRY1Uxd3BWaE1HSlFYbVFVVmtoR1JDazNRYzlxanRoSFptX2dldkx6aE9uX09velVUWnVHSUUyOWdwZVk5MGJESkxNU05QdXVxUTF4Q1FYaUNaQ3lmS3UwTVZqdWxySG1HaU91bnNaRzBxNFJRcVhEYlVKbk9LT2xIUFktQzAzVzY2RHgxdGtyRFNVZTd0Z2tiSklaUzZvcVhDcEVOQ1hjbmRhcjNockk2VE5aOTVOQmRxR3dHVDFXVlNiemRkc2NoOGZVaGdXTWNjUQ",
+          "article_id": "art_a078ef196245ba86",
+          "title": "Luis Mayandía explica como Marruecos puso una \"alfombra roja\" en la frontera para influir en las elecciones de Melilla",
+          "title_key": "luis mayandia explica como marruecos puso una alfombra roja en la frontera para influir en las elecciones de melilla",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOLXpzYUJLTHFaa2x5Z3NfN1J1aThVcjVBazVtSEFrdTZuenJ3UHktZDlaM3laRUwzSnF2cmpvYjJfZTBNbnpsNnlabzN1UlVUS1ZyM0FzZkpRN29oRDBJNGVEWnI0SkhQSm51NlNKN2g5emlMekd4TEJQX25OUTV3U0t0SGtwSWVrVDdOd0hZeVVMWFJXLWtTU3JyZGpWSEhRLTVFUks4QmItMkJ4a0pDbjh0SzliOTltTUN5RjlsUDJLZlhQcnFNSVM1TzMxdkJ1aDNRbl9SdGJxZHZJYVMwNXRuN0NtNUZ4Wndzb180cllZSXlzbV9lcUt2SzVyeWNqQU96aXFn0gGQAkFVX3lxTE50ejVoOC0zY2NYbVVLQmxiWmFEaVNDVC15MWU0Ny1zRVh0T3A0Sm92LV9wQW1ZeE44bXNjbnBXc2haQVZFR3BYUnI0aXUyQ2RCeHFBQW9GdlhHV2t3dTd1Q0M2X3pzV053Z0FwY01ZRGlBWkR0WTFKbGhwMlV4UWRteTNhNjlrYzluOWNOT0ZOdWVwYnpJUGpfdGtqOU9UVW5vWU1qM2RBeElyVE40THVrejVpNXlEd0hHNy1lMzVZbVg1aE1Td3FkcFEtVWJZR1RoSnlMNnRwUzBWSWZFNXhpME1Yb1dsb1FhVnpNVHVnQ1k5dFdtRlpxMVRkNW9SSi13a0gzSjlYR2ExdDFfOWt4",
           "published_at": "2026-12-02T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
@@ -1254,9 +1226,9 @@
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 0,
     "SINGLE_SOURCE": 2,
-    "UNCONFIRMED": 19,
-    "TOTAL": 21
+    "UNCONFIRMED": 18,
+    "TOTAL": 20
   },
   "article_count": 36,
-  "event_count": 21
+  "event_count": 20
 }

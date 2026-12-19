@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T06:22:21.960676+00:00",
+  "generated_at": "2026-12-19T13:19:17.178732+00:00",
   "events": [
     {
-      "event_id": "evt_ff5088a08ecb53d5",
-      "topic": "ceuta",
-      "first_seen": "2026-12-17T20:51:02Z",
-      "last_seen": "2026-12-17T20:51:02Z",
-      "headline": "Spanish Police Report Places Morocco’s Interior Ministry at Centre of Ceuta Border Investigation",
+      "event_id": "evt_b20cd7d4fb096d75",
+      "topic": "relations",
+      "first_seen": "2026-12-19T05:30:00Z",
+      "last_seen": "2026-12-19T05:30:00Z",
+      "headline": "Elcano descarta un cambio radical en la política española hacia Marruecos con el Gobierno de Feijóo y apunta a Melilla y Ceuta como prioridades",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -26,11 +26,11 @@
       ],
       "articles": [
         {
-          "article_id": "art_628f394141a85cea",
-          "title": "Spanish Police Report Places Morocco’s Interior Ministry at Centre of Ceuta Border Investigation",
-          "title_key": "spanish police report places morocco s interior ministry at centre of ceuta border investigation",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZC1ZeGVCNWQ3Vmd4T29HbnQyVkZkWWRsVnl0RXpkQjI4UkNCNDRUTFptd3dZb3NUNHBvS0FTNjZHSkdMWFhzaHJZcFppRlUtYW9mMlk5SHdkSVNJeXBmRVplamZPVFhGbTU5end1Tm5yUHpHLUR5MkZoWEN6SHl2WnZhTFZpNy1HWHdrMUhhbmM0WTZ2NHphSW53di1GVTFVOV9CVVl3MTJJeG5GNi1fU1JUMlN1b0NzZ3RhUlNud3BYTzg",
-          "published_at": "2026-12-17T20:51:02Z",
+          "article_id": "art_75b696fa09145a16",
+          "title": "Elcano descarta un cambio radical en la política española hacia Marruecos con el Gobierno de Feijóo y apunta a Melilla y Ceuta como prioridades",
+          "title_key": "elcano descarta un cambio radical en la politica espanola hacia marruecos con el gobierno de feijoo y apunta a melilla y ceuta como prioridades",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUkVDYklzejMxTHFwYkhUWWpfMlhrTWVTTS1Hanl3UTlTNDlTZVFwOUhQR0l5aVFHTGdwVFFqbmtQX1hoR2swaUNkU3NLdjQ4NUJXMTVaMjdDcHo0WFRqNldNRmM0VmpnbVdPTnh3ZEJtTWxacXJGVFM1eU1sc2lnNFBrTjhNVVFXeGYwYnNKXzRCTHR3VGhXaTV6OURkT1AzY3oyMHpWOVU2eUxYVDY4R256QnF3ODR2RTh1OGEtb2t1N2tPV0gwczZmNkV2Y2xGTW9Md2RpMFpUYUxxU21wQ0tnMVJZcDRCMlF5S0lsTDJ6ai1xSmdtalBB0gH_AUFVX3lxTE11RE9WNHliT1BwMXF0bHkzX0dEV0M2b0s1bUtsR2ZpQi0wRlVBTV9CMEFpb1dybURnblRpTEUwa255TEFqWEJCZDhaZnJyWFVFUGtwdGI5UzhybEMxTnlOU1FUTTdibmhqQ3YycERYVEhzU0xQeFZaOW44ZDZxZXRSRDVWenFYWUNQNU13cHNMNEdBaUFlVFRMV29qa1BFU2lCZTF1WWZqWGtxODdURW9GZGlsb3F3aVRtbFhYQmJ4MW1CZzAyLVU3cUVnUjhGSGZ3U0pIZnlOVERobWMtX2hacFE0cVh5eWtiMW93dVhvNWxLc1gzaGJCMDBvSS16bw",
+          "published_at": "2026-12-19T05:30:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -38,7 +38,89 @@
           "tier": 1,
           "official": false,
           "weight": 1.0,
-          "topic": "ceuta",
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_464f2cb98748c73f",
+      "topic": "relations",
+      "first_seen": "2026-12-14T13:35:10Z",
+      "last_seen": "2026-12-17T05:35:31Z",
+      "headline": "Feijóo exige información sobre las relaciones con Marruecos: \"La buena vecindad exige antes que nada verdad\"",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_2862860ba84c6b79",
+          "title": "Feijóo pone sobre la mesa la relación con Marruecos tras la invasión de Ceuta en su reunión con Sánchez",
+          "title_key": "feijoo pone sobre la mesa la relacion con marruecos tras la invasion de ceuta en su reunion con sanchez",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONC1wMnJzR3hKeTd1ZTJhQ2xhcmVuQnVvRUtsb1NOOWwxN2hMU2dqM3B0NHNCblhqbU44aFNtLUlwcnFVQmZHQjJtV0NNMEtTa3lQdzVBeHJqU3owRXVJUTEtOWFNZGwyLWgtNWxNNjJKeWthYi1JRjZvMFBWSjV0amR4Wkw3X0tjYUt5R1I2b3dUbUdaekUwQWlEWDVzNGVUS2FQOGYzWHdUZjhvNlpERFMwTm5iRWFRZVE",
+          "published_at": "2026-12-14T13:35:10Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_189a6df2a5e4025c",
+          "title": "Feijóo exige información sobre las relaciones con Marruecos: \"La buena vecindad exige antes que nada verdad\"",
+          "title_key": "feijoo exige informacion sobre las relaciones con marruecos la buena vecindad exige antes que nada verdad",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWGdfTnhWZXF0NFBzLVZTN3ljd3p4SFIwd1l6M2tmT3hjWmM0dkViN1YzS3ZMaVlJM3FsQWsxM05oUDUzS2hCbThHTGx5WXNjRWE1Rmt3eTNZUm1xQ2k5eDBYTzJRblNWeGZHazF5Tks2bldWV0hnQUpXZ2RmcGJSd1VBX1pybE1xWkFycHhlallURUluQjF4OFRscHUwZ1FEVWFVdWlmbTNIbVNZYlZiNE530gG3AUFVX3lxTE5NaDVOTkJrblpyTkVDU3VLMERoZEhJZVZzbk43QXFTbFJhYmROczdoR0IxN0l2dHo0UUtjbWdvNmdRR29zNVZJeFZtdFhFQ0x2LUNFc3E2TDJkU19fLXpPSG9abEhrQVlBVkI1Zkl6NFBNRHZhUWFzczhWb2E3RkR0T1pvNEJpUUY2Vm9hNnZ5XzB5a1JtdWswMEZrU1FkUi1RTDUzNXRYck8zY1dvYWY1cVJEWFZ6MA",
+          "published_at": "2026-12-14T19:55:47Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_b091438de5be9f5a",
+          "title": "Enfado en Marruecos con Feijóo por exigir respuestas a Sánchez sobre el Sáhara y la invasión de Ceuta",
+          "title_key": "enfado en marruecos con feijoo por exigir respuestas a sanchez sobre el sahara y la invasion de ceuta",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQXJxU3JHQ21VbFBEOTB6Skg4c1BFV0I1WGdFUi1FaVNhLVFGOGJjYzJjUGtjUXdmOU5qNHZxbjBXc1NTY2ZUVmVIeEVIQk9DRUlaLWdEdk9XLTk2cWRQM1k5TENGUzM1RUtuMjN4ckhjTnV6cjJWZTl3cjBjX2VFM1RBZXpHWTdBYkEycnFCMlctWUVTaDFPc0dxZ1FyN2pOQUYxY0ZqU2d5RXlMbnZXOTRSQmN4Y05wZ2F4S1k0Z3RyR2NQendxaTI1QTZaVmphQjMtRzhwVzBDUWlYUFN0OHlyb2p5MjRlYjQwbnh5Vmx5UdIB_AFBVV95cUxOcFAtSzR3Q2drR3pFVGI0dDFXWnJvWk1BQXpDT0JzSkpYLWFSNWloejd0MVFzS2o0QXB6NGQ4VmlIZGk1eGtHSzR3bHZFZnUwanlHUDJXbk9CX1pDR2tVemttcGdSNmE3V0NtcmYyaVdlOEVIY293NnFfZnU4REgtdUdubHNadXNxazN1c2Nzc1BtQ0M1czJHMGl1b1p4YkJnQkdMaDN4ZmdvSUhXU0Q3WTBhLWdTdy1UdGtrWHhDQnFtczByLU1WNThaRlgtWG53MWlmVmFpZFdkTFA2VWZUTUVIREV1Q2VEMURaanpMOVdVRnktdzJ5aHZsSHc",
+          "published_at": "2026-12-17T05:35:31Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
@@ -233,116 +315,6 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_464f2cb98748c73f",
-      "topic": "relations",
-      "first_seen": "2026-12-14T13:35:10Z",
-      "last_seen": "2026-12-14T19:55:47Z",
-      "headline": "Feijóo exige información sobre las relaciones con Marruecos: \"La buena vecindad exige antes que nada verdad\"",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_2862860ba84c6b79",
-          "title": "Feijóo pone sobre la mesa la relación con Marruecos tras la invasión de Ceuta en su reunión con Sánchez",
-          "title_key": "feijoo pone sobre la mesa la relacion con marruecos tras la invasion de ceuta en su reunion con sanchez",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONC1wMnJzR3hKeTd1ZTJhQ2xhcmVuQnVvRUtsb1NOOWwxN2hMU2dqM3B0NHNCblhqbU44aFNtLUlwcnFVQmZHQjJtV0NNMEtTa3lQdzVBeHJqU3owRXVJUTEtOWFNZGwyLWgtNWxNNjJKeWthYi1JRjZvMFBWSjV0amR4Wkw3X0tjYUt5R1I2b3dUbUdaekUwQWlEWDVzNGVUS2FQOGYzWHdUZjhvNlpERFMwTm5iRWFRZVE",
-          "published_at": "2026-12-14T13:35:10Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_189a6df2a5e4025c",
-          "title": "Feijóo exige información sobre las relaciones con Marruecos: \"La buena vecindad exige antes que nada verdad\"",
-          "title_key": "feijoo exige informacion sobre las relaciones con marruecos la buena vecindad exige antes que nada verdad",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWGdfTnhWZXF0NFBzLVZTN3ljd3p4SFIwd1l6M2tmT3hjWmM0dkViN1YzS3ZMaVlJM3FsQWsxM05oUDUzS2hCbThHTGx5WXNjRWE1Rmt3eTNZUm1xQ2k5eDBYTzJRblNWeGZHazF5Tks2bldWV0hnQUpXZ2RmcGJSd1VBX1pybE1xWkFycHhlallURUluQjF4OFRscHUwZ1FEVWFVdWlmbTNIbVNZYlZiNE530gG3AUFVX3lxTE5NaDVOTkJrblpyTkVDU3VLMERoZEhJZVZzbk43QXFTbFJhYmROczdoR0IxN0l2dHo0UUtjbWdvNmdRR29zNVZJeFZtdFhFQ0x2LUNFc3E2TDJkU19fLXpPSG9abEhrQVlBVkI1Zkl6NFBNRHZhUWFzczhWb2E3RkR0T1pvNEJpUUY2Vm9hNnZ5XzB5a1JtdWswMEZrU1FkUi1RTDUzNXRYck8zY1dvYWY1cVJEWFZ6MA",
-          "published_at": "2026-12-14T19:55:47Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_f630988236207133",
-      "topic": "relations",
-      "first_seen": "2026-12-10T23:22:00Z",
-      "last_seen": "2026-12-11T14:44:19Z",
-      "headline": "Marruecos mantiene su silencio sobre las elecciones en España - RTVE.es",
-      "classification": "FACT",
-      "verification_status": "SINGLE_SOURCE",
-      "verification_reason": "Supported by one usable source; independent corroboration is pending.",
-      "sources": [
-        {
-          "source_id": "rtve",
-          "source_name": "RTVE",
-          "source_domain": "rtve.es",
-          "tier": 4,
-          "official": false,
-          "weight": 4.0
-        }
-      ],
-      "source_ids": [
-        "rtve"
-      ],
-      "articles": [
-        {
-          "article_id": "art_32e1fb1e4219bc1e",
-          "title": "Marruecos mantiene su silencio sobre las elecciones en España - RTVE.es",
-          "title_key": "marruecos mantiene su silencio sobre las elecciones en espana",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUlRnekFKc0w3aDdFNzI5YXRKdHJkaGU0MjFmamlkMjdBeGVyNnFXbTFmNmd0SVBDWTI1ZFdHMHZsWGQta1BtVXVWci1JdURCcHZnem9fdmdMeWtJaTlNY2haXzVzY2ZuaEZtbkdlX1ZobzBPb0dkRG1UUWxTVGJZSW1uXzhDMjJCaF9IcGZZbU94UjNYQU9QbGV4dXJOSXowdWpNbUtidXpvSmVEczhQVExwbmw3NmJkNUpwbVpiekt4aEc1ZTJGRzR0Z2lLbHhuWXFrQXVySm5tNTUzZnR0Tm9DSQ",
-          "published_at": "2026-12-11T14:44:19Z",
-          "observed_at": "",
-          "source_id": "rtve",
-          "source_name": "RTVE",
-          "source_domain": "rtve.es",
-          "tier": 4,
-          "official": false,
-          "weight": 4.0,
-          "topic": "relations",
-          "classification": "FACT",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 43,
-      "operational_impact": "CONTEXT",
-      "operational_eligible": false
-    },
-    {
       "event_id": "evt_082b875103dd5fec",
       "topic": "ceuta",
       "first_seen": "2026-12-10T13:52:17Z",
@@ -370,7 +342,7 @@
           "title": "Spanish police suspect Morocco government role in Ceuta border surge",
           "title_key": "spanish police suspect morocco government role in ceuta border surge",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONEZreDVkT3c1bEhTbXhQVWVqU2RLNmpQZE9aM1p6RUc4UFFEak42MnpQRGpHdHhNVDhUSF9aZVJKQXUxRVdVTS03cjlyQWc1YUw4VzBfbW0wczhrMEl4d2YwVkNqR1k1SW1IbGpnTTFncUlEVjNXQW1pOWk4OFRoSlZKZXdlX3VNTUN5NDNIVFRfaktERExlWmxCaVZHOTF6a0JlUVB4YmFjdldUUHE2QldB",
-          "published_at": "2026-12-10T13:52:17Z",
+          "published_at": "2026-12-10T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -404,6 +376,52 @@
       ],
       "importance": 4,
       "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_f630988236207133",
+      "topic": "relations",
+      "first_seen": "2026-12-10T23:22:00Z",
+      "last_seen": "2026-12-11T08:00:00Z",
+      "headline": "Marruecos mantiene su silencio sobre las elecciones en España - RTVE.es",
+      "classification": "FACT",
+      "verification_status": "SINGLE_SOURCE",
+      "verification_reason": "Supported by one usable source; independent corroboration is pending.",
+      "sources": [
+        {
+          "source_id": "rtve",
+          "source_name": "RTVE",
+          "source_domain": "rtve.es",
+          "tier": 4,
+          "official": false,
+          "weight": 4.0
+        }
+      ],
+      "source_ids": [
+        "rtve"
+      ],
+      "articles": [
+        {
+          "article_id": "art_32e1fb1e4219bc1e",
+          "title": "Marruecos mantiene su silencio sobre las elecciones en España - RTVE.es",
+          "title_key": "marruecos mantiene su silencio sobre las elecciones en espana",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUlRnekFKc0w3aDdFNzI5YXRKdHJkaGU0MjFmamlkMjdBeGVyNnFXbTFmNmd0SVBDWTI1ZFdHMHZsWGQta1BtVXVWci1JdURCcHZnem9fdmdMeWtJaTlNY2haXzVzY2ZuaEZtbkdlX1ZobzBPb0dkRG1UUWxTVGJZSW1uXzhDMjJCaF9IcGZZbU94UjNYQU9QbGV4dXJOSXowdWpNbUtidXpvSmVEczhQVExwbmw3NmJkNUpwbVpiekt4aEc1ZTJGRzR0Z2lLbHhuWXFrQXVySm5tNTUzZnR0Tm9DSQ",
+          "published_at": "2026-12-11T08:00:00Z",
+          "observed_at": "",
+          "source_id": "rtve",
+          "source_name": "RTVE",
+          "source_domain": "rtve.es",
+          "tier": 4,
+          "official": false,
+          "weight": 4.0,
+          "topic": "relations",
+          "classification": "FACT",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 43,
+      "operational_impact": "CONTEXT",
       "operational_eligible": false
     },
     {
@@ -823,7 +841,7 @@
       "topic": "ceuta",
       "first_seen": "2026-12-05T14:10:00Z",
       "last_seen": "2026-12-05T14:10:00Z",
-      "headline": "Moroccan spies identified in Ceuta a day before mass migrant crossing",
+      "headline": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
       "classification": "OPERATIONAL_SIGNAL",
       "verification_status": "SINGLE_SOURCE",
       "verification_reason": "Supported by one usable source; independent corroboration is pending.",
@@ -852,7 +870,7 @@
       "articles": [
         {
           "article_id": "art_a82697b5ca229fe3",
-          "title": "Moroccan spies identified in Ceuta a day before mass migrant crossing",
+          "title": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
           "title_key": "moroccan spies identified in ceuta a day before mass migrant crossing",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSU9IdWE5M2c4RnM4ZDhpZE5wYWRVSnVRMEhRNmZjWVFYa2M4aTdIQkpTR20xOHN0Wk5ZdzFQdGw5eTNfdXViVGE5UzR3WFFsR3lRcU9GQkMzRkVJcDJjazBxUzVUMHhOeFRIUHBjNnR2R0EyaE9wMVVYc0VaVHhFR1EzdjZYYVBIR05IcXZDS2tJd2ExWDFyYWVWQU5OQmZJTVE3cDFtejNOb0kyYVUxR0RpY3dPOVVTcUVfaXRR",
           "published_at": "2026-12-04T08:00:00Z",
@@ -937,24 +955,6 @@
           "title": "La patronal pide al nuevo Gobierno que blinde los beneficios fiscales de Melilla y definir la frontera con Marruecos",
           "title_key": "la patronal pide al nuevo gobierno que blinde los beneficios fiscales de melilla y definir la frontera con marruecos",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdjJyOHhVYXRBOGl3SFdBSjVQR1hUVUhpUldZZ09IcXpPU3RpV2tzMFNNSDYyNG5Nc0VWblFXWFhzQ2lTdmRUZ3ZxOHJCMFpWV0JWZWlIY3NYOVVjSDBSa1g0Z1ZDRU5kVHl4N2NIOWhTeGlaUU1fQVU2a0oxdTlTOFA4SS15NkJ4b0NCd19vUjJET0hOdk5abEN1WFRHblhpUk5rTkpuazU4dmhxSE92cVA3WHoxbTc3QU41aFdBeGo5Q2xYelJneWp1ZWlmU0xIUENYc19n0gHbAUFVX3lxTE9TdXBGSG5IV2ZRY1Uxd3BWaE1HSlFYbVFVVmtoR1JDazNRYzlxanRoSFptX2dldkx6aE9uX09velVUWnVHSUUyOWdwZVk5MGJESkxNU05QdXVxUTF4Q1FYaUNaQ3lmS3UwTVZqdWxySG1HaU91bnNaRzBxNFJRcVhEYlVKbk9LT2xIUFktQzAzVzY2RHgxdGtyRFNVZTd0Z2tiSklaUzZvcVhDcEVOQ1hjbmRhcjNockk2VE5aOTVOQmRxR3dHVDFXVlNiemRkc2NoOGZVaGdXTWNjUQ",
-          "published_at": "2026-12-02T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_7f79b7b754838256",
-          "title": "Imbroda reitera que “mucha gente” pasó la frontera desde Marruecos para votar en Melilla",
-          "title_key": "imbroda reitera que mucha gente paso la frontera desde marruecos para votar en melilla",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVl95cURjS1dEQ1Z6WUtCWk5xajdfVGVYYXhMYVQtZ2dRRVBrLVdIT0o2YXhtNE81X1ZHWVlTMUJVYnNWQ3FUcVBVanY2UTUwekpqay04Q1ZWMkV5WDM4TFB6S0tWallsQ04xVmM1ZGsxNnZPNEgtdV82cVY4N1N6WG5pblZOR1RrQzhTOURMWVZ6WDdaVTNPazNYeVV6aG1ZRmR4VnVLQ1l6dHpyTVg3SmgwZkkzV2VPa2JwYVNzMkdjTnFTM2FRM0ZfTnpVMGJUNFNKM9IB7wFBVV95cUxQdDlpZTNTY3pMU0hpMWdaTWUtdVNXbXVXWTgtSG9vam1sX3o5enlKVFNQWVJ5NnBNVUZOWV96dVFEdDRyZURpN0gyTFl6VVpSSjZCMGFpTHVwRDN0ZERjek4zUEFKakF2MEVibTV1NDBIVW55dWNWeHV2NDc4ZE1WUkFxa2VYbUxQZm9jZkNtOUNzQkNCVlRacVlORmRtdkZXbFJNX0I4TFEtSW5VRHpYTDdoeEVIekx0QzRZcUd3QzE0MzVSRi1FMktmMTl2QVhZcnVZb0Y4Y05CYzk3T2NZemJJaGxXaVMzV05WMXdNVQ",
           "published_at": "2026-12-02T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T00:36:36.514968+00:00",
+  "generated_at": "2026-12-19T06:22:21.960676+00:00",
   "events": [
     {
       "event_id": "evt_ff5088a08ecb53d5",
@@ -279,52 +279,6 @@
           "title_key": "feijoo exige informacion sobre las relaciones con marruecos la buena vecindad exige antes que nada verdad",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWGdfTnhWZXF0NFBzLVZTN3ljd3p4SFIwd1l6M2tmT3hjWmM0dkViN1YzS3ZMaVlJM3FsQWsxM05oUDUzS2hCbThHTGx5WXNjRWE1Rmt3eTNZUm1xQ2k5eDBYTzJRblNWeGZHazF5Tks2bldWV0hnQUpXZ2RmcGJSd1VBX1pybE1xWkFycHhlallURUluQjF4OFRscHUwZ1FEVWFVdWlmbTNIbVNZYlZiNE530gG3AUFVX3lxTE5NaDVOTkJrblpyTkVDU3VLMERoZEhJZVZzbk43QXFTbFJhYmROczdoR0IxN0l2dHo0UUtjbWdvNmdRR29zNVZJeFZtdFhFQ0x2LUNFc3E2TDJkU19fLXpPSG9abEhrQVlBVkI1Zkl6NFBNRHZhUWFzczhWb2E3RkR0T1pvNEJpUUY2Vm9hNnZ5XzB5a1JtdWswMEZrU1FkUi1RTDUzNXRYck8zY1dvYWY1cVJEWFZ6MA",
           "published_at": "2026-12-14T19:55:47Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_e8b0d10337ea1156",
-      "topic": "relations",
-      "first_seen": "2026-12-13T04:20:00Z",
-      "last_seen": "2026-12-13T04:20:00Z",
-      "headline": "Marruecos ante Ceuta: las diferencias entre las crisis migratorias de 2021, 2024 y 2026",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_5ab2813c2a4c6c7f",
-          "title": "Marruecos ante Ceuta: las diferencias entre las crisis migratorias de 2021, 2024 y 2026",
-          "title_key": "marruecos ante ceuta las diferencias entre las crisis migratorias de 2021 2024 y 2026",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MTWZjazFrbXRqa1lWT0daaWJybkVYc1NaWkFsclk2NUVELU9tSjFEM2pxQzhGZi13eE1hblg1SjBHYmZQN00xb2RUM3NSbV9HVnpzejlQZ2RDQVh5LUM3NzFQRlEtN3Zxc2k1aThkZ21sZlY0",
-          "published_at": "2026-12-13T04:20:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -865,52 +819,6 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_8e6045b29ea097d4",
-      "topic": "ports",
-      "first_seen": "2026-12-07T21:14:08Z",
-      "last_seen": "2026-12-07T21:14:08Z",
-      "headline": "Marhaba 2026: Tánger Med impone un sistema de billetes cerrados para agilizar el tráfico estival",
-      "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_d1d9e3efc4b28bc6",
-          "title": "Marhaba 2026: Tánger Med impone un sistema de billetes cerrados para agilizar el tráfico estival",
-          "title_key": "marhaba 2026 tanger med impone un sistema de billetes cerrados para agilizar el trafico estival",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNd2o4ekYwR1pwbER1em9YeHU1anF0R2xHRWdJR290S0JPTzF1UnRYdEV0cDNsSGhsRVpTWGZiOWRQSnM5V0p2dWZ5U3JJUFotc3RKaXBPVVdVTUNWS2hYY1hyMUVjaTNWS0RvQjYzNGtmdUFjeEVDQ1RlZkRZT1ViMHRpelpvNEV5aHVsNjJ2cUJoU3NyOXg3M2pBWWV1cXpld0duUDVuNkVZRENVTUtPVHI2ejVBYXJjT1pyTVE0bDIwSzV3ZFlpbFB3Q1FzeUxSQl9ySjR5Q1dLRDJieEtyWGFucS15UUE",
-          "published_at": "2026-12-07T21:14:08Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ports",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 55,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
       "event_id": "evt_2eb16808042449d2",
       "topic": "ceuta",
       "first_seen": "2026-12-05T14:10:00Z",
@@ -1029,6 +937,24 @@
           "title": "La patronal pide al nuevo Gobierno que blinde los beneficios fiscales de Melilla y definir la frontera con Marruecos",
           "title_key": "la patronal pide al nuevo gobierno que blinde los beneficios fiscales de melilla y definir la frontera con marruecos",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdjJyOHhVYXRBOGl3SFdBSjVQR1hUVUhpUldZZ09IcXpPU3RpV2tzMFNNSDYyNG5Nc0VWblFXWFhzQ2lTdmRUZ3ZxOHJCMFpWV0JWZWlIY3NYOVVjSDBSa1g0Z1ZDRU5kVHl4N2NIOWhTeGlaUU1fQVU2a0oxdTlTOFA4SS15NkJ4b0NCd19vUjJET0hOdk5abEN1WFRHblhpUk5rTkpuazU4dmhxSE92cVA3WHoxbTc3QU41aFdBeGo5Q2xYelJneWp1ZWlmU0xIUENYc19n0gHbAUFVX3lxTE9TdXBGSG5IV2ZRY1Uxd3BWaE1HSlFYbVFVVmtoR1JDazNRYzlxanRoSFptX2dldkx6aE9uX09velVUWnVHSUUyOWdwZVk5MGJESkxNU05QdXVxUTF4Q1FYaUNaQ3lmS3UwTVZqdWxySG1HaU91bnNaRzBxNFJRcVhEYlVKbk9LT2xIUFktQzAzVzY2RHgxdGtyRFNVZTd0Z2tiSklaUzZvcVhDcEVOQ1hjbmRhcjNockk2VE5aOTVOQmRxR3dHVDFXVlNiemRkc2NoOGZVaGdXTWNjUQ",
+          "published_at": "2026-12-02T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_7f79b7b754838256",
+          "title": "Imbroda reitera que “mucha gente” pasó la frontera desde Marruecos para votar en Melilla",
+          "title_key": "imbroda reitera que mucha gente paso la frontera desde marruecos para votar en melilla",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVl95cURjS1dEQ1Z6WUtCWk5xajdfVGVYYXhMYVQtZ2dRRVBrLVdIT0o2YXhtNE81X1ZHWVlTMUJVYnNWQ3FUcVBVanY2UTUwekpqay04Q1ZWMkV5WDM4TFB6S0tWallsQ04xVmM1ZGsxNnZPNEgtdV82cVY4N1N6WG5pblZOR1RrQzhTOURMWVZ6WDdaVTNPazNYeVV6aG1ZRmR4VnVLQ1l6dHpyTVg3SmgwZkkzV2VPa2JwYVNzMkdjTnFTM2FRM0ZfTnpVMGJUNFNKM9IB7wFBVV95cUxQdDlpZTNTY3pMU0hpMWdaTWUtdVNXbXVXWTgtSG9vam1sX3o5enlKVFNQWVJ5NnBNVUZOWV96dVFEdDRyZURpN0gyTFl6VVpSSjZCMGFpTHVwRDN0ZERjek4zUEFKakF2MEVibTV1NDBIVW55dWNWeHV2NDc4ZE1WUkFxa2VYbUxQZm9jZkNtOUNzQkNCVlRacVlORmRtdkZXbFJNX0I4TFEtSW5VRHpYTDdoeEVIekx0QzRZcUd3QzE0MzVSRi1FMktmMTl2QVhZcnVZb0Y4Y05CYzk3T2NZemJJaGxXaVMzV05WMXdNVQ",
           "published_at": "2026-12-02T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
@@ -1246,6 +1172,52 @@
       "importance": 4,
       "operational_impact": "NONE",
       "operational_eligible": false
+    },
+    {
+      "event_id": "evt_f6eb2a5c250ceb91",
+      "topic": "melilla",
+      "first_seen": "2026-12-02T08:00:00Z",
+      "last_seen": "2026-12-02T08:00:00Z",
+      "headline": "La frontera de Melilla, bajo sospecha: ¿se facilitó el paso desde Nador para votar el 29N?",
+      "classification": "ANALYSIS",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_6280a910cc63719a",
+          "title": "La frontera de Melilla, bajo sospecha: ¿se facilitó el paso desde Nador para votar el 29N?",
+          "title_key": "la frontera de melilla bajo sospecha se facilito el paso desde nador para votar el 29n",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWUR4MUNyZkZWbUFfMmY1cGkzck84ZDA3b3U5TmxNb0l1U3k3R1d3cUhNbTZrTklrT2tIVjVCcHowd0V5UGdKSUJYQXhLcHBvRDFGY0NROS05dF9nS2RtSDhaUFIyVnJ3SU9rNnJPVGJqQkxocWl1a1NVR0stYTlpaDJJRlBpWF9ENUxQcjNOU3BzV2JxMkplZm9jT3Uxc1ljMXIzWHBtdw",
+          "published_at": "2026-12-02T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "ANALYSIS",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 17,
+      "operational_impact": "CONTEXT",
+      "operational_eligible": false
     }
   ],
   "verification_summary": {
@@ -1254,9 +1226,9 @@
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 0,
     "SINGLE_SOURCE": 2,
-    "UNCONFIRMED": 19,
-    "TOTAL": 21
+    "UNCONFIRMED": 18,
+    "TOTAL": 20
   },
   "article_count": 36,
-  "event_count": 21
+  "event_count": 20
 }

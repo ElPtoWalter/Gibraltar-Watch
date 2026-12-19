@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T21:12:38.230622+00:00",
+  "generated_at": "2026-12-19T00:36:36.514968+00:00",
   "events": [
     {
       "event_id": "evt_ff5088a08ecb53d5",
@@ -49,11 +49,11 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_01fd6786213146b4",
-      "topic": "relations",
-      "first_seen": "2026-12-17T18:42:18Z",
-      "last_seen": "2026-12-17T18:42:18Z",
-      "headline": "Elcano: “No se ha demostrado” que Marruecos organizara la crisis migratoria de Ceuta",
+      "event_id": "evt_230c532cbf032316",
+      "topic": "melilla",
+      "first_seen": "2026-12-16T17:42:07Z",
+      "last_seen": "2026-12-16T17:42:07Z",
+      "headline": "Exigencias para cruzar la frontera entre Ceuta y Marruecos: de los 1.000 euros al seguro médico",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -72,11 +72,11 @@
       ],
       "articles": [
         {
-          "article_id": "art_98677e00bc033073",
-          "title": "Elcano: “No se ha demostrado” que Marruecos organizara la crisis migratoria de Ceuta",
-          "title_key": "elcano no se ha demostrado que marruecos organizara la crisis migratoria de ceuta",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR0FRbWVDUzAtRHFmbkVQZDdxaUUySk5Ldk5GWlRnV2pTbDRmSk9iRXBfaFZmUW1pTjFZa2ZVWWxJNTk1aFF4a0VDNXdHMnB5cm4tRTcxRThnelV4RGljYmFoWTRxZFc0aTI2YndSVHZpMTdsXzVrOE0yc3Yzamg1WmtmeVF2QXVKRlJFSk16alMwYXBSNjAyZmN2ZWxSSEdUcVkzc0tTX2JZN1B6UXhRajdiRTc",
-          "published_at": "2026-12-17T18:42:18Z",
+          "article_id": "art_5cdc1ae515ad79e0",
+          "title": "Exigencias para cruzar la frontera entre Ceuta y Marruecos: de los 1.000 euros al seguro médico",
+          "title_key": "exigencias para cruzar la frontera entre ceuta y marruecos de los 1 000 euros al seguro medico",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ2lIUWdad3RLWnBZUDNDcnh0V1ROa3FoSVF6VzMyZFJVTTItM1Z5T2dkbmFSMDNTRG5JOUdBeEM3YXcwSWFuaWRZQmEySXU3VVpRQlN0SHhzdTRzU3hiX2lqM2IwWDhhUS1PUnQyMURxbjY0ajk2LXNFZW1sb2tjclpsWFdqcjJZbDdsVUJlUDducXpVZTM4T0syT2dndDhMQzk4bEhKWmFkUUNycXZmMXVRdS1lem5VLW9sOHVIYkRjS3c",
+          "published_at": "2026-12-16T17:42:07Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -84,7 +84,7 @@
           "tier": 1,
           "official": false,
           "weight": 1.0,
-          "topic": "relations",
+          "topic": "melilla",
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
@@ -187,6 +187,52 @@
       "operational_eligible": false
     },
     {
+      "event_id": "evt_f60b4bfb305ba611",
+      "topic": "ceuta",
+      "first_seen": "2026-12-15T19:09:29Z",
+      "last_seen": "2026-12-15T19:09:29Z",
+      "headline": "La Armada pone cifras a su presencia en Ceuta y Melilla tras la crisis fronteriza con Marruecos",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_fae246e27b222b2c",
+          "title": "La Armada pone cifras a su presencia en Ceuta y Melilla tras la crisis fronteriza con Marruecos",
+          "title_key": "la armada pone cifras a su presencia en ceuta y melilla tras la crisis fronteriza con marruecos",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYzVCLU9hcUhsVlBDUXpFX0V6dUVvMjRYR3ctdEpNbmg0YjlpT3ptWGNpb3d3aW1QNGVjbWcxNE91UmFkdzhvWWxqb1lmUmNQNEQ1VDBsdHFEakdJY1FEZzRTQ3lRRW1ueFMzbmhXLWk2Rk90TW9QNmJLR1FwellNcV9reTJwRXpWWXdNRXZySE9kTGUtVzYzaS1sNlBqLWtDQkpBT2hiWTlNV0JCeG4yWDRSd1pVbjlWc0FDTkpOc9IBxAFBVV95cUxNcVBMX2xvU0hNNmtoRmdmY28yX1lreWFQXzI0Y2xMOHZ3WDFFa0l2OHRrelNJblhkcElQU1REN3V4Vk0zbEVVc1NfUl91eWp5YkN5WDFsaExKejZqUmdwTWVING5wTFBHODIzRzFycXdZQ1I0c3RuQVNjcGo4U1FXcDZSeW9CLUQ3NmROdkdQNFdELVZ0aUFGd05CYk9wczRBcTBJOFlNTl8xaTBranZRVlJqRFR4NjBsaFlNbHhEVGZhdXRr",
+          "published_at": "2026-12-15T19:09:29Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
       "event_id": "evt_464f2cb98748c73f",
       "topic": "relations",
       "first_seen": "2026-12-14T13:35:10Z",
@@ -233,6 +279,52 @@
           "title_key": "feijoo exige informacion sobre las relaciones con marruecos la buena vecindad exige antes que nada verdad",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWGdfTnhWZXF0NFBzLVZTN3ljd3p4SFIwd1l6M2tmT3hjWmM0dkViN1YzS3ZMaVlJM3FsQWsxM05oUDUzS2hCbThHTGx5WXNjRWE1Rmt3eTNZUm1xQ2k5eDBYTzJRblNWeGZHazF5Tks2bldWV0hnQUpXZ2RmcGJSd1VBX1pybE1xWkFycHhlallURUluQjF4OFRscHUwZ1FEVWFVdWlmbTNIbVNZYlZiNE530gG3AUFVX3lxTE5NaDVOTkJrblpyTkVDU3VLMERoZEhJZVZzbk43QXFTbFJhYmROczdoR0IxN0l2dHo0UUtjbWdvNmdRR29zNVZJeFZtdFhFQ0x2LUNFc3E2TDJkU19fLXpPSG9abEhrQVlBVkI1Zkl6NFBNRHZhUWFzczhWb2E3RkR0T1pvNEJpUUY2Vm9hNnZ5XzB5a1JtdWswMEZrU1FkUi1RTDUzNXRYck8zY1dvYWY1cVJEWFZ6MA",
           "published_at": "2026-12-14T19:55:47Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_e8b0d10337ea1156",
+      "topic": "relations",
+      "first_seen": "2026-12-13T04:20:00Z",
+      "last_seen": "2026-12-13T04:20:00Z",
+      "headline": "Marruecos ante Ceuta: las diferencias entre las crisis migratorias de 2021, 2024 y 2026",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_5ab2813c2a4c6c7f",
+          "title": "Marruecos ante Ceuta: las diferencias entre las crisis migratorias de 2021, 2024 y 2026",
+          "title_key": "marruecos ante ceuta las diferencias entre las crisis migratorias de 2021 2024 y 2026",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MTWZjazFrbXRqa1lWT0daaWJybkVYc1NaWkFsclk2NUVELU9tSjFEM2pxQzhGZi13eE1hblg1SjBHYmZQN00xb2RUM3NSbV9HVnpzejlQZ2RDQVh5LUM3NzFQRlEtN3Zxc2k1aThkZ21sZlY0",
+          "published_at": "2026-12-13T04:20:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -748,6 +840,24 @@
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
+        },
+        {
+          "article_id": "art_e6c266366f1ad4e5",
+          "title": "Propietarios de viviendas en Melilla facilitan a residentes en Marruecos poder cobrar ayudas como el ingreso mínimo",
+          "title_key": "propietarios de viviendas en melilla facilitan a residentes en marruecos poder cobrar ayudas como el ingreso minimo",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTkZVdk83YnI5Y19oVFNoRlppdWFWUW9WWmdoamF5RWZSNDYzaVlQZGlYZjdENFVpSnI4M2JxaElPcmpBWjFCMUh3cDFPSnh4N3BRdk9oZWxORkY0Nk5DYXlORmhNUjNyb2pKRzRnZ01FbVkwYzU0cDBKb0dDV0MyYVVoN2dIWlgxN3YycThGYXQ5SnFpc2F4d3JVU1d0SlR3SXMyV1lSU3pKZnRlYWdUZTQxcEdlSGfSAbwBQVVfeXFMTnU2OXd4Wm93NWRpT1lrb21UNzdnLUJxS3RpbTQyVk9nTkdJQlV1MnBHUXR4VW9yMHNpNF81SDhWa0lWeXY2UWZQRVdLa1ZUekVRUnkzWXdPbWVDaTgxa2pGNXJyUXhyM09YLS1vbWRaSnVuR09XSVlXQ1dsYk82SngzMFMtQmFKaVhxSE1TSFVFS1FZMi1UNmhva19TMHlFMXZMLU5yeUlBQnlIMW1FQVBUX3ljOTJlbUtXMkU",
+          "published_at": "2026-12-08T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
         }
       ],
       "importance": 4,
@@ -755,11 +865,57 @@
       "operational_eligible": false
     },
     {
+      "event_id": "evt_8e6045b29ea097d4",
+      "topic": "ports",
+      "first_seen": "2026-12-07T21:14:08Z",
+      "last_seen": "2026-12-07T21:14:08Z",
+      "headline": "Marhaba 2026: Tánger Med impone un sistema de billetes cerrados para agilizar el tráfico estival",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_d1d9e3efc4b28bc6",
+          "title": "Marhaba 2026: Tánger Med impone un sistema de billetes cerrados para agilizar el tráfico estival",
+          "title_key": "marhaba 2026 tanger med impone un sistema de billetes cerrados para agilizar el trafico estival",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNd2o4ekYwR1pwbER1em9YeHU1anF0R2xHRWdJR290S0JPTzF1UnRYdEV0cDNsSGhsRVpTWGZiOWRQSnM5V0p2dWZ5U3JJUFotc3RKaXBPVVdVTUNWS2hYY1hyMUVjaTNWS0RvQjYzNGtmdUFjeEVDQ1RlZkRZT1ViMHRpelpvNEV5aHVsNjJ2cUJoU3NyOXg3M2pBWWV1cXpld0duUDVuNkVZRENVTUtPVHI2ejVBYXJjT1pyTVE0bDIwSzV3ZFlpbFB3Q1FzeUxSQl9ySjR5Q1dLRDJieEtyWGFucS15UUE",
+          "published_at": "2026-12-07T21:14:08Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ports",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 55,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
       "event_id": "evt_2eb16808042449d2",
       "topic": "ceuta",
       "first_seen": "2026-12-05T14:10:00Z",
       "last_seen": "2026-12-05T14:10:00Z",
-      "headline": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
+      "headline": "Moroccan spies identified in Ceuta a day before mass migrant crossing",
       "classification": "OPERATIONAL_SIGNAL",
       "verification_status": "SINGLE_SOURCE",
       "verification_reason": "Supported by one usable source; independent corroboration is pending.",
@@ -788,7 +944,7 @@
       "articles": [
         {
           "article_id": "art_a82697b5ca229fe3",
-          "title": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
+          "title": "Moroccan spies identified in Ceuta a day before mass migrant crossing",
           "title_key": "moroccan spies identified in ceuta a day before mass migrant crossing",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSU9IdWE5M2c4RnM4ZDhpZE5wYWRVSnVRMEhRNmZjWVFYa2M4aTdIQkpTR20xOHN0Wk5ZdzFQdGw5eTNfdXViVGE5UzR3WFFsR3lRcU9GQkMzRkVJcDJjazBxUzVUMHhOeFRIUHBjNnR2R0EyaE9wMVVYc0VaVHhFR1EzdjZYYVBIR05IcXZDS2tJd2ExWDFyYWVWQU5OQmZJTVE3cDFtejNOb0kyYVUxR0RpY3dPOVVTcUVfaXRR",
           "published_at": "2026-12-04T08:00:00Z",
@@ -832,8 +988,8 @@
       "topic": "melilla",
       "first_seen": "2026-12-06T12:40:02Z",
       "last_seen": "2026-12-04T08:00:00Z",
-      "headline": "El agujero de los hispano-marroquíes que viven en Marruecos, cobran \"la paga\" española y votaron al PSOE en Melilla",
-      "classification": "ANALYSIS",
+      "headline": "Luis Mayandía explica como Marruecos puso una \"alfombra roja\" en la frontera para influir en las elecciones de Melilla",
+      "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
       "sources": [
@@ -851,10 +1007,10 @@
       ],
       "articles": [
         {
-          "article_id": "art_6280a910cc63719a",
-          "title": "La frontera de Melilla, bajo sospecha: ¿se facilitó el paso desde Nador para votar el 29N?",
-          "title_key": "la frontera de melilla bajo sospecha se facilito el paso desde nador para votar el 29n",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWUR4MUNyZkZWbUFfMmY1cGkzck84ZDA3b3U5TmxNb0l1U3k3R1d3cUhNbTZrTklrT2tIVjVCcHowd0V5UGdKSUJYQXhLcHBvRDFGY0NROS05dF9nS2RtSDhaUFIyVnJ3SU9rNnJPVGJqQkxocWl1a1NVR0stYTlpaDJJRlBpWF9ENUxQcjNOU3BzV2JxMkplZm9jT3Uxc1ljMXIzWHBtdw",
+          "article_id": "art_a078ef196245ba86",
+          "title": "Luis Mayandía explica como Marruecos puso una \"alfombra roja\" en la frontera para influir en las elecciones de Melilla",
+          "title_key": "luis mayandia explica como marruecos puso una alfombra roja en la frontera para influir en las elecciones de melilla",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOLXpzYUJLTHFaa2x5Z3NfN1J1aThVcjVBazVtSEFrdTZuenJ3UHktZDlaM3laRUwzSnF2cmpvYjJfZTBNbnpsNnlabzN1UlVUS1ZyM0FzZkpRN29oRDBJNGVEWnI0SkhQSm51NlNKN2g5emlMekd4TEJQX25OUTV3U0t0SGtwSWVrVDdOd0hZeVVMWFJXLWtTU3JyZGpWSEhRLTVFUks4QmItMkJ4a0pDbjh0SzliOTltTUN5RjlsUDJLZlhQcnFNSVM1TzMxdkJ1aDNRbl9SdGJxZHZJYVMwNXRuN0NtNUZ4Wndzb180cllZSXlzbV9lcUt2SzVyeWNqQU96aXFn0gGQAkFVX3lxTE50ejVoOC0zY2NYbVVLQmxiWmFEaVNDVC15MWU0Ny1zRVh0T3A0Sm92LV9wQW1ZeE44bXNjbnBXc2haQVZFR3BYUnI0aXUyQ2RCeHFBQW9GdlhHV2t3dTd1Q0M2X3pzV053Z0FwY01ZRGlBWkR0WTFKbGhwMlV4UWRteTNhNjlrYzluOWNOT0ZOdWVwYnpJUGpfdGtqOU9UVW5vWU1qM2RBeElyVE40THVrejVpNXlEd0hHNy1lMzVZbVg1aE1Td3FkcFEtVWJZR1RoSnlMNnRwUzBWSWZFNXhpME1Yb1dsb1FhVnpNVHVnQ1k5dFdtRlpxMVRkNW9SSi13a0gzSjlYR2ExdDFfOWt4",
           "published_at": "2026-12-02T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
@@ -864,15 +1020,15 @@
           "official": false,
           "weight": 1.0,
           "topic": "melilla",
-          "classification": "ANALYSIS",
+          "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
         },
         {
-          "article_id": "art_7f79b7b754838256",
-          "title": "Imbroda reitera que “mucha gente” pasó la frontera desde Marruecos para votar en Melilla",
-          "title_key": "imbroda reitera que mucha gente paso la frontera desde marruecos para votar en melilla",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVl95cURjS1dEQ1Z6WUtCWk5xajdfVGVYYXhMYVQtZ2dRRVBrLVdIT0o2YXhtNE81X1ZHWVlTMUJVYnNWQ3FUcVBVanY2UTUwekpqay04Q1ZWMkV5WDM4TFB6S0tWallsQ04xVmM1ZGsxNnZPNEgtdV82cVY4N1N6WG5pblZOR1RrQzhTOURMWVZ6WDdaVTNPazNYeVV6aG1ZRmR4VnVLQ1l6dHpyTVg3SmgwZkkzV2VPa2JwYVNzMkdjTnFTM2FRM0ZfTnpVMGJUNFNKM9IB7wFBVV95cUxQdDlpZTNTY3pMU0hpMWdaTWUtdVNXbXVXWTgtSG9vam1sX3o5enlKVFNQWVJ5NnBNVUZOWV96dVFEdDRyZURpN0gyTFl6VVpSSjZCMGFpTHVwRDN0ZERjek4zUEFKakF2MEVibTV1NDBIVW55dWNWeHV2NDc4ZE1WUkFxa2VYbUxQZm9jZkNtOUNzQkNCVlRacVlORmRtdkZXbFJNX0I4TFEtSW5VRHpYTDdoeEVIekx0QzRZcUd3QzE0MzVSRi1FMktmMTl2QVhZcnVZb0Y4Y05CYzk3T2NZemJJaGxXaVMzV05WMXdNVQ",
+          "article_id": "art_3ed86f3a44657595",
+          "title": "La patronal pide al nuevo Gobierno que blinde los beneficios fiscales de Melilla y definir la frontera con Marruecos",
+          "title_key": "la patronal pide al nuevo gobierno que blinde los beneficios fiscales de melilla y definir la frontera con marruecos",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdjJyOHhVYXRBOGl3SFdBSjVQR1hUVUhpUldZZ09IcXpPU3RpV2tzMFNNSDYyNG5Nc0VWblFXWFhzQ2lTdmRUZ3ZxOHJCMFpWV0JWZWlIY3NYOVVjSDBSa1g0Z1ZDRU5kVHl4N2NIOWhTeGlaUU1fQVU2a0oxdTlTOFA4SS15NkJ4b0NCd19vUjJET0hOdk5abEN1WFRHblhpUk5rTkpuazU4dmhxSE92cVA3WHoxbTc3QU41aFdBeGo5Q2xYelJneWp1ZWlmU0xIUENYc19n0gHbAUFVX3lxTE9TdXBGSG5IV2ZRY1Uxd3BWaE1HSlFYbVFVVmtoR1JDazNRYzlxanRoSFptX2dldkx6aE9uX09velVUWnVHSUUyOWdwZVk5MGJESkxNU05QdXVxUTF4Q1FYaUNaQ3lmS3UwTVZqdWxySG1HaU91bnNaRzBxNFJRcVhEYlVKbk9LT2xIUFktQzAzVzY2RHgxdGtyRFNVZTd0Z2tiSklaUzZvcVhDcEVOQ1hjbmRhcjNockk2VE5aOTVOQmRxR3dHVDFXVlNiemRkc2NoOGZVaGdXTWNjUQ",
           "published_at": "2026-12-02T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
@@ -891,7 +1047,7 @@
           "title": "Imbroda insiste en que «mucha gente» cruzó desde Marruecos para votar en Melilla el 29N",
           "title_key": "imbroda insiste en que mucha gente cruzo desde marruecos para votar en melilla el 29n",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNWh2X0pDenN6MFNKWkt6a05xUjVCYjZRTjVUbktlX2MtQVBXejJ5dnpDTnJxeEFhTFFudS1zaGdtQy1wNEcxZk9GV0I1Nmh5dnprcThKa3VycnpzdHFzYnBuVjV6dnRyb0ZpQ21jbEVvclFaMzJ3SGs2SFBjV0M4R2hKWVRKOU5rMHVkTkUwcnljTDExUTlMODJ2X3ltd1F6ZUdTMV9tZWlIN0pVQWlpV0ZLOUdCbHdUdTE5VXdBUlgzODQ",
-          "published_at": "2026-12-02T17:44:11Z",
+          "published_at": "2026-12-02T17:45:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -995,8 +1151,8 @@
           "description": ""
         }
       ],
-      "importance": 17,
-      "operational_impact": "CONTEXT",
+      "importance": 4,
+      "operational_impact": "NONE",
       "operational_eligible": false
     },
     {
@@ -1050,7 +1206,7 @@
       "topic": "ceuta",
       "first_seen": "2026-12-03T13:50:45Z",
       "last_seen": "2026-12-03T08:00:00Z",
-      "headline": "Marruecos ante un nuevo Gobierno PP-VOX: Ceuta, la invasión migratoria, el Sáhara y el Mundial, en el tablero de una relación bilateral bajo presión",
+      "headline": "Felipe VI apunta a Marruecos al calificar de \"gravísimo atentado\" la crisis migratoria de Ceuta y reclama que la UE proteja sus fronteras",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -1068,24 +1224,6 @@
         "unknown"
       ],
       "articles": [
-        {
-          "article_id": "art_36940de48b791ecb",
-          "title": "Marruecos ante un nuevo Gobierno PP-VOX: Ceuta, la invasión migratoria, el Sáhara y el Mundial, en el tablero de una relación bilateral bajo presión",
-          "title_key": "marruecos ante un nuevo gobierno pp vox ceuta la invasion migratoria el sahara y el mundial en el tablero de una relacion bilateral bajo presion",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcDNid2VWMl8xN05LNXNzMzRtWDI1TnJTYmt0SUJ1eDhMZFU1a2RuWFBtZElpZ1ZuazJZWlo0c3R1dWZCbzlGZ0lYblhnUnVNOG11akEtSlZhMUJjLWxwVzVkUDVNa085bnAzTXl0TmlEbm8zc0lNVkVPai05d3BlUVVYcS1OdGlDTktEenlLRTliaWY0cDlJLVlwWTlLR0pma2ZYX2JPNDQ3X1dpTEhTYXdWWkcxRk8wVGlkQ01TXzZrVmhqZG9PX1JwUm1EeGx5Rk0zYkp4X1luRnNxTUttWDNQN1FxVWpHc3JCeVpWQ2RMb2lLNEJLdlVRZUtFaEFrZlRkYlpmNXQ",
-          "published_at": "2026-12-01T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
         {
           "article_id": "art_11600050ba53d1cc",
           "title": "Felipe VI apunta a Marruecos al calificar de \"gravísimo atentado\" la crisis migratoria de Ceuta y reclama que la UE proteja sus fronteras",
@@ -1108,116 +1246,6 @@
       "importance": 4,
       "operational_impact": "NONE",
       "operational_eligible": false
-    },
-    {
-      "event_id": "evt_2264463e82534470",
-      "topic": "melilla",
-      "first_seen": "2026-12-02T08:00:00Z",
-      "last_seen": "2026-12-02T08:00:00Z",
-      "headline": "Luis Mayandía explica como Marruecos puso una \"alfombra roja\" en la frontera para influir en las elecciones de Melilla",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_3ed86f3a44657595",
-          "title": "La patronal pide al nuevo Gobierno que blinde los beneficios fiscales de Melilla y definir la frontera con Marruecos",
-          "title_key": "la patronal pide al nuevo gobierno que blinde los beneficios fiscales de melilla y definir la frontera con marruecos",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdjJyOHhVYXRBOGl3SFdBSjVQR1hUVUhpUldZZ09IcXpPU3RpV2tzMFNNSDYyNG5Nc0VWblFXWFhzQ2lTdmRUZ3ZxOHJCMFpWV0JWZWlIY3NYOVVjSDBSa1g0Z1ZDRU5kVHl4N2NIOWhTeGlaUU1fQVU2a0oxdTlTOFA4SS15NkJ4b0NCd19vUjJET0hOdk5abEN1WFRHblhpUk5rTkpuazU4dmhxSE92cVA3WHoxbTc3QU41aFdBeGo5Q2xYelJneWp1ZWlmU0xIUENYc19n0gHbAUFVX3lxTE9TdXBGSG5IV2ZRY1Uxd3BWaE1HSlFYbVFVVmtoR1JDazNRYzlxanRoSFptX2dldkx6aE9uX09velVUWnVHSUUyOWdwZVk5MGJESkxNU05QdXVxUTF4Q1FYaUNaQ3lmS3UwTVZqdWxySG1HaU91bnNaRzBxNFJRcVhEYlVKbk9LT2xIUFktQzAzVzY2RHgxdGtyRFNVZTd0Z2tiSklaUzZvcVhDcEVOQ1hjbmRhcjNockk2VE5aOTVOQmRxR3dHVDFXVlNiemRkc2NoOGZVaGdXTWNjUQ",
-          "published_at": "2026-12-02T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_a078ef196245ba86",
-          "title": "Luis Mayandía explica como Marruecos puso una \"alfombra roja\" en la frontera para influir en las elecciones de Melilla",
-          "title_key": "luis mayandia explica como marruecos puso una alfombra roja en la frontera para influir en las elecciones de melilla",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOLXpzYUJLTHFaa2x5Z3NfN1J1aThVcjVBazVtSEFrdTZuenJ3UHktZDlaM3laRUwzSnF2cmpvYjJfZTBNbnpsNnlabzN1UlVUS1ZyM0FzZkpRN29oRDBJNGVEWnI0SkhQSm51NlNKN2g5emlMekd4TEJQX25OUTV3U0t0SGtwSWVrVDdOd0hZeVVMWFJXLWtTU3JyZGpWSEhRLTVFUks4QmItMkJ4a0pDbjh0SzliOTltTUN5RjlsUDJLZlhQcnFNSVM1TzMxdkJ1aDNRbl9SdGJxZHZJYVMwNXRuN0NtNUZ4Wndzb180cllZSXlzbV9lcUt2SzVyeWNqQU96aXFn0gGQAkFVX3lxTE50ejVoOC0zY2NYbVVLQmxiWmFEaVNDVC15MWU0Ny1zRVh0T3A0Sm92LV9wQW1ZeE44bXNjbnBXc2haQVZFR3BYUnI0aXUyQ2RCeHFBQW9GdlhHV2t3dTd1Q0M2X3pzV053Z0FwY01ZRGlBWkR0WTFKbGhwMlV4UWRteTNhNjlrYzluOWNOT0ZOdWVwYnpJUGpfdGtqOU9UVW5vWU1qM2RBeElyVE40THVrejVpNXlEd0hHNy1lMzVZbVg1aE1Td3FkcFEtVWJZR1RoSnlMNnRwUzBWSWZFNXhpME1Yb1dsb1FhVnpNVHVnQ1k5dFdtRlpxMVRkNW9SSi13a0gzSjlYR2ExdDFfOWt4",
-          "published_at": "2026-12-02T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_ef04974db66aa880",
-      "topic": "melilla",
-      "first_seen": "2026-12-02T08:00:00Z",
-      "last_seen": "2026-12-02T08:00:00Z",
-      "headline": "La coalición PSOE-Marruecos arrasó en Melilla: todos los indicios de una nueva traición - El Imparcial - Diario liberal e independiente",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_df76bb3e6c61b3a2",
-          "title": "La coalición PSOE-Marruecos arrasó en Melilla: todos los indicios de una nueva traición - El Imparcial - Diario liberal e independiente",
-          "title_key": "la coalicion psoe marruecos arraso en melilla todos los indicios de una nueva traicion el imparcial diario liberal e independiente",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN3BMcDFnSmxlSy02eEFxb2V6U1lkMy1xczJkcXd0a0xuMlBuNXFOOHp6M2xfR1dXVkdxRHUta2JsMmh2Z1h0c3RnNkZRZXVSSDVBNnUzM0lxdXFCQ2N5V1NUWVA0R0RKYkhqaHI3Q2Z1dnprOFhSTW1DZFZjSjNqM1haNDJqNFdGLWJLTk95bnNnYkZzeEpQZmxOQ0VtUnBxNTI5WllzN2VZTGY4VjZrcndheVNsekNSb0FwY2hHcGxIajJjZ1pCbWp0ZVcydw",
-          "published_at": "2026-12-02T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
     }
   ],
   "verification_summary": {
@@ -1226,9 +1254,9 @@
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 0,
     "SINGLE_SOURCE": 2,
-    "UNCONFIRMED": 18,
-    "TOTAL": 20
+    "UNCONFIRMED": 19,
+    "TOTAL": 21
   },
   "article_count": 36,
-  "event_count": 20
+  "event_count": 21
 }

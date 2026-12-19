@@ -1,7 +1,53 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T13:19:17.178732+00:00",
+  "generated_at": "2026-12-19T18:30:19.551608+00:00",
   "events": [
+    {
+      "event_id": "evt_8506897bf5e4fc58",
+      "topic": "melilla",
+      "first_seen": "2026-12-19T15:43:29Z",
+      "last_seen": "2026-12-19T15:43:29Z",
+      "headline": "Largas colas de coches bloquean el paso de los quieren ir de Melilla a Marruecos",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_0c6d112dc2c34d76",
+          "title": "Largas colas de coches bloquean el paso de los quieren ir de Melilla a Marruecos",
+          "title_key": "largas colas de coches bloquean el paso de los quieren ir de melilla a marruecos",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWkQ2S3dySDVuWGlsbmdwc09SX2ZUVjUxZmgzZmlrSjZyUEVYM293VEZHMWdzMjFoek9MazJnek5jVDB3S2ZfRHVJT0lhZW96LVlaeXlMUVFtNGp5a3pxRHFFa0dRTFJVTUR5Zzc1UGFjdVhlN05reHhtMnJ4X3Nrd21GcFJFeUJ4REtWSTdRc1NtLVk4U1gyeHpySUx5S0xhaVd6a2diT1VBemw4bWgtTEN1QkZMWlZaMnlQWU1TX1RleGdHSnfSAdoBQVVfeXFMUDJ6WGJxNllla3JKVXNRRzlQRnlEV3NPQm1YaHNqRXE5cUE1YXdwOHBRS1dETTM2RWlBNWozQ3pINmwyd1FpRDFvVWFMclYyTTY3Y05iWFRkZUpld3lDVUFINXNYdGNMNjQ4Mk5QRFJWNDhHV2xYOS0wVXdUWE1PS3BZUjc3a0Vac1Y5MnVmcUtuS2puTF9JZ1dMWXdrV3FiZ2lUdlRNT3RIN29sSTBDUHdNWW5WVk1GT3Nfd3ItNnItQnV3UDVmLWFCZ21NMzZVdUZUOHE4c214eFE",
+          "published_at": "2026-12-19T15:43:29Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
     {
       "event_id": "evt_b20cd7d4fb096d75",
       "topic": "relations",
@@ -39,6 +85,52 @@
           "official": false,
           "weight": 1.0,
           "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_ff5088a08ecb53d5",
+      "topic": "ceuta",
+      "first_seen": "2026-12-17T20:51:02Z",
+      "last_seen": "2026-12-17T20:51:02Z",
+      "headline": "Spanish Police Report Places Morocco’s Interior Ministry at Centre of Ceuta Border Investigation",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_628f394141a85cea",
+          "title": "Spanish Police Report Places Morocco’s Interior Ministry at Centre of Ceuta Border Investigation",
+          "title_key": "spanish police report places morocco s interior ministry at centre of ceuta border investigation",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZC1ZeGVCNWQ3Vmd4T29HbnQyVkZkWWRsVnl0RXpkQjI4UkNCNDRUTFptd3dZb3NUNHBvS0FTNjZHSkdMWFhzaHJZcFppRlUtYW9mMlk5SHdkSVNJeXBmRVplamZPVFhGbTU5end1Tm5yUHpHLUR5MkZoWEN6SHl2WnZhTFZpNy1HWHdrMUhhbmM0WTZ2NHphSW53di1GVTFVOV9CVVl3MTJJeG5GNi1fU1JUMlN1b0NzZ3RhUlNud3BYTzg",
+          "published_at": "2026-12-17T20:51:02Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ceuta",
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
@@ -223,98 +315,6 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_d1da948e143b282e",
-      "topic": "relations",
-      "first_seen": "2026-12-16T00:53:51Z",
-      "last_seen": "2026-12-16T00:53:51Z",
-      "headline": "Morocco devised a plan to destabilize Spain: civilian \"invasion\" in Ceuta, Melilla, and the Canary Islands",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_eb237815830bc96f",
-          "title": "Morocco devised a plan to destabilize Spain: civilian \"invasion\" in Ceuta, Melilla, and the Canary Islands",
-          "title_key": "morocco devised a plan to destabilize spain civilian invasion in ceuta melilla and the canary islands",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxORzRGNXZHMVlsUEdvX3NhaUdjaFRaa01RSzZibTFLMHlKTWp3YlZvMDZFWUtRVkxMcGxkX2YtV3IzZlJiSEZVLTlDR2xfVktnN2lBYnkzZ3gxRG0wdWEzNk04STFLTTJzVVNqX2haX1FuTTVXdkQ4OWZ3cnRYLUFzMUNDcFBlcWEyMnVBamJ2TFBvU21HSVNoTHR1dGZ4WjF1TzJWRWRELXBJMUNLR1NMMnN3WHphQnRSS21jN3htLXRhOXdjN05haU9XT1Qtc1BwaDJvUTJRZEh6VmticnROSm4yY0doUVU1bk1faUdUSWNWSGo1RlpXMkhHLTI3QXJkVVFUcHF1bWVyYUpx0gGMAkFVX3lxTE5HNEY1dkcxWWxQR29fc2FpR2NoVFprTVFLNmJtMUsweUpNandiVm8wNkVZS1FWTExwbGRfZi1XcjNmUmJIRlUtOUNHbF9WS2c3aUFieTNneDFEbTB1YTM2TThJMUtNMnNVU2pfaFpfUW5NNVd2RDg5ZndydFgtQXMxQ0NwUGVxYTIydUFqYnZMUG9TbUdJU2hMdHV0ZnhaMXVPMlZFZEQtcEkxQ0tHU0wyc3dYemFCdFJLbWM3eG0tdGE5d2M3TmFpT1dPVC1zUHBoMm9RMlFkSHpWa2JydE5KbjJjR2hRVTVuTV9pR1RJY1ZIajVGWlcySEctMjdBcmRVUVRwcXVtZXJhSnE",
-          "published_at": "2026-12-16T00:53:51Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_f60b4bfb305ba611",
-      "topic": "ceuta",
-      "first_seen": "2026-12-15T19:09:29Z",
-      "last_seen": "2026-12-15T19:09:29Z",
-      "headline": "La Armada pone cifras a su presencia en Ceuta y Melilla tras la crisis fronteriza con Marruecos",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_fae246e27b222b2c",
-          "title": "La Armada pone cifras a su presencia en Ceuta y Melilla tras la crisis fronteriza con Marruecos",
-          "title_key": "la armada pone cifras a su presencia en ceuta y melilla tras la crisis fronteriza con marruecos",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYzVCLU9hcUhsVlBDUXpFX0V6dUVvMjRYR3ctdEpNbmg0YjlpT3ptWGNpb3d3aW1QNGVjbWcxNE91UmFkdzhvWWxqb1lmUmNQNEQ1VDBsdHFEakdJY1FEZzRTQ3lRRW1ueFMzbmhXLWk2Rk90TW9QNmJLR1FwellNcV9reTJwRXpWWXdNRXZySE9kTGUtVzYzaS1sNlBqLWtDQkpBT2hiWTlNV0JCeG4yWDRSd1pVbjlWc0FDTkpOc9IBxAFBVV95cUxNcVBMX2xvU0hNNmtoRmdmY28yX1lreWFQXzI0Y2xMOHZ3WDFFa0l2OHRrelNJblhkcElQU1REN3V4Vk0zbEVVc1NfUl91eWp5YkN5WDFsaExKejZqUmdwTWVING5wTFBHODIzRzFycXdZQ1I0c3RuQVNjcGo4U1FXcDZSeW9CLUQ3NmROdkdQNFdELVZ0aUFGd05CYk9wczRBcTBJOFlNTl8xaTBranZRVlJqRFR4NjBsaFlNbHhEVGZhdXRr",
-          "published_at": "2026-12-15T19:09:29Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
       "event_id": "evt_082b875103dd5fec",
       "topic": "ceuta",
       "first_seen": "2026-12-10T13:52:17Z",
@@ -342,7 +342,7 @@
           "title": "Spanish police suspect Morocco government role in Ceuta border surge",
           "title_key": "spanish police suspect morocco government role in ceuta border surge",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONEZreDVkT3c1bEhTbXhQVWVqU2RLNmpQZE9aM1p6RUc4UFFEak42MnpQRGpHdHhNVDhUSF9aZVJKQXUxRVdVTS03cjlyQWc1YUw4VzBfbW0wczhrMEl4d2YwVkNqR1k1SW1IbGpnTTFncUlEVjNXQW1pOWk4OFRoSlZKZXdlX3VNTUN5NDNIVFRfaktERExlWmxCaVZHOTF6a0JlUVB4YmFjdldUUHE2QldB",
-          "published_at": "2026-12-10T08:00:00Z",
+          "published_at": "2026-12-10T13:52:17Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -841,7 +841,7 @@
       "topic": "ceuta",
       "first_seen": "2026-12-05T14:10:00Z",
       "last_seen": "2026-12-05T14:10:00Z",
-      "headline": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
+      "headline": "Moroccan spies identified in Ceuta a day before mass migrant crossing",
       "classification": "OPERATIONAL_SIGNAL",
       "verification_status": "SINGLE_SOURCE",
       "verification_reason": "Supported by one usable source; independent corroboration is pending.",
@@ -870,7 +870,7 @@
       "articles": [
         {
           "article_id": "art_a82697b5ca229fe3",
-          "title": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
+          "title": "Moroccan spies identified in Ceuta a day before mass migrant crossing",
           "title_key": "moroccan spies identified in ceuta a day before mass migrant crossing",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSU9IdWE5M2c4RnM4ZDhpZE5wYWRVSnVRMEhRNmZjWVFYa2M4aTdIQkpTR20xOHN0Wk5ZdzFQdGw5eTNfdXViVGE5UzR3WFFsR3lRcU9GQkMzRkVJcDJjazBxUzVUMHhOeFRIUHBjNnR2R0EyaE9wMVVYc0VaVHhFR1EzdjZYYVBIR05IcXZDS2tJd2ExWDFyYWVWQU5OQmZJTVE3cDFtejNOb0kyYVUxR0RpY3dPOVVTcUVfaXRR",
           "published_at": "2026-12-04T08:00:00Z",
@@ -1005,10 +1005,10 @@
           "description": ""
         },
         {
-          "article_id": "art_57facaf88e3a37ee",
-          "title": "Información detectó el reparto de papeletas del PSOE en la frontera de Melilla con Marruecos",
-          "title_key": "informacion detecto el reparto de papeletas del psoe en la frontera de melilla con marruecos",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYjlxd1dQWVNtOFpjRXlfZ3RqNVJlM05pS1NkZ0w5UFFSNlBBTExFQ2pCS1l5U2tEYkxMcTJIMXdveWdQaU10ckd2c2FfaDBvdEJLbmtCblF2dElnN1pQYlYxVDFkZXFJLVpYdXFaY19JMjVMUFhMSkNtU3BGTGlocjBoN19rNUZMc3dIQVdFMWFuT3d1a0Zycm5tLTRNNkZlZ3lIUmw5Y2dseTZtTEFON29JTFE3ZHF5Z1IxUThUSUV0VGJabVlLNzJOV1FUckIxcUFN0gHnAUFVX3lxTE5FXzJibC1pVWtHSk5iNkppa1c4MExQS04xdnF0VVBBVktwYVNtdm1IalF6WkhvNDUzdk9JQ2hTbURGblFaVmJMU1FtdkVHam9ZSkNKejRJX2w2eWRNVHFtMXRGYVZkWXFzRndVN2ZDcU5JdldWTkpTaFRoNzl0UVBJVW9mejJNYXYyT3piMk8yMUVGcXBjSm5XWWhzNTZfbWRyeVFWMGVMTC12Zjc5QmVKR1JndVRKODVXeUQ4OUJZYlZnVXhCcDlybWZpanhfeGhCa2J1MGJXbDBTZlhCb3JZV2dLQlMwWQ",
+          "article_id": "art_910a19b41a4ba633",
+          "title": "El agujero de los hispano-marroquíes que viven en Marruecos, cobran \"la paga\" española y votaron al PSOE en Melilla",
+          "title_key": "el agujero de los hispano marroquies que viven en marruecos cobran la paga espanola y votaron al psoe en melilla",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45VWxJOC1kLXdfMHlTRVFUOVpoTi1GNjkzMmdjSmNLbS1BT1NTdXNaazVsX09hY0ZfU2tCSExJRFlKOTRZc0VZOEV6U3ViQTgtR3ZzZ0xWT1pYM1JhOW5qZE5PbFFJSDZ1b3RGVXhETTF2cTlSdG5tV25R0gF6QVVfeXFMTjgzNWlScy0ydnVyM05KVlJ0QjFtR0RTVldXUEpWXzZIemVKMDhyQ2pIdHUzejJ5bnV3TjVQU1F1bzVTcU1nRHFfVllxWVZHbXY1MUhiNUY5b1VFOFJqNFA0emE4b3NsTUs5b3hGOWZRNUNKb1hhTl8wWUE",
           "published_at": "2026-12-03T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
@@ -1023,10 +1023,10 @@
           "description": ""
         },
         {
-          "article_id": "art_910a19b41a4ba633",
-          "title": "El agujero de los hispano-marroquíes que viven en Marruecos, cobran \"la paga\" española y votaron al PSOE en Melilla",
-          "title_key": "el agujero de los hispano marroquies que viven en marruecos cobran la paga espanola y votaron al psoe en melilla",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45VWxJOC1kLXdfMHlTRVFUOVpoTi1GNjkzMmdjSmNLbS1BT1NTdXNaazVsX09hY0ZfU2tCSExJRFlKOTRZc0VZOEV6U3ViQTgtR3ZzZ0xWT1pYM1JhOW5qZE5PbFFJSDZ1b3RGVXhETTF2cTlSdG5tV25R0gF6QVVfeXFMTjgzNWlScy0ydnVyM05KVlJ0QjFtR0RTVldXUEpWXzZIemVKMDhyQ2pIdHUzejJ5bnV3TjVQU1F1bzVTcU1nRHFfVllxWVZHbXY1MUhiNUY5b1VFOFJqNFA0emE4b3NsTUs5b3hGOWZRNUNKb1hhTl8wWUE",
+          "article_id": "art_57facaf88e3a37ee",
+          "title": "Información detectó el reparto de papeletas del PSOE en la frontera de Melilla con Marruecos",
+          "title_key": "informacion detecto el reparto de papeletas del psoe en la frontera de melilla con marruecos",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYjlxd1dQWVNtOFpjRXlfZ3RqNVJlM05pS1NkZ0w5UFFSNlBBTExFQ2pCS1l5U2tEYkxMcTJIMXdveWdQaU10ckd2c2FfaDBvdEJLbmtCblF2dElnN1pQYlYxVDFkZXFJLVpYdXFaY19JMjVMUFhMSkNtU3BGTGlocjBoN19rNUZMc3dIQVdFMWFuT3d1a0Zycm5tLTRNNkZlZ3lIUmw5Y2dseTZtTEFON29JTFE3ZHF5Z1IxUThUSUV0VGJabVlLNzJOV1FUckIxcUFN0gHnAUFVX3lxTE5FXzJibC1pVWtHSk5iNkppa1c4MExQS04xdnF0VVBBVktwYVNtdm1IalF6WkhvNDUzdk9JQ2hTbURGblFaVmJMU1FtdkVHam9ZSkNKejRJX2w2eWRNVHFtMXRGYVZkWXFzRndVN2ZDcU5JdldWTkpTaFRoNzl0UVBJVW9mejJNYXYyT3piMk8yMUVGcXBjSm5XWWhzNTZfbWRyeVFWMGVMTC12Zjc5QmVKR1JndVRKODVXeUQ4OUJZYlZnVXhCcDlybWZpanhfeGhCa2J1MGJXbDBTZlhCb3JZV2dLQlMwWQ",
           "published_at": "2026-12-03T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",

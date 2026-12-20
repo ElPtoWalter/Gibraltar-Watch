@@ -1,9 +1,9 @@
 {
   "version": 4,
   "latest_entry": {
-    "date": "2026-12-19",
-    "headline": "Estrecho de Gibraltar: sin novedades suficientes para una nueva crónica",
-    "summary": "Selección automática de 0 referencias de 0 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
+    "date": "2026-12-20",
+    "headline": "Ceuta y Melilla: qué aportan los titulares y qué falta comprobar",
+    "summary": "Selección automática de 3 referencias de 3 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
     "url": "diario/actual.html",
     "material_archive": false,
     "status_snapshot": {
@@ -24,29 +24,37 @@
         "en": "NO SPECIFIC ALERT"
       }
     },
-    "source_keys": [],
-    "published_at": "2026-12-19T13:06+01:00",
-    "updated_at": "2026-12-19T13:06+01:00",
-    "published_rfc822": "Sat, 19 Dec 2026 13:06:00 +0100",
-    "source_count": 0,
-    "fingerprint": "e29d49e927fcefbe4e7b",
+    "source_keys": [
+      "0c6d112dc2c34d768639",
+      "3c8e0990f8559741cad4",
+      "75b696fa09145a163b18"
+    ],
+    "published_at": "2026-12-20T13:15+01:00",
+    "updated_at": "2026-12-20T13:15+01:00",
+    "published_rfc822": "Sun, 20 Dec 2026 13:15:00 +0100",
+    "source_count": 3,
+    "fingerprint": "68ece0e374739d4ed11f",
     "mode": "brief",
-    "significance": 0,
+    "significance": 26,
     "significance_reasons": [
-      "sin señales recientes suficientes"
+      "novedades recientes sin cambio estructural"
     ],
     "indexable": false,
-    "editor_engine": "rules",
-    "assistant_status": "insufficient-sources",
-    "editor_assistant_status": "insufficient-sources",
+    "editor_engine": "gemini",
+    "assistant_status": "ok",
+    "editor_assistant_status": "ok",
     "editorial_trace": {
       "validator_version": 2,
-      "factual_packet_sha256": "cd9ff34de8367b9a2d805d4acf79219a21c8b613370b9a8731874ac4351e887a",
-      "factual_packet_hash": "cd9ff34de8367b9a2d805d4acf79219a21c8b613370b9a8731874ac4351e887a",
-      "provider": "rules",
-      "status": "insufficient-sources",
-      "attempts": [],
-      "fallback_used": true,
+      "factual_packet_sha256": "3fc5d3f8a20281a0af08fc39be3ccc36d76feb5cdf09cff9a9c4ac7098f93cd3",
+      "provider": "gemini",
+      "status": "ok",
+      "attempts": [
+        {
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite"
+        }
+      ],
+      "factual_packet_hash": "3fc5d3f8a20281a0af08fc39be3ccc36d76feb5cdf09cff9a9c4ac7098f93cd3",
       "event_ids": [
         "evt_f630988236207133",
         "evt_2eb16808042449d2"
@@ -62,13 +70,14 @@
         "CONFLICTING": 0,
         "DECLARATION_ONLY": 0,
         "SINGLE_SOURCE": 2,
-        "UNCONFIRMED": 18,
-        "TOTAL": 20
+        "UNCONFIRMED": 19,
+        "TOTAL": 21
       },
-      "timestamp": "2026-12-19T12:06:09.917934+00:00"
+      "timestamp": "2026-12-20T12:15:13.709695+00:00",
+      "fallback_used": false
     },
     "validator_version": 2,
-    "factual_packet_hash": "cd9ff34de8367b9a2d805d4acf79219a21c8b613370b9a8731874ac4351e887a",
+    "factual_packet_hash": "3fc5d3f8a20281a0af08fc39be3ccc36d76feb5cdf09cff9a9c4ac7098f93cd3",
     "event_ids": [
       "evt_f630988236207133",
       "evt_2eb16808042449d2"
@@ -78,19 +87,19 @@
       "rtve",
       "unknown"
     ],
-    "timestamp": "2026-12-19T12:06:09.917934+00:00",
-    "fallback_used": true,
+    "timestamp": "2026-12-20T12:15:13.709695+00:00",
+    "fallback_used": false,
     "verification_summary": {
       "CONFIRMED_MULTI_SOURCE": 0,
       "CONFIRMED_PRIMARY": 0,
       "CONFLICTING": 0,
       "DECLARATION_ONLY": 0,
       "SINGLE_SOURCE": 2,
-      "UNCONFIRMED": 18,
-      "TOTAL": 20
+      "UNCONFIRMED": 19,
+      "TOTAL": 21
     },
-    "edition_label": "Cuaderno del Estrecho",
-    "edition_slug": "general"
+    "edition_label": "Cuaderno de las dos orillas",
+    "edition_slug": "shores"
   },
   "entries": [
     {

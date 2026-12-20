@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T06:33:23.370047+00:00",
+  "generated_at": "2026-12-20T13:28:26.943554+00:00",
   "events": [
     {
       "event_id": "evt_9409312b3315eb0e",
@@ -117,6 +117,24 @@
         "unknown"
       ],
       "articles": [
+        {
+          "article_id": "art_98677e00bc033073",
+          "title": "Elcano: “No se ha demostrado” que Marruecos organizara la crisis migratoria de Ceuta",
+          "title_key": "elcano no se ha demostrado que marruecos organizara la crisis migratoria de ceuta",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR0FRbWVDUzAtRHFmbkVQZDdxaUUySk5Ldk5GWlRnV2pTbDRmSk9iRXBfaFZmUW1pTjFZa2ZVWWxJNTk1aFF4a0VDNXdHMnB5cm4tRTcxRThnelV4RGljYmFoWTRxZFc0aTI2YndSVHZpMTdsXzVrOE0yc3Yzamg1WmtmeVF2QXVKRlJFSk16alMwYXBSNjAyZmN2ZWxSSEdUcVkzc0tTX2JZN1B6UXhRajdiRTc",
+          "published_at": "2026-12-17T18:42:18Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
         {
           "article_id": "art_75b696fa09145a16",
           "title": "Elcano descarta un cambio radical en la política española hacia Marruecos con el Gobierno de Feijóo y apunta a Melilla y Ceuta como prioridades",
@@ -361,52 +379,6 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_d1da948e143b282e",
-      "topic": "relations",
-      "first_seen": "2026-12-16T00:53:51Z",
-      "last_seen": "2026-12-16T00:53:51Z",
-      "headline": "Morocco devised a plan to destabilize Spain: civilian \"invasion\" in Ceuta, Melilla, and the Canary Islands",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_eb237815830bc96f",
-          "title": "Morocco devised a plan to destabilize Spain: civilian \"invasion\" in Ceuta, Melilla, and the Canary Islands",
-          "title_key": "morocco devised a plan to destabilize spain civilian invasion in ceuta melilla and the canary islands",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxORzRGNXZHMVlsUEdvX3NhaUdjaFRaa01RSzZibTFLMHlKTWp3YlZvMDZFWUtRVkxMcGxkX2YtV3IzZlJiSEZVLTlDR2xfVktnN2lBYnkzZ3gxRG0wdWEzNk04STFLTTJzVVNqX2haX1FuTTVXdkQ4OWZ3cnRYLUFzMUNDcFBlcWEyMnVBamJ2TFBvU21HSVNoTHR1dGZ4WjF1TzJWRWRELXBJMUNLR1NMMnN3WHphQnRSS21jN3htLXRhOXdjN05haU9XT1Qtc1BwaDJvUTJRZEh6VmticnROSm4yY0doUVU1bk1faUdUSWNWSGo1RlpXMkhHLTI3QXJkVVFUcHF1bWVyYUpx0gGMAkFVX3lxTE5HNEY1dkcxWWxQR29fc2FpR2NoVFprTVFLNmJtMUsweUpNandiVm8wNkVZS1FWTExwbGRfZi1XcjNmUmJIRlUtOUNHbF9WS2c3aUFieTNneDFEbTB1YTM2TThJMUtNMnNVU2pfaFpfUW5NNVd2RDg5ZndydFgtQXMxQ0NwUGVxYTIydUFqYnZMUG9TbUdJU2hMdHV0ZnhaMXVPMlZFZEQtcEkxQ0tHU0wyc3dYemFCdFJLbWM3eG0tdGE5d2M3TmFpT1dPVC1zUHBoMm9RMlFkSHpWa2JydE5KbjJjR2hRVTVuTV9pR1RJY1ZIajVGWlcySEctMjdBcmRVUVRwcXVtZXJhSnE",
-          "published_at": "2026-12-16T00:53:51Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
       "event_id": "evt_082b875103dd5fec",
       "topic": "ceuta",
       "first_seen": "2026-12-10T13:52:17Z",
@@ -517,9 +489,9 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_fbf82d536b2183bb",
+      "event_id": "evt_15a1438a4483db05",
       "topic": "relations",
-      "first_seen": "2026-12-09T15:20:42Z",
+      "first_seen": "2026-12-10T08:00:00Z",
       "last_seen": "2026-12-10T12:01:19Z",
       "headline": "Juan Jesús Vivas, presidente de Ceuta: \"Feijóo ha dejado claro que quiere unas buenas relaciones con Marruecos, pero nuestra soberanía y la de Melilla es irrenunciable\"",
       "classification": "ANALYSIS",
@@ -540,29 +512,11 @@
       ],
       "articles": [
         {
-          "article_id": "art_3641b288d85121f2",
-          "title": "¿Cómo deben ser las relaciones del nuevo Gobierno con Marruecos? Feijóo ha prometido que \"no consentirá\" otra entrada masiva en Ceuta",
-          "title_key": "como deben ser las relaciones del nuevo gobierno con marruecos feijoo ha prometido que no consentira otra entrada masiva en ceuta",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORmhzUGJoVjZacVdXaGpuVy10WFBBS2RmeGRKRENnNzJkeXRQOEM5Q2Z0ckVxZVN6am95YVIyS013UnN1d0tFLVVLY0c5b2YwQTNSb25ZV05RcjlWaldHQS04Tm9zdGkzaFJJQUNaWUlvdHJJRFVLR1Q2NF9oVWhlaVB4RHFZbjJRWEVCYzFnOWVpNV9pZDljN2R5NUt3T1UxTjlDQkpWWFotVmpwOGhVYi01cURwVk9UbVg3MjdublZVNkJRYWtyWjNqZ1lsWnlKTmR1N21zVXNxZjdHRUdHa1BxVjQ0RVpUMXBDT0ZDTVpxNWNlWmfSAfsBQVVfeXFMTi1iVTRfTlhSSGRxd0haM1VVVVZwVV9INEZ1MVlRM2xQN2FuMl9oZVBsSkZISTFiaUZRV1hVRi1VQkhZUndFQ1VXUW1uYzFSMlBuZ3REc21jTV9uWDNOUlBVZXJIbEpaYTBCNHBKUlJ6NmNyMDhzQW11ZEF3SW0yS0pYWUdhYWRMR2xTWUlOWHJmc1hpa0pmT1BUcHprLU1ZUnJfMUROaF9LdzdEMnR6TXMyTzJMdExiSXZidXhwQzhJTk5JQUFYNDJJXzRxRzNrVW1xclRZQVZ0TnZkYzZnTExTNVhYRUV1Z3ZPVUtNSWVtZE5NU3ZlRGM1anc",
-          "published_at": "2026-12-08T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "ANALYSIS",
-          "signal": "",
-          "description": ""
-        },
-        {
           "article_id": "art_fb3ac81e46e46c3e",
           "title": "Juan Jesús Vivas, presidente de Ceuta: \"Feijóo ha dejado claro que quiere unas buenas relaciones con Marruecos, pero nuestra soberanía y la de Melilla es irrenunciable\"",
           "title_key": "juan jesus vivas presidente de ceuta feijoo ha dejado claro que quiere unas buenas relaciones con marruecos pero nuestra soberania y la de melilla es irrenunciable",
           "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPT3otbndWZGxzcVNMM0xISEpZUzFMd2tvcXRkRTIxWDF1ZEUyMUstQ0RRQnlhVEU4ZzltLXV0UUJJQUs1eS1GbnBfa24xV0NWNThUV3N2R1ExOXVFZmRnQW5aMnJfLVhwQU9pSWhxdmZud0pwdHI5UElVX1VCOW5TbGZYSHBFbjFWYS00OVFPUmF4MGxqdWNjUTBQaGxrSDJERnZraXJvSjlNMWVrYnFUaFp1cWpOWWdsYklFanVSZFhLRjYzN05pUFlPdVY4T1VudXNNNHZlTUhFN3h6VXlpQ1AyUEFZaXg2MEJTMUZQOXBwd2JpZnpTTDZHNHQzVnZNT1NaeTFJVXRnN1pncEFmVWx0cUZIeVQzNlY4blNsbVhMQdIBpwJBVV95cUxNLS1XcEpISGdhUVNZTVB4bzFydERicndFaG5keGQwcW9zSnNZNmhqUWo5QVpvM09jeVRtME5TaWtiQU50eFRRaEtSbTU1YWVfU2xWTzIzUk96X1oydnE0R0VjN2thV3JoUFZvZlh6MUc0WlVQOVp0WURhY0l4UGtCVUFRbHN5ZHlyQkxmVE44WDZBZEt0OFBSakFUWExKRjcyUXlsMGJBVHVuN2xHZFA2aC1CNkFCdDdjWFdFZjRoN2NfY1Bmb0dIVVpza0h3X2trWkJyWmx4cVkyZnVXSVd4SENrcWRWcmtWeC1Hem5hNm5UTjBEVjJ4WWtwN095RHdnMkk4N0pjUjdfQ3BqZU1DeXJTWEM2RzRGOTUyVTFiUkpicWlhNzhV",
-          "published_at": "2026-12-10T10:49:58Z",
+          "published_at": "2026-12-10T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -801,6 +755,70 @@
       "operational_eligible": false
     },
     {
+      "event_id": "evt_fbf82d536b2183bb",
+      "topic": "relations",
+      "first_seen": "2026-12-09T15:20:42Z",
+      "last_seen": "2026-12-08T08:00:00Z",
+      "headline": "¿Cómo deben ser las relaciones del nuevo Gobierno con Marruecos? Feijóo ha prometido que \"no consentirá\" otra entrada masiva en Ceuta",
+      "classification": "DECLARATION",
+      "verification_status": "DECLARATION_ONLY",
+      "verification_reason": "The record is a declaration and is not treated as an operational fact.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_05c1fd7d28ff7eb0",
+          "title": "Marruecos amenaza con poner en riesgo la cooperación con España tras las informaciones sobre sus agentes secretos en Ceuta",
+          "title_key": "marruecos amenaza con poner en riesgo la cooperacion con espana tras las informaciones sobre sus agentes secretos en ceuta",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQclZqZEJva1QxS3pVWGRockdPN1pJeWo0TkJWNHNpd3d0MFNyY2hRQ3ZUajBHSHg2c1ktMDZIbnBoTVVNbXB1NlFvM09yVk1HWTBZZWVtYTBFUVFSSUtLSDRITFE1SWJVbmp4RW0zVmZPeFhVaWhteEViNm1PdWE1UmxZdGhVT2Y2MEllVjhDOFdpdnRYM0xITlJwdGRBWmQ1azFCUDdKYTFuejNDWnBKR2g5TVk5RVIybU5kbWVtRUhCWDl4Q0ZybFRqUlRsS2dZQVhPNXJtRFdyVDc3cWc",
+          "published_at": "2026-12-06T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "DECLARATION",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_3641b288d85121f2",
+          "title": "¿Cómo deben ser las relaciones del nuevo Gobierno con Marruecos? Feijóo ha prometido que \"no consentirá\" otra entrada masiva en Ceuta",
+          "title_key": "como deben ser las relaciones del nuevo gobierno con marruecos feijoo ha prometido que no consentira otra entrada masiva en ceuta",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORmhzUGJoVjZacVdXaGpuVy10WFBBS2RmeGRKRENnNzJkeXRQOEM5Q2Z0ckVxZVN6am95YVIyS013UnN1d0tFLVVLY0c5b2YwQTNSb25ZV05RcjlWaldHQS04Tm9zdGkzaFJJQUNaWUlvdHJJRFVLR1Q2NF9oVWhlaVB4RHFZbjJRWEVCYzFnOWVpNV9pZDljN2R5NUt3T1UxTjlDQkpWWFotVmpwOGhVYi01cURwVk9UbVg3MjdublZVNkJRYWtyWjNqZ1lsWnlKTmR1N21zVXNxZjdHRUdHa1BxVjQ0RVpUMXBDT0ZDTVpxNWNlWmfSAfsBQVVfeXFMTi1iVTRfTlhSSGRxd0haM1VVVVZwVV9INEZ1MVlRM2xQN2FuMl9oZVBsSkZISTFiaUZRV1hVRi1VQkhZUndFQ1VXUW1uYzFSMlBuZ3REc21jTV9uWDNOUlBVZXJIbEpaYTBCNHBKUlJ6NmNyMDhzQW11ZEF3SW0yS0pYWUdhYWRMR2xTWUlOWHJmc1hpa0pmT1BUcHprLU1ZUnJfMUROaF9LdzdEMnR6TXMyTzJMdExiSXZidXhwQzhJTk5JQUFYNDJJXzRxRzNrVW1xclRZQVZ0TnZkYzZnTExTNVhYRUV1Z3ZPVUtNSWVtZE5NU3ZlRGM1anc",
+          "published_at": "2026-12-08T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "ANALYSIS",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 30,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
       "event_id": "evt_f8a079a4a851c799",
       "topic": "melilla",
       "first_seen": "2026-12-10T04:46:17Z",
@@ -887,7 +905,7 @@
       "topic": "ceuta",
       "first_seen": "2026-12-05T14:10:00Z",
       "last_seen": "2026-12-05T14:10:00Z",
-      "headline": "Moroccan spies identified in Ceuta a day before mass migrant crossing",
+      "headline": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
       "classification": "OPERATIONAL_SIGNAL",
       "verification_status": "SINGLE_SOURCE",
       "verification_reason": "Supported by one usable source; independent corroboration is pending.",
@@ -916,7 +934,7 @@
       "articles": [
         {
           "article_id": "art_a82697b5ca229fe3",
-          "title": "Moroccan spies identified in Ceuta a day before mass migrant crossing",
+          "title": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
           "title_key": "moroccan spies identified in ceuta a day before mass migrant crossing",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSU9IdWE5M2c4RnM4ZDhpZE5wYWRVSnVRMEhRNmZjWVFYa2M4aTdIQkpTR20xOHN0Wk5ZdzFQdGw5eTNfdXViVGE5UzR3WFFsR3lRcU9GQkMzRkVJcDJjazBxUzVUMHhOeFRIUHBjNnR2R0EyaE9wMVVYc0VaVHhFR1EzdjZYYVBIR05IcXZDS2tJd2ExWDFyYWVWQU5OQmZJTVE3cDFtejNOb0kyYVUxR0RpY3dPOVVTcUVfaXRR",
           "published_at": "2026-12-04T08:00:00Z",
@@ -953,106 +971,6 @@
       ],
       "importance": 66,
       "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_847f34dbafed949c",
-      "topic": "melilla",
-      "first_seen": "2026-12-02T17:45:00Z",
-      "last_seen": "2026-12-04T08:00:00Z",
-      "headline": "El agujero de los hispano-marroquíes que viven en Marruecos, cobran \"la paga\" española y votaron al PSOE en Melilla",
-      "classification": "ANALYSIS",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_6280a910cc63719a",
-          "title": "La frontera de Melilla, bajo sospecha: ¿se facilitó el paso desde Nador para votar el 29N?",
-          "title_key": "la frontera de melilla bajo sospecha se facilito el paso desde nador para votar el 29n",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWUR4MUNyZkZWbUFfMmY1cGkzck84ZDA3b3U5TmxNb0l1U3k3R1d3cUhNbTZrTklrT2tIVjVCcHowd0V5UGdKSUJYQXhLcHBvRDFGY0NROS05dF9nS2RtSDhaUFIyVnJ3SU9rNnJPVGJqQkxocWl1a1NVR0stYTlpaDJJRlBpWF9ENUxQcjNOU3BzV2JxMkplZm9jT3Uxc1ljMXIzWHBtdw",
-          "published_at": "2026-12-02T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "ANALYSIS",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_878e46721c75a946",
-          "title": "Imbroda insiste en que «mucha gente» cruzó desde Marruecos para votar en Melilla el 29N",
-          "title_key": "imbroda insiste en que mucha gente cruzo desde marruecos para votar en melilla el 29n",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNWh2X0pDenN6MFNKWkt6a05xUjVCYjZRTjVUbktlX2MtQVBXejJ5dnpDTnJxeEFhTFFudS1zaGdtQy1wNEcxZk9GV0I1Nmh5dnprcThKa3VycnpzdHFzYnBuVjV6dnRyb0ZpQ21jbEVvclFaMzJ3SGs2SFBjV0M4R2hKWVRKOU5rMHVkTkUwcnljTDExUTlMODJ2X3ltd1F6ZUdTMV9tZWlIN0pVQWlpV0ZLOUdCbHdUdTE5VXdBUlgzODQ",
-          "published_at": "2026-12-02T17:45:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_910a19b41a4ba633",
-          "title": "El agujero de los hispano-marroquíes que viven en Marruecos, cobran \"la paga\" española y votaron al PSOE en Melilla",
-          "title_key": "el agujero de los hispano marroquies que viven en marruecos cobran la paga espanola y votaron al psoe en melilla",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45VWxJOC1kLXdfMHlTRVFUOVpoTi1GNjkzMmdjSmNLbS1BT1NTdXNaazVsX09hY0ZfU2tCSExJRFlKOTRZc0VZOEV6U3ViQTgtR3ZzZ0xWT1pYM1JhOW5qZE5PbFFJSDZ1b3RGVXhETTF2cTlSdG5tV25R0gF6QVVfeXFMTjgzNWlScy0ydnVyM05KVlJ0QjFtR0RTVldXUEpWXzZIemVKMDhyQ2pIdHUzejJ5bnV3TjVQU1F1bzVTcU1nRHFfVllxWVZHbXY1MUhiNUY5b1VFOFJqNFA0emE4b3NsTUs5b3hGOWZRNUNKb1hhTl8wWUE",
-          "published_at": "2026-12-03T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_09b07a1878cca170",
-          "title": "La frontera de Melilla registró más de 10.000 entradas y hubo que abrir cuatro carriles el 29N",
-          "title_key": "la frontera de melilla registro mas de 10 000 entradas y hubo que abrir cuatro carriles el 29n",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNVowakxtQUxtcFNlUWpkd3J1RFJqWGwtWEFRWGRhY2dOMjl5SXhlU3pXWjdaSnFYSjlzOEJzSTdabDlaQVk3U2dLYWViRUEzTGFPd1drSkt3eWVsXzVwTkpXS0hVY0tKc0trRHNIYk9OS01Ud3VhS1ZkdkNKUFF3TnJuemdzSk5HcDFzc3dTR0lEaW0xV2JqWGZGY0hoY3VGSWVoetIBqgFBVV95cUxOQnVKR2tHUDQ5Q21hRmtDRmtwbXNsNHlQQm1CUGNNVXI1R2ZrNkxiaUZ3V0hZRzNvVThTU1VuOWVCdHI0OXVnd1FyUGxHWm5EU3BQTW5Xdi1YTHpmcEl1Znk2ZVp0MWhReWdLbnROVGFNaWFZTUlkWWpMUUJ2blRaWXpCY2ctY0RxVG5pTXZpMVV5VUtpd2MxbGhtUC11cW56YklRQU1xdF9qdw",
-          "published_at": "2026-12-04T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 17,
-      "operational_impact": "CONTEXT",
       "operational_eligible": false
     },
     {
@@ -1137,6 +1055,88 @@
           "title": "Cobrar ayudas en España y vivir en Marruecos: el chollo de los marroquíes que votaron al PSOE en Melilla",
           "title_key": "cobrar ayudas en espana y vivir en marruecos el chollo de los marroquies que votaron al psoe en melilla",
           "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSTZHMHdUbmJaQjY0NUVkOEROLTFENVFUeWI5cUFFU1lBYVRuTHhQU3RmM0ZERXFhQkdqcW4yLXgwWlVkZW9oYUlkNFBjOGM5SVp3aFdlXy02LTUwQmgwb0xSUlMwcGRTLUN6bmVvNXI2T2c3X0d2YUdzeDJpZEl1VW5RTlJyWGROT284NktvNmVxa0hHNXRSbk4tVlpKZ2JmOWc0bDBJRFc2ZkViWWNIQ0pQSGlfcURoZUFSbzMwSUczaWxpMkRBWDR4SjBmaml5XzV4V1N2em5ra1FqckVHUnJfY1NxNlpiY0RoOU12aWRaTVdNQWlzOGwzbXZKQdIBiAJBVV95cUxNRHVKbU5Ea0NEQWhQMlp4MmltY3FxNURkTlgxSHJ6YWRCdHlabTk0NjI1WnpmWm5jYWM4WnIyaGFodVRXYXhsTjJjT1hkLWVKY1U1VTQ0ZlZSRkVRbGhfMVpVRFpqblBHaXhIVUVnMVREcWctQkFCYmhpY01nWVhXazNZM051Y1ZObGpKdFI2cTJnSEs0RklXd0oyUVNONzBHY3dwa3dhUDhzb1RtdHNTZjZLaTVhUDVlQlBwOF9DU0JDOTB2TG16NWY0VXZ5cklaLVJtUmZfaWFVTHVPMVFHNmtaMHJoUjlKcEd3ZHFRcGQ2SjhvTllJcEN3b2hkYUdTUWFpOGZ5cVM",
+          "published_at": "2026-12-04T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_847f34dbafed949c",
+      "topic": "melilla",
+      "first_seen": "2026-12-02T17:45:00Z",
+      "last_seen": "2026-12-04T08:00:00Z",
+      "headline": "El agujero de los hispano-marroquíes que viven en Marruecos, cobran \"la paga\" española y votaron al PSOE en Melilla",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_878e46721c75a946",
+          "title": "Imbroda insiste en que «mucha gente» cruzó desde Marruecos para votar en Melilla el 29N",
+          "title_key": "imbroda insiste en que mucha gente cruzo desde marruecos para votar en melilla el 29n",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNWh2X0pDenN6MFNKWkt6a05xUjVCYjZRTjVUbktlX2MtQVBXejJ5dnpDTnJxeEFhTFFudS1zaGdtQy1wNEcxZk9GV0I1Nmh5dnprcThKa3VycnpzdHFzYnBuVjV6dnRyb0ZpQ21jbEVvclFaMzJ3SGs2SFBjV0M4R2hKWVRKOU5rMHVkTkUwcnljTDExUTlMODJ2X3ltd1F6ZUdTMV9tZWlIN0pVQWlpV0ZLOUdCbHdUdTE5VXdBUlgzODQ",
+          "published_at": "2026-12-02T17:45:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_910a19b41a4ba633",
+          "title": "El agujero de los hispano-marroquíes que viven en Marruecos, cobran \"la paga\" española y votaron al PSOE en Melilla",
+          "title_key": "el agujero de los hispano marroquies que viven en marruecos cobran la paga espanola y votaron al psoe en melilla",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45VWxJOC1kLXdfMHlTRVFUOVpoTi1GNjkzMmdjSmNLbS1BT1NTdXNaazVsX09hY0ZfU2tCSExJRFlKOTRZc0VZOEV6U3ViQTgtR3ZzZ0xWT1pYM1JhOW5qZE5PbFFJSDZ1b3RGVXhETTF2cTlSdG5tV25R0gF6QVVfeXFMTjgzNWlScy0ydnVyM05KVlJ0QjFtR0RTVldXUEpWXzZIemVKMDhyQ2pIdHUzejJ5bnV3TjVQU1F1bzVTcU1nRHFfVllxWVZHbXY1MUhiNUY5b1VFOFJqNFA0emE4b3NsTUs5b3hGOWZRNUNKb1hhTl8wWUE",
+          "published_at": "2026-12-03T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_09b07a1878cca170",
+          "title": "La frontera de Melilla registró más de 10.000 entradas y hubo que abrir cuatro carriles el 29N",
+          "title_key": "la frontera de melilla registro mas de 10 000 entradas y hubo que abrir cuatro carriles el 29n",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNVowakxtQUxtcFNlUWpkd3J1RFJqWGwtWEFRWGRhY2dOMjl5SXhlU3pXWjdaSnFYSjlzOEJzSTdabDlaQVk3U2dLYWViRUEzTGFPd1drSkt3eWVsXzVwTkpXS0hVY0tKc0trRHNIYk9OS01Ud3VhS1ZkdkNKUFF3TnJuemdzSk5HcDFzc3dTR0lEaW0xV2JqWGZGY0hoY3VGSWVoetIBqgFBVV95cUxOQnVKR2tHUDQ5Q21hRmtDRmtwbXNsNHlQQm1CUGNNVXI1R2ZrNkxiaUZ3V0hZRzNvVThTU1VuOWVCdHI0OXVnd1FyUGxHWm5EU3BQTW5Xdi1YTHpmcEl1Znk2ZVp0MWhReWdLbnROVGFNaWFZTUlkWWpMUUJ2blRaWXpCY2ctY0RxVG5pTXZpMVV5VUtpd2MxbGhtUC11cW56YklRQU1xdF9qdw",
           "published_at": "2026-12-04T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
@@ -1252,9 +1252,9 @@
     "CONFIRMED_MULTI_SOURCE": 0,
     "CONFIRMED_PRIMARY": 0,
     "CONFLICTING": 0,
-    "DECLARATION_ONLY": 0,
+    "DECLARATION_ONLY": 1,
     "SINGLE_SOURCE": 2,
-    "UNCONFIRMED": 19,
+    "UNCONFIRMED": 18,
     "TOTAL": 21
   },
   "article_count": 36,

@@ -1,8 +1,8 @@
 {
   "version": 4,
   "latest_entry": {
-    "date": "2026-12-20",
-    "headline": "Ceuta y Melilla: qué aportan los titulares y qué falta comprobar",
+    "date": "2026-12-21",
+    "headline": "Puertos y logística: qué aportan los titulares y qué falta comprobar",
     "summary": "Selección automática de 3 referencias de 3 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
     "url": "diario/actual.html",
     "material_archive": false,
@@ -25,41 +25,44 @@
       }
     },
     "source_keys": [
-      "0c6d112dc2c34d768639",
-      "3c8e0990f8559741cad4",
-      "75b696fa09145a163b18"
+      "1014a51b006a23eba8a8",
+      "a32ff739c0feadc9fbc5",
+      "e6ac8836caccc34cb839"
     ],
-    "published_at": "2026-12-20T13:15+01:00",
-    "updated_at": "2026-12-20T13:15+01:00",
-    "published_rfc822": "Sun, 20 Dec 2026 13:15:00 +0100",
+    "published_at": "2026-12-21T16:19+01:00",
+    "updated_at": "2026-12-21T16:19+01:00",
+    "published_rfc822": "Mon, 21 Dec 2026 16:19:00 +0100",
     "source_count": 3,
-    "fingerprint": "68ece0e374739d4ed11f",
+    "fingerprint": "18fa7801dab26fb7af88",
     "mode": "brief",
-    "significance": 26,
+    "significance": 35,
     "significance_reasons": [
       "novedades recientes sin cambio estructural"
     ],
     "indexable": false,
-    "editor_engine": "gemini",
-    "assistant_status": "ok",
-    "editor_assistant_status": "ok",
+    "editor_engine": "rules",
+    "assistant_status": "gemini-http-503",
+    "editor_assistant_status": "gemini-http-503",
     "editorial_trace": {
       "validator_version": 2,
-      "factual_packet_sha256": "3fc5d3f8a20281a0af08fc39be3ccc36d76feb5cdf09cff9a9c4ac7098f93cd3",
-      "provider": "gemini",
-      "status": "ok",
+      "factual_packet_sha256": "239cda5a72da7e9d071eeb48a5b640d7ebbcbd670b6bafb038840247c024ff09",
+      "provider": "rules",
+      "status": "gemini-http-503",
       "attempts": [
         {
           "provider": "gemini",
           "model": "gemini-3.5-flash-lite"
         }
       ],
-      "factual_packet_hash": "3fc5d3f8a20281a0af08fc39be3ccc36d76feb5cdf09cff9a9c4ac7098f93cd3",
+      "factual_packet_hash": "239cda5a72da7e9d071eeb48a5b640d7ebbcbd670b6bafb038840247c024ff09",
       "event_ids": [
+        "evt_eba63573bed1e59a",
         "evt_f630988236207133",
+        "evt_fbf82d536b2183bb",
         "evt_2eb16808042449d2"
       ],
       "source_ids": [
+        "cadena_ser",
         "euronews",
         "rtve",
         "unknown"
@@ -68,38 +71,41 @@
         "CONFIRMED_MULTI_SOURCE": 0,
         "CONFIRMED_PRIMARY": 0,
         "CONFLICTING": 0,
-        "DECLARATION_ONLY": 0,
-        "SINGLE_SOURCE": 2,
-        "UNCONFIRMED": 19,
+        "DECLARATION_ONLY": 1,
+        "SINGLE_SOURCE": 3,
+        "UNCONFIRMED": 17,
         "TOTAL": 21
       },
-      "timestamp": "2026-12-20T12:15:13.709695+00:00",
-      "fallback_used": false
+      "timestamp": "2026-12-21T15:19:50.770043+00:00",
+      "fallback_used": true
     },
     "validator_version": 2,
-    "factual_packet_hash": "3fc5d3f8a20281a0af08fc39be3ccc36d76feb5cdf09cff9a9c4ac7098f93cd3",
+    "factual_packet_hash": "239cda5a72da7e9d071eeb48a5b640d7ebbcbd670b6bafb038840247c024ff09",
     "event_ids": [
+      "evt_eba63573bed1e59a",
       "evt_f630988236207133",
+      "evt_fbf82d536b2183bb",
       "evt_2eb16808042449d2"
     ],
     "source_ids": [
+      "cadena_ser",
       "euronews",
       "rtve",
       "unknown"
     ],
-    "timestamp": "2026-12-20T12:15:13.709695+00:00",
-    "fallback_used": false,
+    "timestamp": "2026-12-21T15:19:50.770043+00:00",
+    "fallback_used": true,
     "verification_summary": {
       "CONFIRMED_MULTI_SOURCE": 0,
       "CONFIRMED_PRIMARY": 0,
       "CONFLICTING": 0,
-      "DECLARATION_ONLY": 0,
-      "SINGLE_SOURCE": 2,
-      "UNCONFIRMED": 19,
+      "DECLARATION_ONLY": 1,
+      "SINGLE_SOURCE": 3,
+      "UNCONFIRMED": 17,
       "TOTAL": 21
     },
-    "edition_label": "Cuaderno de las dos orillas",
-    "edition_slug": "shores"
+    "edition_label": "Cuaderno portuario",
+    "edition_slug": "ports"
   },
   "entries": [
     {

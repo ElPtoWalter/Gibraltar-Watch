@@ -1,9 +1,9 @@
 {
   "version": 4,
   "latest_entry": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "headline": "Puertos y logística: qué aportan los titulares y qué falta comprobar",
-    "summary": "Selección automática de 3 referencias de 3 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
+    "summary": "Selección automática de 5 referencias de 5 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
     "url": "diario/actual.html",
     "material_archive": false,
     "status_snapshot": {
@@ -25,36 +25,39 @@
       }
     },
     "source_keys": [
-      "1014a51b006a23eba8a8",
-      "a32ff739c0feadc9fbc5",
+      "33a94cc8673f83701b85",
+      "384d5639968aecd9a476",
+      "5a6dc81f63c3627482e1",
+      "d16e3ec540a654355d7a",
       "e6ac8836caccc34cb839"
     ],
-    "published_at": "2026-12-21T16:19+01:00",
-    "updated_at": "2026-12-21T16:19+01:00",
-    "published_rfc822": "Mon, 21 Dec 2026 16:19:00 +0100",
-    "source_count": 3,
-    "fingerprint": "18fa7801dab26fb7af88",
-    "mode": "brief",
-    "significance": 35,
+    "published_at": "2026-12-22T14:59+01:00",
+    "updated_at": "2026-12-22T14:59+01:00",
+    "published_rfc822": "Tue, 22 Dec 2026 14:59:00 +0100",
+    "source_count": 5,
+    "fingerprint": "9669a12ddd2c6733391f",
+    "mode": "full",
+    "significance": 61,
     "significance_reasons": [
-      "novedades recientes sin cambio estructural"
+      "actualidad repartida en tres o más ámbitos",
+      "volumen informativo relevante"
     ],
     "indexable": false,
     "editor_engine": "rules",
-    "assistant_status": "gemini-http-503",
-    "editor_assistant_status": "gemini-http-503",
+    "assistant_status": "gemini-validation-es",
+    "editor_assistant_status": "gemini-validation-es",
     "editorial_trace": {
       "validator_version": 2,
-      "factual_packet_sha256": "239cda5a72da7e9d071eeb48a5b640d7ebbcbd670b6bafb038840247c024ff09",
+      "factual_packet_sha256": "503bd7eb8538451997c2270fb391c3a3be67f5a819e0c2d1c4f0092ab0500216",
       "provider": "rules",
-      "status": "gemini-http-503",
+      "status": "gemini-validation-es",
       "attempts": [
         {
           "provider": "gemini",
           "model": "gemini-3.5-flash-lite"
         }
       ],
-      "factual_packet_hash": "239cda5a72da7e9d071eeb48a5b640d7ebbcbd670b6bafb038840247c024ff09",
+      "factual_packet_hash": "503bd7eb8538451997c2270fb391c3a3be67f5a819e0c2d1c4f0092ab0500216",
       "event_ids": [
         "evt_eba63573bed1e59a",
         "evt_f630988236207133",
@@ -73,14 +76,14 @@
         "CONFLICTING": 0,
         "DECLARATION_ONLY": 1,
         "SINGLE_SOURCE": 3,
-        "UNCONFIRMED": 17,
-        "TOTAL": 21
+        "UNCONFIRMED": 19,
+        "TOTAL": 23
       },
-      "timestamp": "2026-12-21T15:19:50.770043+00:00",
+      "timestamp": "2026-12-22T13:59:52.797834+00:00",
       "fallback_used": true
     },
     "validator_version": 2,
-    "factual_packet_hash": "239cda5a72da7e9d071eeb48a5b640d7ebbcbd670b6bafb038840247c024ff09",
+    "factual_packet_hash": "503bd7eb8538451997c2270fb391c3a3be67f5a819e0c2d1c4f0092ab0500216",
     "event_ids": [
       "evt_eba63573bed1e59a",
       "evt_f630988236207133",
@@ -93,7 +96,7 @@
       "rtve",
       "unknown"
     ],
-    "timestamp": "2026-12-21T15:19:50.770043+00:00",
+    "timestamp": "2026-12-22T13:59:52.797834+00:00",
     "fallback_used": true,
     "verification_summary": {
       "CONFIRMED_MULTI_SOURCE": 0,
@@ -101,8 +104,8 @@
       "CONFLICTING": 0,
       "DECLARATION_ONLY": 1,
       "SINGLE_SOURCE": 3,
-      "UNCONFIRMED": 17,
-      "TOTAL": 21
+      "UNCONFIRMED": 19,
+      "TOTAL": 23
     },
     "edition_label": "Cuaderno portuario",
     "edition_slug": "ports"

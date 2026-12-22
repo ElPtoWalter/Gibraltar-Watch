@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T16:54:13.323724+00:00",
+  "generated_at": "2026-12-22T22:04:45.497056+00:00",
   "events": [
     {
       "event_id": "evt_be320c6629f1f96b",
       "topic": "traffic",
       "first_seen": "2026-12-22T11:26:15Z",
-      "last_seen": "2026-12-22T11:26:15Z",
+      "last_seen": "2026-12-22T12:41:26Z",
       "headline": "Suez Canal matches Cape of Good Hope route in containership traffic",
       "classification": "OPERATIONAL_SIGNAL",
       "verification_status": "UNCONFIRMED",
@@ -30,7 +30,7 @@
           "title": "Suez Canal matches Cape of Good Hope route in containership traffic",
           "title_key": "suez canal matches cape of good hope route in containership traffic",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMEhhcWpvV29hM0U0SWVMMG1JaXpxZ0g4WlpsYWYxLTg2TEFHdlJPN1p5N3liS2Z2cTJ5cmZoRUk2ZDlmbUZlR2lXTzhTQU1wanRzTGJSUmFyZng1dHFxUW9vNEJ6YXNaRlV4aDVvZU9SeWdGUEl6dlRGbGwyYXAtVFZITVRsZjdSbkxoZzRRMFpUZndFNlE",
-          "published_at": "2026-12-22T11:26:15Z",
+          "published_at": "2026-12-22T12:41:26Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -207,6 +207,24 @@
           "description": ""
         },
         {
+          "article_id": "art_a4f53e0355ca23c2",
+          "title": "Marruecos impulsa el tráfico de Algeciras mientras Tánger Med le gana terreno en contenedores",
+          "title_key": "marruecos impulsa el trafico de algeciras mientras tanger med le gana terreno en contenedores",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZk9fZXFBcmV5OWY2eE93WkZWSHQ5U25jdUNEcDlfNGZNNUJHSmp6RFZwZHc3cVFpcnpyTERfdWcyc0pISjA2OVA4Q0tEYXpqSXhRSk0xQmoxQjZ3dllZWXEyRGNEaU94OHh2ZDZ2OVVoa2ZpWHNBREZJdWFIWkExNDFsc3UzUDNvdDgtOTNiTWV5M2ZtQ2dsRWNCZXlKTDA0dnd3cGV4UFJBZi1Lbzg3MUZTRi1USXYxc19KTU5tM1RTbDE3aUJneFlFQ1BzbHJkWUJDQklJcUViM2tOQkRDRXc1d3E",
+          "published_at": "2026-12-22T10:26:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ports",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "",
+          "description": ""
+        },
+        {
           "article_id": "art_80d7dccd6ec60ffb",
           "title": "Tánger Med: dónde está, terminales, tráfico y ferris",
           "title_key": "tanger med donde esta terminales trafico y ferris",
@@ -368,6 +386,52 @@
       "operational_eligible": false
     },
     {
+      "event_id": "evt_9409312b3315eb0e",
+      "topic": "melilla",
+      "first_seen": "2026-12-19T18:26:44Z",
+      "last_seen": "2026-12-19T18:26:44Z",
+      "headline": "Warning from the Spanish embassy in Morocco: entering Spain irregularly 'poses a risk to life'",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_3c8e0990f8559741",
+          "title": "Warning from the Spanish embassy in Morocco: entering Spain irregularly 'poses a risk to life'",
+          "title_key": "warning from the spanish embassy in morocco entering spain irregularly poses a risk to life",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWHRzNFN5d0dzWnBSb1ZBZVV0a0F5T2YxbC1Zd04tbVZqM0hMaU8yUTRfRzMyeEpJOHNXbFpNSzRkeWNybm1QdkRWT0oyaUk0M2ZydUFRX2JoNFFZelBOMnl6TFBnaWxUa3hjZ1hXaHQ5b2o0MUY4dll0Q0dVN3g3eG5tYVo4Q3o4enBBazR5Q0ZUUk1NXzZjTE5GNEJEU2NsNWVDNEhQU0JoeWVQc016TXdTWU5zRWROZXJxYzhjekktbDR3WkJORGlFeHkxYXpORWVQenFjMW9IT0pjYWFfZTRtQ2NVVy04S2hvNkxn0gHzAUFVX3lxTE1ERHFnYW5BTzFlZzE0d19ab082VU5OQkNabTVuUmdkUGw2SFpuUTBINnJtdjFnLW1neVJYRjFjTkpQeUdMOUJqdDVaLVVjMFBUdjZSb0VtWFlzTGp2NnRQSmVta2JOWVBUbElQNUFoWl9XSVdra2Fja0tsYWVrTHFfUFdmSVNVQ1VEYURfTy1KSm1CcWhDa1BHcWJaSzhKcHNNVTRBaWRZczNWQ1lfUlFmN2d6bW5xLTcwMXRRNkxGR0VaUnRyTUM1SThkS1VDaVdzcnRoLVhtTTV4Yl9DRnZKQ0NoNGowYkF1dWxJSG1nbGtQWQ",
+          "published_at": "2026-12-19T18:26:44Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
       "event_id": "evt_8506897bf5e4fc58",
       "topic": "melilla",
       "first_seen": "2026-12-19T15:43:29Z",
@@ -404,6 +468,52 @@
           "official": false,
           "weight": 1.0,
           "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_b20cd7d4fb096d75",
+      "topic": "relations",
+      "first_seen": "2026-12-19T05:30:00Z",
+      "last_seen": "2026-12-19T05:30:00Z",
+      "headline": "Elcano descarta un cambio radical en la política española hacia Marruecos con el Gobierno de Feijóo y apunta a Melilla y Ceuta como prioridades",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_75b696fa09145a16",
+          "title": "Elcano descarta un cambio radical en la política española hacia Marruecos con el Gobierno de Feijóo y apunta a Melilla y Ceuta como prioridades",
+          "title_key": "elcano descarta un cambio radical en la politica espanola hacia marruecos con el gobierno de feijoo y apunta a melilla y ceuta como prioridades",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUkVDYklzejMxTHFwYkhUWWpfMlhrTWVTTS1Hanl3UTlTNDlTZVFwOUhQR0l5aVFHTGdwVFFqbmtQX1hoR2swaUNkU3NLdjQ4NUJXMTVaMjdDcHo0WFRqNldNRmM0VmpnbVdPTnh3ZEJtTWxacXJGVFM1eU1sc2lnNFBrTjhNVVFXeGYwYnNKXzRCTHR3VGhXaTV6OURkT1AzY3oyMHpWOVU2eUxYVDY4R256QnF3ODR2RTh1OGEtb2t1N2tPV0gwczZmNkV2Y2xGTW9Md2RpMFpUYUxxU21wQ0tnMVJZcDRCMlF5S0lsTDJ6ai1xSmdtalBB0gH_AUFVX3lxTE11RE9WNHliT1BwMXF0bHkzX0dEV0M2b0s1bUtsR2ZpQi0wRlVBTV9CMEFpb1dybURnblRpTEUwa255TEFqWEJCZDhaZnJyWFVFUGtwdGI5UzhybEMxTnlOU1FUTTdibmhqQ3YycERYVEhzU0xQeFZaOW44ZDZxZXRSRDVWenFYWUNQNU13cHNMNEdBaUFlVFRMV29qa1BFU2lCZTF1WWZqWGtxODdURW9GZGlsb3F3aVRtbFhYQmJ4MW1CZzAyLVU3cUVnUjhGSGZ3U0pIZnlOVERobWMtX2hacFE0cVh5eWtiMW93dVhvNWxLc1gzaGJCMDBvSS16bw",
+          "published_at": "2026-12-19T05:30:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
@@ -969,57 +1079,11 @@
       ],
       "articles": [
         {
-          "article_id": "art_bd793c49bed1d890",
-          "title": "Tres furgonetas trasladaban a votantes residentes en Marruecos desde la frontera hasta su colegio electoral en Melilla",
-          "title_key": "tres furgonetas trasladaban a votantes residentes en marruecos desde la frontera hasta su colegio electoral en melilla",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeTMyZ0RFanJEaURnb1Q5YlVXUnl0b0tvYlBhNVZkUUZrYVhhb183VGE0RjRQVloxODJLN2IzV1RVTzAyUXhPSEV6YVF0ajBYV2dIa1MzN3Z1NjdqUVkwNTFfUnRYZDgyRU9PVTJnbWk2YnVySkFXZUZLNWswMHA2bTBleDhpdXl2MERpeGtSc0lUdy1aYkNRNUtWdDJRZDMtM3ZUbFp1czRMTHpId3N1Tmd1dTdZQdIBuwFBVV95cUxNR2pSQnhlMWNPbUdheU1NTVh6Y2hxNzBIX3dWQ25ST1QxVnFXNzdoRE5iMWt1UFE0VzN4MXdKaU1sdGx4MmR4dk5GUW0wdVlSSTFSbVRSMUhzbE5ncVF5T1Z3bDljSkt4MER6OUZvTFZZYnh5bzFuYWlQMW5pYl9JVHdHNVJjeFM1aVdaUTZwcGJOOXlxZ1NhM3hodGNtbGtkNjJ4alNCZ3VveXR1MHdfSjdQTE9MTFVoUVFV",
-          "published_at": "2026-12-08T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_67f9677181e242bf",
-      "topic": "melilla",
-      "first_seen": "2026-12-08T08:00:00Z",
-      "last_seen": "2026-12-06T08:00:00Z",
-      "headline": "Mientras se vuelca con Nador, en la frontera con Melilla, Marruecos se olvida de Castillejos, en la de Ceuta",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_64312846401b5cbe",
-          "title": "Mientras se vuelca con Nador, en la frontera con Melilla, Marruecos se olvida de Castillejos, en la de Ceuta",
-          "title_key": "mientras se vuelca con nador en la frontera con melilla marruecos se olvida de castillejos en la de ceuta",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOFgtd0YxZTB1MVpSaEFWZXAxcl9wQTZkRDVIdTRtcVRtU3FxVWpVbXBDRVJ5NnRoa3RMUnprRE80VEpodFo4aEMxazQwby02VVAyNmdtRnhaaER1ajU3bEpQZmxMVzdXWGl4a2hIOEZjOW1PNVNkcFQ2S0IxaGFLLUNoM3A1Sm5tUkpOS0dWY29BTWx2el9xWVZIaXVkWlFERG1reFBGVGdEWGVnOGpKMWlQQWtvNzVoVktyWDdpX1MxZFpiOG5DdmNHclF6VW15TFM1cFlfdDfSAewBQVVfeXFMT25FTmwxYlJWbFc2M3kzbzVHM25UVU1hdWJOM2gxb2NIX3lsR1phbnZuR0hhZHhBOGNoZFE5WFFnYlk5VllheUNKRzdaU1czR1lTZHFZUXlMR195WXluSkNFZTBlUlRVQjVuTDZ4SjhudDEwaDN3bkZVNzVTcnJ1UVBXYTAwWjFIdzZQN002R01tM1VaLUpCU0tfOWJTVGtxX1hyZXR2Tm56eldhMGY4SDVmWEVvckFzNlhVMlllRVBlckZ2LWRqNGR0MGxEN1dzOHhmQkJ3MG9TTTR1YmVvbDR4cDk0RUluUFFFa20",
-          "published_at": "2026-12-03T08:00:00Z",
+          "article_id": "art_146543c2f8d1088a",
+          "title": "Cruzar la frontera de Melilla con Marruecos supone, al menos, seis horas de espera - El Faro de Melilla",
+          "title_key": "cruzar la frontera de melilla con marruecos supone al menos seis horas de espera el faro de melilla",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeHJQT0NxcDFsX291ZTA5NHYyZ3FQN3BiOEs1ODlsN0pKTTZaMW1vTUFudHBpU2V0QmJteHV3aEpxSjg0SmJ6WGRpdURQTmdwSy15NmNOazRFVGNiVkJjeDdrLWRCWFdudlZsQ1U3VU4wUmJFQndGNENsTnVOczVkMTdNWW56OWNBYWlqR0M5RmNCRFhYMkxyczJaVndzRjBjZzFtOG50d1JNY3ZR0gGyAUFVX3lxTFAxUkxzbk1fMF9sa2FwZ0pDOHZVUlB1b21DOTQ5TXlpVVBvZzh6YlBpNE8yeFY1cGQ0SDZmWlBOblhDcmg1WnFtRDJ0X0M1bTNhN0NLZzhWR3VFb3cwSEZsS2Q5aDFCYzF2YVZGUjM1Tlk0MFN1SzlJalBOOF9OVHJZdXU0aURHOG80WGN1SnlpRTZUVlFpaG5seVJXZUxaMHFnVy1SOUU2TWp6YVMzaVBreFE",
+          "published_at": "2026-12-06T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -1033,11 +1097,11 @@
           "description": ""
         },
         {
-          "article_id": "art_146543c2f8d1088a",
-          "title": "Cruzar la frontera de Melilla con Marruecos supone, al menos, seis horas de espera - El Faro de Melilla",
-          "title_key": "cruzar la frontera de melilla con marruecos supone al menos seis horas de espera el faro de melilla",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeHJQT0NxcDFsX291ZTA5NHYyZ3FQN3BiOEs1ODlsN0pKTTZaMW1vTUFudHBpU2V0QmJteHV3aEpxSjg0SmJ6WGRpdURQTmdwSy15NmNOazRFVGNiVkJjeDdrLWRCWFdudlZsQ1U3VU4wUmJFQndGNENsTnVOczVkMTdNWW56OWNBYWlqR0M5RmNCRFhYMkxyczJaVndzRjBjZzFtOG50d1JNY3ZR0gGyAUFVX3lxTFAxUkxzbk1fMF9sa2FwZ0pDOHZVUlB1b21DOTQ5TXlpVVBvZzh6YlBpNE8yeFY1cGQ0SDZmWlBOblhDcmg1WnFtRDJ0X0M1bTNhN0NLZzhWR3VFb3cwSEZsS2Q5aDFCYzF2YVZGUjM1Tlk0MFN1SzlJalBOOF9OVHJZdXU0aURHOG80WGN1SnlpRTZUVlFpaG5seVJXZUxaMHFnVy1SOUU2TWp6YVMzaVBreFE",
-          "published_at": "2026-12-06T08:00:00Z",
+          "article_id": "art_bd793c49bed1d890",
+          "title": "Tres furgonetas trasladaban a votantes residentes en Marruecos desde la frontera hasta su colegio electoral en Melilla",
+          "title_key": "tres furgonetas trasladaban a votantes residentes en marruecos desde la frontera hasta su colegio electoral en melilla",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeTMyZ0RFanJEaURnb1Q5YlVXUnl0b0tvYlBhNVZkUUZrYVhhb183VGE0RjRQVloxODJLN2IzV1RVTzAyUXhPSEV6YVF0ajBYV2dIa1MzN3Z1NjdqUVkwNTFfUnRYZDgyRU9PVTJnbWk2YnVySkFXZUZLNWswMHA2bTBleDhpdXl2MERpeGtSc0lUdy1aYkNRNUtWdDJRZDMtM3ZUbFp1czRMTHpId3N1Tmd1dTdZQdIBuwFBVV95cUxNR2pSQnhlMWNPbUdheU1NTVh6Y2hxNzBIX3dWQ25ST1QxVnFXNzdoRE5iMWt1UFE0VzN4MXdKaU1sdGx4MmR4dk5GUW0wdVlSSTFSbVRSMUhzbE5ncVF5T1Z3bDljSkt4MER6OUZvTFZZYnh5bzFuYWlQMW5pYl9JVHdHNVJjeFM1aVdaUTZwcGJOOXlxZ1NhM3hodGNtbGtkNjJ4alNCZ3VveXR1MHdfSjdQTE9MTFVoUVFV",
+          "published_at": "2026-12-08T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -1219,98 +1283,6 @@
       "importance": 4,
       "operational_impact": "NONE",
       "operational_eligible": false
-    },
-    {
-      "event_id": "evt_bfcd6dea34ecf587",
-      "topic": "relations",
-      "first_seen": "2026-12-04T08:00:00Z",
-      "last_seen": "2026-12-04T08:00:00Z",
-      "headline": "Spain's shift to the right strains relations with Morocco",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_d5e5215fe04e4b74",
-          "title": "Spain's shift to the right strains relations with Morocco",
-          "title_key": "spain s shift to the right strains relations with morocco",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQkh5c1lpamJDRTFBSnJiQzQxazh6QXFVRHpMd2xmeExaMnBZa1ZlaE04OVFzQTl1SGFZOEFwcWFUTmZKdWZ5YjVYUGE4TVJzMGtvWENTV0ZvYWlmemY2eDliYlJkSHkwV2JJQ0NmYjF4dGdKNW9STm1yVnlnVkhWLXgyU0xoelBpWHlUdjFFTFhrNnlDWFljdjc4TmxWVzgwRkRFWkY2VDhnZEZReE9TZ2cwblFkNGVIQklYVkFkQjdXZmRZY0NjUmV5R203RFZIMlBhcmxheDdzTVZQc1FUZGI5bG1ZMS1NcXdTTndYZ3hZemRCU3oxdHFpZWFiWnBkWUpN",
-          "published_at": "2026-12-04T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_4730675cc06a8b25",
-      "topic": "ceuta",
-      "first_seen": "2026-12-03T08:00:00Z",
-      "last_seen": "2026-12-03T08:00:00Z",
-      "headline": "Felipe VI apunta a Marruecos al calificar de \"gravísimo atentado\" la crisis migratoria de Ceuta y reclama que la UE proteja sus fronteras",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_11600050ba53d1cc",
-          "title": "Felipe VI apunta a Marruecos al calificar de \"gravísimo atentado\" la crisis migratoria de Ceuta y reclama que la UE proteja sus fronteras",
-          "title_key": "felipe vi apunta a marruecos al calificar de gravisimo atentado la crisis migratoria de ceuta y reclama que la ue proteja sus fronteras",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNWEZlRlpQVGdCRzV2b3hPRjRtN3lDMEJKYktkaG1WMGtpbU16azFXaFNIWXlzeVNINUkyT2szcWwxVUlobDE5cjcyVTJDVnBRa0F2bUx0S3o4T3pNQ1FTWnRtTjZoQzFDVHNQTC1KNnZqQU15cy11TGFXUmxRLUlndVkyM25MU2pPd1p1bUxQeHgzdjQ0YjZRTjlucnRsNzVzd052bGtTcTRMY3VYNnNUVkdxc0dCSGxnOHYzWHY0OHd6OUZrQ3BhTkpjcGFEbHlpcHhPVFhQbEZxWTc1bVNyN3diMS0zWnI2bktvcGxnQzRjMm9tSHFScA",
-          "published_at": "2026-12-03T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
     }
   ],
   "verification_summary": {
@@ -1319,9 +1291,9 @@
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 1,
     "SINGLE_SOURCE": 3,
-    "UNCONFIRMED": 19,
-    "TOTAL": 23
+    "UNCONFIRMED": 18,
+    "TOTAL": 22
   },
   "article_count": 36,
-  "event_count": 23
+  "event_count": 22
 }

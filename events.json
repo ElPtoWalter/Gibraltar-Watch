@@ -1,53 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T02:30:20.294681+00:00",
+  "generated_at": "2026-12-23T10:17:39.394962+00:00",
   "events": [
-    {
-      "event_id": "evt_64797420b7774249",
-      "topic": "relations",
-      "first_seen": "2026-12-22T14:56:47Z",
-      "last_seen": "2026-12-22T14:56:47Z",
-      "headline": "Feijóo denuncia \"obstrucción\" en el traspaso de poderes y reclama datos sobre Ceuta y Marruecos",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_2d959cfbab6d5d1a",
-          "title": "Feijóo denuncia \"obstrucción\" en el traspaso de poderes y reclama datos sobre Ceuta y Marruecos",
-          "title_key": "feijoo denuncia obstruccion en el traspaso de poderes y reclama datos sobre ceuta y marruecos",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY21TYXJXaUhFUTEyTWl1VHZka25PbG9mTkxRcmxkWkJBX3JkWjFadnlHaGtOV3dLVzZsaWhvNDQzRXJ5MmQwUWJhbEVKN1A2bDhyaEdRU0NnOXpUM1NaanU0OUMwdV9kLUZyUV9jek95MGh4ZzY2c0x6WE5CMHhxSGthVlZLb21iZVZvU0c5WGNfak9GYlBmLTUxYnFNdWctczlZcTAyWm9PSXFZR3RENmxCd01jMTRGazB6YQ",
-          "published_at": "2026-12-22T14:56:47Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
     {
       "event_id": "evt_be320c6629f1f96b",
       "topic": "traffic",
@@ -1159,6 +1113,24 @@
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
+        },
+        {
+          "article_id": "art_e6c266366f1ad4e5",
+          "title": "Propietarios de viviendas en Melilla facilitan a residentes en Marruecos poder cobrar ayudas como el ingreso mínimo",
+          "title_key": "propietarios de viviendas en melilla facilitan a residentes en marruecos poder cobrar ayudas como el ingreso minimo",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTkZVdk83YnI5Y19oVFNoRlppdWFWUW9WWmdoamF5RWZSNDYzaVlQZGlYZjdENFVpSnI4M2JxaElPcmpBWjFCMUh3cDFPSnh4N3BRdk9oZWxORkY0Nk5DYXlORmhNUjNyb2pKRzRnZ01FbVkwYzU0cDBKb0dDV0MyYVVoN2dIWlgxN3YycThGYXQ5SnFpc2F4d3JVU1d0SlR3SXMyV1lSU3pKZnRlYWdUZTQxcEdlSGfSAbwBQVVfeXFMTnU2OXd4Wm93NWRpT1lrb21UNzdnLUJxS3RpbTQyVk9nTkdJQlV1MnBHUXR4VW9yMHNpNF81SDhWa0lWeXY2UWZQRVdLa1ZUekVRUnkzWXdPbWVDaTgxa2pGNXJyUXhyM09YLS1vbWRaSnVuR09XSVlXQ1dsYk82SngzMFMtQmFKaVhxSE1TSFVFS1FZMi1UNmhva19TMHlFMXZMLU5yeUlBQnlIMW1FQVBUX3ljOTJlbUtXMkU",
+          "published_at": "2026-12-08T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
         }
       ],
       "importance": 4,
@@ -1170,7 +1142,7 @@
       "topic": "ceuta",
       "first_seen": "2026-12-05T14:10:00Z",
       "last_seen": "2026-12-05T14:10:00Z",
-      "headline": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
+      "headline": "Moroccan spies identified in Ceuta a day before mass migrant crossing",
       "classification": "OPERATIONAL_SIGNAL",
       "verification_status": "SINGLE_SOURCE",
       "verification_reason": "Supported by one usable source; independent corroboration is pending.",
@@ -1199,7 +1171,7 @@
       "articles": [
         {
           "article_id": "art_a82697b5ca229fe3",
-          "title": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
+          "title": "Moroccan spies identified in Ceuta a day before mass migrant crossing",
           "title_key": "moroccan spies identified in ceuta a day before mass migrant crossing",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSU9IdWE5M2c4RnM4ZDhpZE5wYWRVSnVRMEhRNmZjWVFYa2M4aTdIQkpTR20xOHN0Wk5ZdzFQdGw5eTNfdXViVGE5UzR3WFFsR3lRcU9GQkMzRkVJcDJjazBxUzVUMHhOeFRIUHBjNnR2R0EyaE9wMVVYc0VaVHhFR1EzdjZYYVBIR05IcXZDS2tJd2ExWDFyYWVWQU5OQmZJTVE3cDFtejNOb0kyYVUxR0RpY3dPOVVTcUVfaXRR",
           "published_at": "2026-12-04T08:00:00Z",
@@ -1291,9 +1263,9 @@
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 1,
     "SINGLE_SOURCE": 3,
-    "UNCONFIRMED": 18,
-    "TOTAL": 22
+    "UNCONFIRMED": 17,
+    "TOTAL": 21
   },
   "article_count": 36,
-  "event_count": 22
+  "event_count": 21
 }

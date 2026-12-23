@@ -1,7 +1,53 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T22:04:45.497056+00:00",
+  "generated_at": "2026-12-23T02:30:20.294681+00:00",
   "events": [
+    {
+      "event_id": "evt_64797420b7774249",
+      "topic": "relations",
+      "first_seen": "2026-12-22T14:56:47Z",
+      "last_seen": "2026-12-22T14:56:47Z",
+      "headline": "Feijóo denuncia \"obstrucción\" en el traspaso de poderes y reclama datos sobre Ceuta y Marruecos",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_2d959cfbab6d5d1a",
+          "title": "Feijóo denuncia \"obstrucción\" en el traspaso de poderes y reclama datos sobre Ceuta y Marruecos",
+          "title_key": "feijoo denuncia obstruccion en el traspaso de poderes y reclama datos sobre ceuta y marruecos",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY21TYXJXaUhFUTEyTWl1VHZka25PbG9mTkxRcmxkWkJBX3JkWjFadnlHaGtOV3dLVzZsaWhvNDQzRXJ5MmQwUWJhbEVKN1A2bDhyaEdRU0NnOXpUM1NaanU0OUMwdV9kLUZyUV9jek95MGh4ZzY2c0x6WE5CMHhxSGthVlZLb21iZVZvU0c5WGNfak9GYlBmLTUxYnFNdWctczlZcTAyWm9PSXFZR3RENmxCd01jMTRGazB6YQ",
+          "published_at": "2026-12-22T14:56:47Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
     {
       "event_id": "evt_be320c6629f1f96b",
       "topic": "traffic",
@@ -634,11 +680,11 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_5899e32688781cd7",
-      "topic": "traffic",
-      "first_seen": "2026-12-16T15:14:53Z",
-      "last_seen": "2026-12-16T15:14:53Z",
-      "headline": "The Civil Guard reinforces the Strait of Gibraltar with three patrol boats: the first is already operating from Ceuta",
+      "event_id": "evt_e8b0d10337ea1156",
+      "topic": "relations",
+      "first_seen": "2026-12-13T08:00:00Z",
+      "last_seen": "2026-12-13T08:00:00Z",
+      "headline": "Marruecos ante Ceuta: las diferencias entre las crisis migratorias de 2021, 2024 y 2026",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -657,11 +703,11 @@
       ],
       "articles": [
         {
-          "article_id": "art_d903b2f667f32e87",
-          "title": "The Civil Guard reinforces the Strait of Gibraltar with three patrol boats: the first is already operating from Ceuta",
-          "title_key": "the civil guard reinforces the strait of gibraltar with three patrol boats the first is already operating from ceuta",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTVZybVBiTFFuZE9kb291RlZTekd2cGNEYVdIY3NEeGpnYWtGWnNkbXJRMlNieURHRHNiNFJqM0R4LTA2WUJRT0hkNHZzR2lvWkJjZmFpejhRUG9iaFlZRWFEX1B6T0NQZDBzNjJfSngtdjBCVDh0VFh4VmUzRHJtbGxCRU9pRTlKeGhURzBVaG5IWmFCQ2VtcFEyRGFIam5wOXp5TGhYNGstSklOZWd2MWV2cnpIZF9na1V5SGZ3bmVkUnNZQ1JvcWZkbmxiX1JBUEgxenRIa1k3UdIB3wFBVV95cUxPUGFvcUEyOU9QcW9mRkFONHk0cG5TdnVNVVFramJETFdxTEQ2Ynl0U1ROc2RfUEFqVmlfVUx3YTRkZE1OeFBONFk1ck9rai1zM3JzaHFxbzBJejF2MGlaSDdiZzJCeFJSVkVoTXZJRjYwNG5qSUNmdDF3T3hlOHJlanVOZkd6OFFxYmkyN3ZueVk1SjdWdjFKaVF2YS01REJvaEUyUEk3VTl5Tl94S3ExNjFxQlVBcEdBR3hzTkM4NURVY3NZV0JYX0dPRjJQcDJOYnpiLThLSzJUbDJJNUlz",
-          "published_at": "2026-12-16T15:14:53Z",
+          "article_id": "art_5ab2813c2a4c6c7f",
+          "title": "Marruecos ante Ceuta: las diferencias entre las crisis migratorias de 2021, 2024 y 2026",
+          "title_key": "marruecos ante ceuta las diferencias entre las crisis migratorias de 2021 2024 y 2026",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MTWZjazFrbXRqa1lWT0daaWJybkVYc1NaWkFsclk2NUVELU9tSjFEM2pxQzhGZi13eE1hblg1SjBHYmZQN00xb2RUM3NSbV9HVnpzejlQZ2RDQVh5LUM3NzFQRlEtN3Zxc2k1aThkZ21sZlY0",
+          "published_at": "2026-12-13T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -669,7 +715,7 @@
           "tier": 1,
           "official": false,
           "weight": 1.0,
-          "topic": "traffic",
+          "topic": "relations",
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
@@ -1220,52 +1266,6 @@
           "title": "La frontera de Melilla registró más de 10.000 entradas y hubo que abrir cuatro carriles el 29N",
           "title_key": "la frontera de melilla registro mas de 10 000 entradas y hubo que abrir cuatro carriles el 29n",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNVowakxtQUxtcFNlUWpkd3J1RFJqWGwtWEFRWGRhY2dOMjl5SXhlU3pXWjdaSnFYSjlzOEJzSTdabDlaQVk3U2dLYWViRUEzTGFPd1drSkt3eWVsXzVwTkpXS0hVY0tKc0trRHNIYk9OS01Ud3VhS1ZkdkNKUFF3TnJuemdzSk5HcDFzc3dTR0lEaW0xV2JqWGZGY0hoY3VGSWVoetIBqgFBVV95cUxOQnVKR2tHUDQ5Q21hRmtDRmtwbXNsNHlQQm1CUGNNVXI1R2ZrNkxiaUZ3V0hZRzNvVThTU1VuOWVCdHI0OXVnd1FyUGxHWm5EU3BQTW5Xdi1YTHpmcEl1Znk2ZVp0MWhReWdLbnROVGFNaWFZTUlkWWpMUUJ2blRaWXpCY2ctY0RxVG5pTXZpMVV5VUtpd2MxbGhtUC11cW56YklRQU1xdF9qdw",
-          "published_at": "2026-12-04T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_38d20799349521dd",
-      "topic": "melilla",
-      "first_seen": "2026-12-06T12:40:02Z",
-      "last_seen": "2026-12-04T08:00:00Z",
-      "headline": "Cobrar ayudas en España y vivir en Marruecos: el chollo de los marroquíes que votaron al PSOE en Melilla",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_a7da971bcfef1764",
-          "title": "Cobrar ayudas en España y vivir en Marruecos: el chollo de los marroquíes que votaron al PSOE en Melilla",
-          "title_key": "cobrar ayudas en espana y vivir en marruecos el chollo de los marroquies que votaron al psoe en melilla",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSTZHMHdUbmJaQjY0NUVkOEROLTFENVFUeWI5cUFFU1lBYVRuTHhQU3RmM0ZERXFhQkdqcW4yLXgwWlVkZW9oYUlkNFBjOGM5SVp3aFdlXy02LTUwQmgwb0xSUlMwcGRTLUN6bmVvNXI2T2c3X0d2YUdzeDJpZEl1VW5RTlJyWGROT284NktvNmVxa0hHNXRSbk4tVlpKZ2JmOWc0bDBJRFc2ZkViWWNIQ0pQSGlfcURoZUFSbzMwSUczaWxpMkRBWDR4SjBmaml5XzV4V1N2em5ra1FqckVHUnJfY1NxNlpiY0RoOU12aWRaTVdNQWlzOGwzbXZKQdIBiAJBVV95cUxNRHVKbU5Ea0NEQWhQMlp4MmltY3FxNURkTlgxSHJ6YWRCdHlabTk0NjI1WnpmWm5jYWM4WnIyaGFodVRXYXhsTjJjT1hkLWVKY1U1VTQ0ZlZSRkVRbGhfMVpVRFpqblBHaXhIVUVnMVREcWctQkFCYmhpY01nWVhXazNZM051Y1ZObGpKdFI2cTJnSEs0RklXd0oyUVNONzBHY3dwa3dhUDhzb1RtdHNTZjZLaTVhUDVlQlBwOF9DU0JDOTB2TG16NWY0VXZ5cklaLVJtUmZfaWFVTHVPMVFHNmtaMHJoUjlKcEd3ZHFRcGQ2SjhvTllJcEN3b2hkYUdTUWFpOGZ5cVM",
           "published_at": "2026-12-04T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",

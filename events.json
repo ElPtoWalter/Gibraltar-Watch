@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T17:31:53.532368+00:00",
+  "generated_at": "2026-12-23T23:07:34.625526+00:00",
   "events": [
     {
       "event_id": "evt_be320c6629f1f96b",
@@ -208,8 +208,8 @@
         },
         {
           "article_id": "art_a4f53e0355ca23c2",
-          "title": "Marruecos impulsa el tráfico de Algeciras mientras Tánger Med le gana terreno en contenedores",
-          "title_key": "marruecos impulsa el trafico de algeciras mientras tanger med le gana terreno en contenedores",
+          "title": "Marruecos impulsa el tráfico de Algeciras mientras Tánger Med le gana terreno en contenedores - Le360 - Le média des actualités du Maroc",
+          "title_key": "marruecos impulsa el trafico de algeciras mientras tanger med le gana terreno en contenedores le360 le media des actualites du maroc",
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZk9fZXFBcmV5OWY2eE93WkZWSHQ5U25jdUNEcDlfNGZNNUJHSmp6RFZwZHc3cVFpcnpyTERfdWcyc0pISjA2OVA4Q0tEYXpqSXhRSk0xQmoxQjZ3dllZWXEyRGNEaU94OHh2ZDZ2OVVoa2ZpWHNBREZJdWFIWkExNDFsc3UzUDNvdDgtOTNiTWV5M2ZtQ2dsRWNCZXlKTDA0dnd3cGV4UFJBZi1Lbzg3MUZTRi1USXYxc19KTU5tM1RTbDE3aUJneFlFQ1BzbHJkWUJDQklJcUViM2tOQkRDRXc1d3E",
           "published_at": "2026-12-22T10:26:00Z",
           "observed_at": "",
@@ -383,52 +383,6 @@
       ],
       "importance": 55,
       "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_9409312b3315eb0e",
-      "topic": "melilla",
-      "first_seen": "2026-12-19T18:26:44Z",
-      "last_seen": "2026-12-19T18:26:44Z",
-      "headline": "Warning from the Spanish embassy in Morocco: entering Spain irregularly 'poses a risk to life'",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_3c8e0990f8559741",
-          "title": "Warning from the Spanish embassy in Morocco: entering Spain irregularly 'poses a risk to life'",
-          "title_key": "warning from the spanish embassy in morocco entering spain irregularly poses a risk to life",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWHRzNFN5d0dzWnBSb1ZBZVV0a0F5T2YxbC1Zd04tbVZqM0hMaU8yUTRfRzMyeEpJOHNXbFpNSzRkeWNybm1QdkRWT0oyaUk0M2ZydUFRX2JoNFFZelBOMnl6TFBnaWxUa3hjZ1hXaHQ5b2o0MUY4dll0Q0dVN3g3eG5tYVo4Q3o4enBBazR5Q0ZUUk1NXzZjTE5GNEJEU2NsNWVDNEhQU0JoeWVQc016TXdTWU5zRWROZXJxYzhjekktbDR3WkJORGlFeHkxYXpORWVQenFjMW9IT0pjYWFfZTRtQ2NVVy04S2hvNkxn0gHzAUFVX3lxTE1ERHFnYW5BTzFlZzE0d19ab082VU5OQkNabTVuUmdkUGw2SFpuUTBINnJtdjFnLW1neVJYRjFjTkpQeUdMOUJqdDVaLVVjMFBUdjZSb0VtWFlzTGp2NnRQSmVta2JOWVBUbElQNUFoWl9XSVdra2Fja0tsYWVrTHFfUFdmSVNVQ1VEYURfTy1KSm1CcWhDa1BHcWJaSzhKcHNNVTRBaWRZczNWQ1lfUlFmN2d6bW5xLTcwMXRRNkxGR0VaUnRyTUM1SThkS1VDaVdzcnRoLVhtTTV4Yl9DRnZKQ0NoNGowYkF1dWxJSG1nbGtQWQ",
-          "published_at": "2026-12-19T18:26:44Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
       "operational_eligible": false
     },
     {
@@ -726,6 +680,70 @@
       "operational_eligible": false
     },
     {
+      "event_id": "evt_082b875103dd5fec",
+      "topic": "ceuta",
+      "first_seen": "2026-12-10T13:52:17Z",
+      "last_seen": "2026-12-11T08:00:00Z",
+      "headline": "Spanish police suspect Morocco government role in Ceuta border surge",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_5947b571384cd6f0",
+          "title": "Spanish police suspect Morocco government role in Ceuta border surge",
+          "title_key": "spanish police suspect morocco government role in ceuta border surge",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONEZreDVkT3c1bEhTbXhQVWVqU2RLNmpQZE9aM1p6RUc4UFFEak42MnpQRGpHdHhNVDhUSF9aZVJKQXUxRVdVTS03cjlyQWc1YUw4VzBfbW0wczhrMEl4d2YwVkNqR1k1SW1IbGpnTTFncUlEVjNXQW1pOWk4OFRoSlZKZXdlX3VNTUN5NDNIVFRfaktERExlWmxCaVZHOTF6a0JlUVB4YmFjdldUUHE2QldB",
+          "published_at": "2026-12-10T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_b69b220cb9e24c77",
+          "title": "Spanish police suspect Morocco government role in Ceuta crisis",
+          "title_key": "spanish police suspect morocco government role in ceuta crisis",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc2JyWE5wNnNsV05ybXllcnNGWG5heUI1QjFybWRQRHFUUzAzVnNZRjgwZFB4Wi1BbjMyY0FxaWd5bVVReHdVZ3J2ZmczN3AzVjFuVmQxYlZlZWQxdjFCT2ltX0FtZGNTbUUxWXdDSWZ6bTg2R3I1aFJMRWEycmZqRUszUDZvcEpURDFRYjJfSS12bmUyZU1VYm5zaC1WQ05EbVRj0gGoAUFVX3lxTE51dThWZnM1VUVDb0J4b1JsZi1fT2RQZG5faC1WbzdMemhFODRPRzVsblpEcnk4ZndSWDJWTFVvb0tjNFZWbTIxNFMyNWhJOEFMQS1LdDVYQ08weTBRNzZFOUhkWWRpMmFqbUJMc0FGemo5T3FEYkx5clYtUFhjM1hiRzZHSE1hSFJkWUxTVmM0ajQwS2dubWhINC1pWW8wWXNVb0NDRE5rQQ",
+          "published_at": "2026-12-11T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
       "event_id": "evt_15a1438a4483db05",
       "topic": "relations",
       "first_seen": "2026-12-10T08:00:00Z",
@@ -826,52 +844,6 @@
           "official": false,
           "weight": 1.0,
           "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_082b875103dd5fec",
-      "topic": "ceuta",
-      "first_seen": "2026-12-10T13:52:17Z",
-      "last_seen": "2026-12-10T08:00:00Z",
-      "headline": "Spanish police suspect Morocco government role in Ceuta border surge",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_5947b571384cd6f0",
-          "title": "Spanish police suspect Morocco government role in Ceuta border surge",
-          "title_key": "spanish police suspect morocco government role in ceuta border surge",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONEZreDVkT3c1bEhTbXhQVWVqU2RLNmpQZE9aM1p6RUc4UFFEak42MnpQRGpHdHhNVDhUSF9aZVJKQXUxRVdVTS03cjlyQWc1YUw4VzBfbW0wczhrMEl4d2YwVkNqR1k1SW1IbGpnTTFncUlEVjNXQW1pOWk4OFRoSlZKZXdlX3VNTUN5NDNIVFRfaktERExlWmxCaVZHOTF6a0JlUVB4YmFjdldUUHE2QldB",
-          "published_at": "2026-12-10T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
@@ -1263,9 +1235,9 @@
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 1,
     "SINGLE_SOURCE": 3,
-    "UNCONFIRMED": 17,
-    "TOTAL": 21
+    "UNCONFIRMED": 16,
+    "TOTAL": 20
   },
   "article_count": 36,
-  "event_count": 21
+  "event_count": 20
 }

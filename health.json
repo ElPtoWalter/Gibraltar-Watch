@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T13:47:58Z",
+  "generated_at": "2026-12-23T17:31:53Z",
   "overall": "DEGRADED",
   "components": [
     {
       "name": "Sismicidad USGS",
-      "state": "aging",
-      "label_es": "REVISAR FRESCURA",
-      "checked_at": "2026-12-23T10:17:17Z",
-      "age_minutes": 210,
+      "state": "fresh",
+      "label_es": "ACTUALIZADO",
+      "checked_at": "2026-12-23T17:27:44Z",
+      "age_minutes": 4,
       "source": "USGS Earthquake Catalog",
-      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-23T10%3A17%3A17Z&endtime=2026-12-23T10%3A17%3A17Z&minlatitude=34.0&maxlatitude=38.0&minlongitude=-8.0&maxlongitude=-1.5&minmagnitude=1.0&orderby=time&limit=20000",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-23T17%3A27%3A44Z&endtime=2026-12-23T17%3A27%3A44Z&minlatitude=34.0&maxlatitude=38.0&minlongitude=-8.0&maxlongitude=-1.5&minmagnitude=1.0&orderby=time&limit=20000",
       "note_es": "Catálogo sísmico regional; no es una herramienta de predicción."
     },
     {
@@ -18,7 +18,7 @@
       "state": "aging",
       "label_es": "REVISAR FRESCURA",
       "checked_at": "2026-12-23T10:17:30.391516+00:00",
-      "age_minutes": 210,
+      "age_minutes": 434,
       "source": "Monitor editorial de fuentes públicas",
       "url": "fuentes.html",
       "note_es": "Los titulares se usan como señales y requieren atribución."
@@ -27,8 +27,8 @@
       "name": "Operación Paso del Estrecho",
       "state": "historical",
       "label_es": "TEMPORADA FINALIZADA",
-      "checked_at": "2026-12-23T10:17:30Z",
-      "age_minutes": 210,
+      "checked_at": "2026-12-23T17:28:00Z",
+      "age_minutes": 3,
       "source": "Secretaría General de Protección Civil y Emergencias",
       "url": "https://www.proteccioncivil.es/documents/20121/0/20260815_InformeOPE.pdf",
       "note_es": "Temporada finalizada · últimos datos oficiales archivados.",
@@ -40,7 +40,7 @@
       "state": "fresh",
       "label_es": "ACTUALIZADO",
       "checked_at": "2026-12-23T13:47:00Z",
-      "age_minutes": 0,
+      "age_minutes": 224,
       "source": "Gibraltar Watch",
       "url": "diario/actual.html",
       "note_es": "Última edición publicada"
@@ -49,7 +49,7 @@
       "name": "Integridad del sitio",
       "state": "fresh",
       "label_es": "CORRECTA",
-      "checked_at": "2026-12-23T13:47:58Z",
+      "checked_at": "2026-12-23T17:31:53Z",
       "age_minutes": 0,
       "source": "Validador local",
       "note_es": "Todos los archivos críticos están presentes."
@@ -58,12 +58,12 @@
   "source_health": [
     {
       "name": "Sismicidad USGS",
-      "state": "aging",
-      "label_es": "REVISAR FRESCURA",
-      "checked_at": "2026-12-23T10:17:17Z",
-      "age_minutes": 210,
+      "state": "fresh",
+      "label_es": "ACTUALIZADO",
+      "checked_at": "2026-12-23T17:27:44Z",
+      "age_minutes": 4,
       "source": "USGS Earthquake Catalog",
-      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-23T10%3A17%3A17Z&endtime=2026-12-23T10%3A17%3A17Z&minlatitude=34.0&maxlatitude=38.0&minlongitude=-8.0&maxlongitude=-1.5&minmagnitude=1.0&orderby=time&limit=20000",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-23T17%3A27%3A44Z&endtime=2026-12-23T17%3A27%3A44Z&minlatitude=34.0&maxlatitude=38.0&minlongitude=-8.0&maxlongitude=-1.5&minmagnitude=1.0&orderby=time&limit=20000",
       "note_es": "Catálogo sísmico regional; no es una herramienta de predicción."
     },
     {
@@ -71,7 +71,7 @@
       "state": "aging",
       "label_es": "REVISAR FRESCURA",
       "checked_at": "2026-12-23T10:17:30.391516+00:00",
-      "age_minutes": 210,
+      "age_minutes": 434,
       "source": "Monitor editorial de fuentes públicas",
       "url": "fuentes.html",
       "note_es": "Los titulares se usan como señales y requieren atribución."
@@ -80,8 +80,8 @@
       "name": "Operación Paso del Estrecho",
       "state": "historical",
       "label_es": "TEMPORADA FINALIZADA",
-      "checked_at": "2026-12-23T10:17:30Z",
-      "age_minutes": 210,
+      "checked_at": "2026-12-23T17:28:00Z",
+      "age_minutes": 3,
       "source": "Secretaría General de Protección Civil y Emergencias",
       "url": "https://www.proteccioncivil.es/documents/20121/0/20260815_InformeOPE.pdf",
       "note_es": "Temporada finalizada · últimos datos oficiales archivados.",
@@ -93,7 +93,7 @@
       "state": "fresh",
       "label_es": "ACTUALIZADO",
       "checked_at": "2026-12-23T13:47:00Z",
-      "age_minutes": 0,
+      "age_minutes": 224,
       "source": "Gibraltar Watch",
       "url": "diario/actual.html",
       "note_es": "Última edición publicada"
@@ -107,7 +107,7 @@
     "name": "Integridad del sitio",
     "state": "fresh",
     "label_es": "CORRECTA",
-    "checked_at": "2026-12-23T13:47:58Z",
+    "checked_at": "2026-12-23T17:31:53Z",
     "age_minutes": 0,
     "source": "Validador local",
     "note_es": "Todos los archivos críticos están presentes."
@@ -117,9 +117,9 @@
     "separate_from_source_health": true
   },
   "workflow": {
-    "run_id": "51347803108",
+    "run_id": "51394362598",
     "run_attempt": "1",
-    "sha": "691868c75d0d",
+    "sha": "8d2f6a4b62c4",
     "event": "schedule"
   }
 }

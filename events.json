@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T11:37:39.341572+00:00",
+  "generated_at": "2026-12-24T18:51:33.708365+00:00",
   "events": [
     {
       "event_id": "evt_21e38251bee6a143",
@@ -266,6 +266,52 @@
       "operational_eligible": false
     },
     {
+      "event_id": "evt_e03dbfb362ec902a",
+      "topic": "traffic",
+      "first_seen": "2026-12-22T15:18:32Z",
+      "last_seen": "2026-12-22T15:18:32Z",
+      "headline": "Ten African Security Trends from 2026 in Graphics",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_24c51463d0ff633f",
+          "title": "Ten African Security Trends from 2026 in Graphics",
+          "title_key": "ten african security trends from 2026 in graphics",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMTZlS0lRWjJwVVBYa0RfcTJEb3RLdGxpcTRsSktXallCczh3YUo3R0ZSTERWSHFUT0NudHFqTEhkUFA3VTU2a3FSWThYRjRmX2R3U1BIVk44cmZ6SFFWdXVEYnBPS19XOFJOUVp3a295QjNUcEEtdjY5T0I5c014UVdHdVJIR1dKdTl5bjZR",
+          "published_at": "2026-12-22T15:18:32Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "traffic",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
       "event_id": "evt_be320c6629f1f96b",
       "topic": "traffic",
       "first_seen": "2026-12-22T11:26:15Z",
@@ -355,52 +401,6 @@
       ],
       "importance": 4,
       "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_eeab664463ca5b87",
-      "topic": "ceuta",
-      "first_seen": "2026-12-21T22:44:52Z",
-      "last_seen": "2026-12-21T22:44:52Z",
-      "headline": "Could the Ceuta crisis reshape Spain’s and Europe’s migration policies?",
-      "classification": "ANALYSIS",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_d16e3ec540a65435",
-          "title": "Could the Ceuta crisis reshape Spain’s and Europe’s migration policies?",
-          "title_key": "could the ceuta crisis reshape spain s and europe s migration policies",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN1JlVTVXaFliNW9CQm15bHk2STBfNUhEMjJaVjZ1VzJSdGJBY2daSHhSLVRGYXQ5OG1WMTJoaW9Td2hGTFRBa055WDlQcTlfcVhEc0l0UDJ6SmxTX2VBeTNoMnY3QmhOa0VYa0xTWURqUTgySHJwS3E5eHQ1Z3NCUkEtR1RySjA4RjlSbG02YXZlUVE",
-          "published_at": "2026-12-21T22:44:52Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "ANALYSIS",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 17,
-      "operational_impact": "CONTEXT",
       "operational_eligible": false
     },
     {
@@ -499,8 +499,8 @@
       "event_id": "evt_b20cd7d4fb096d75",
       "topic": "relations",
       "first_seen": "2026-12-19T05:30:00Z",
-      "last_seen": "2026-12-17T05:35:31Z",
-      "headline": "Enfado en Marruecos con Feijóo por exigir respuestas a Sánchez sobre el Sáhara y la invasión de Ceuta",
+      "last_seen": "2026-12-19T05:30:00Z",
+      "headline": "Elcano descarta un cambio radical en la política española hacia Marruecos con el Gobierno de Feijóo y apunta a Melilla y Ceuta como prioridades",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -524,6 +524,24 @@
           "title_key": "enfado en marruecos con feijoo por exigir respuestas a sanchez sobre el sahara y la invasion de ceuta",
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQXJxU3JHQ21VbFBEOTB6Skg4c1BFV0I1WGdFUi1FaVNhLVFGOGJjYzJjUGtjUXdmOU5qNHZxbjBXc1NTY2ZUVmVIeEVIQk9DRUlaLWdEdk9XLTk2cWRQM1k5TENGUzM1RUtuMjN4ckhjTnV6cjJWZTl3cjBjX2VFM1RBZXpHWTdBYkEycnFCMlctWUVTaDFPc0dxZ1FyN2pOQUYxY0ZqU2d5RXlMbnZXOTRSQmN4Y05wZ2F4S1k0Z3RyR2NQendxaTI1QTZaVmphQjMtRzhwVzBDUWlYUFN0OHlyb2p5MjRlYjQwbnh5Vmx5UdIB_AFBVV95cUxOcFAtSzR3Q2drR3pFVGI0dDFXWnJvWk1BQXpDT0JzSkpYLWFSNWloejd0MVFzS2o0QXB6NGQ4VmlIZGk1eGtHSzR3bHZFZnUwanlHUDJXbk9CX1pDR2tVemttcGdSNmE3V0NtcmYyaVdlOEVIY293NnFfZnU4REgtdUdubHNadXNxazN1c2Nzc1BtQ0M1czJHMGl1b1p4YkJnQkdMaDN4ZmdvSUhXU0Q3WTBhLWdTdy1UdGtrWHhDQnFtczByLU1WNThaRlgtWG53MWlmVmFpZFdkTFA2VWZUTUVIREV1Q2VEMURaanpMOVdVRnktdzJ5aHZsSHc",
           "published_at": "2026-12-17T05:35:31Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_75b696fa09145a16",
+          "title": "Elcano descarta un cambio radical en la política española hacia Marruecos con el Gobierno de Feijóo y apunta a Melilla y Ceuta como prioridades",
+          "title_key": "elcano descarta un cambio radical en la politica espanola hacia marruecos con el gobierno de feijoo y apunta a melilla y ceuta como prioridades",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUkVDYklzejMxTHFwYkhUWWpfMlhrTWVTTS1Hanl3UTlTNDlTZVFwOUhQR0l5aVFHTGdwVFFqbmtQX1hoR2swaUNkU3NLdjQ4NUJXMTVaMjdDcHo0WFRqNldNRmM0VmpnbVdPTnh3ZEJtTWxacXJGVFM1eU1sc2lnNFBrTjhNVVFXeGYwYnNKXzRCTHR3VGhXaTV6OURkT1AzY3oyMHpWOVU2eUxYVDY4R256QnF3ODR2RTh1OGEtb2t1N2tPV0gwczZmNkV2Y2xGTW9Md2RpMFpUYUxxU21wQ0tnMVJZcDRCMlF5S0lsTDJ6ai1xSmdtalBB0gH_AUFVX3lxTE11RE9WNHliT1BwMXF0bHkzX0dEV0M2b0s1bUtsR2ZpQi0wRlVBTV9CMEFpb1dybURnblRpTEUwa255TEFqWEJCZDhaZnJyWFVFUGtwdGI5UzhybEMxTnlOU1FUTTdibmhqQ3YycERYVEhzU0xQeFZaOW44ZDZxZXRSRDVWenFYWUNQNU13cHNMNEdBaUFlVFRMV29qa1BFU2lCZTF1WWZqWGtxODdURW9GZGlsb3F3aVRtbFhYQmJ4MW1CZzAyLVU3cUVnUjhGSGZ3U0pIZnlOVERobWMtX2hacFE0cVh5eWtiMW93dVhvNWxLc1gzaGJCMDBvSS16bw",
+          "published_at": "2026-12-19T05:30:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -634,6 +652,134 @@
       "operational_eligible": false
     },
     {
+      "event_id": "evt_e8b0d10337ea1156",
+      "topic": "relations",
+      "first_seen": "2026-12-13T08:00:00Z",
+      "last_seen": "2026-12-13T08:00:00Z",
+      "headline": "Marruecos ante Ceuta: las diferencias entre las crisis migratorias de 2021, 2024 y 2026",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_5ab2813c2a4c6c7f",
+          "title": "Marruecos ante Ceuta: las diferencias entre las crisis migratorias de 2021, 2024 y 2026",
+          "title_key": "marruecos ante ceuta las diferencias entre las crisis migratorias de 2021 2024 y 2026",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MTWZjazFrbXRqa1lWT0daaWJybkVYc1NaWkFsclk2NUVELU9tSjFEM2pxQzhGZi13eE1hblg1SjBHYmZQN00xb2RUM3NSbV9HVnpzejlQZ2RDQVh5LUM3NzFQRlEtN3Zxc2k1aThkZ21sZlY0",
+          "published_at": "2026-12-13T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_15a1438a4483db05",
+      "topic": "relations",
+      "first_seen": "2026-12-10T08:00:00Z",
+      "last_seen": "2026-12-12T10:58:00Z",
+      "headline": "Juan Jesús Vivas, presidente de Ceuta: \"Feijóo ha dejado claro que quiere unas buenas relaciones con Marruecos, pero nuestra soberanía y la de Melilla es irrenunciable\"",
+      "classification": "ANALYSIS",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_7bcfc34d17aa6059",
+          "title": "Ceuta y Sáhara Occidental: ¿qué precio tendrá que pagar Feijóo a Marruecos?",
+          "title_key": "ceuta y sahara occidental que precio tendra que pagar feijoo a marruecos",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdldrSm5aVFNrWlo5cHc4RENnMExjOGIxVnFwOFg5NVJmdGc5eVdXZm5oaDdwNzFjTDduZnZmS2lOamVlODVlb1M4cjBib29wa3RLdzFzOENBei0zWmtvTmpRQkJRbTRDTmdsUkt3WV9Sa0FyMldqcFBZcDVEcWtVZHc5ZGNfUEY1Y3gtZm5CNnVhN0lOalB4QzV1TVpmbnNjNmRJX2NR",
+          "published_at": "2026-12-10T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "ANALYSIS",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_fb3ac81e46e46c3e",
+          "title": "Juan Jesús Vivas, presidente de Ceuta: \"Feijóo ha dejado claro que quiere unas buenas relaciones con Marruecos, pero nuestra soberanía y la de Melilla es irrenunciable\"",
+          "title_key": "juan jesus vivas presidente de ceuta feijoo ha dejado claro que quiere unas buenas relaciones con marruecos pero nuestra soberania y la de melilla es irrenunciable",
+          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPT3otbndWZGxzcVNMM0xISEpZUzFMd2tvcXRkRTIxWDF1ZEUyMUstQ0RRQnlhVEU4ZzltLXV0UUJJQUs1eS1GbnBfa24xV0NWNThUV3N2R1ExOXVFZmRnQW5aMnJfLVhwQU9pSWhxdmZud0pwdHI5UElVX1VCOW5TbGZYSHBFbjFWYS00OVFPUmF4MGxqdWNjUTBQaGxrSDJERnZraXJvSjlNMWVrYnFUaFp1cWpOWWdsYklFanVSZFhLRjYzN05pUFlPdVY4T1VudXNNNHZlTUhFN3h6VXlpQ1AyUEFZaXg2MEJTMUZQOXBwd2JpZnpTTDZHNHQzVnZNT1NaeTFJVXRnN1pncEFmVWx0cUZIeVQzNlY4blNsbVhMQdIBpwJBVV95cUxNLS1XcEpISGdhUVNZTVB4bzFydERicndFaG5keGQwcW9zSnNZNmhqUWo5QVpvM09jeVRtME5TaWtiQU50eFRRaEtSbTU1YWVfU2xWTzIzUk96X1oydnE0R0VjN2thV3JoUFZvZlh6MUc0WlVQOVp0WURhY0l4UGtCVUFRbHN5ZHlyQkxmVE44WDZBZEt0OFBSakFUWExKRjcyUXlsMGJBVHVuN2xHZFA2aC1CNkFCdDdjWFdFZjRoN2NfY1Bmb0dIVVpza0h3X2trWkJyWmx4cVkyZnVXSVd4SENrcWRWcmtWeC1Hem5hNm5UTjBEVjJ4WWtwN095RHdnMkk4N0pjUjdfQ3BqZU1DeXJTWEM2RzRGOTUyVTFiUkpicWlhNzhV",
+          "published_at": "2026-12-10T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_7fbcbb60e53ac619",
+          "title": "Marruecos evita valorar la victoria del PP y destaca las relaciones \"privilegiadas\" con España",
+          "title_key": "marruecos evita valorar la victoria del pp y destaca las relaciones privilegiadas con espana",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObzRxR2lrV0dNUHdjNk1TNWtxRTM5d09jZmlzNmlHSXBQUnZ4alQ4Q2tQdGNQQ1RfT3M2SUZtbFAtQXZDNnN1bXVGQkJhME1rMWhxRUtid211aFNobmJycnJHZTh6RUY5dmJacGRpRUoydmw3X3hfd1I3MWoyZk9qTA",
+          "published_at": "2026-12-12T10:58:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 17,
+      "operational_impact": "CONTEXT",
+      "operational_eligible": false
+    },
+    {
       "event_id": "evt_f630988236207133",
       "topic": "relations",
       "first_seen": "2026-12-10T23:22:00Z",
@@ -741,70 +887,6 @@
       ],
       "importance": 4,
       "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_15a1438a4483db05",
-      "topic": "relations",
-      "first_seen": "2026-12-10T08:00:00Z",
-      "last_seen": "2026-12-10T08:00:00Z",
-      "headline": "Juan Jesús Vivas, presidente de Ceuta: \"Feijóo ha dejado claro que quiere unas buenas relaciones con Marruecos, pero nuestra soberanía y la de Melilla es irrenunciable\"",
-      "classification": "ANALYSIS",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_7bcfc34d17aa6059",
-          "title": "Ceuta y Sáhara Occidental: ¿qué precio tendrá que pagar Feijóo a Marruecos?",
-          "title_key": "ceuta y sahara occidental que precio tendra que pagar feijoo a marruecos",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdldrSm5aVFNrWlo5cHc4RENnMExjOGIxVnFwOFg5NVJmdGc5eVdXZm5oaDdwNzFjTDduZnZmS2lOamVlODVlb1M4cjBib29wa3RLdzFzOENBei0zWmtvTmpRQkJRbTRDTmdsUkt3WV9Sa0FyMldqcFBZcDVEcWtVZHc5ZGNfUEY1Y3gtZm5CNnVhN0lOalB4QzV1TVpmbnNjNmRJX2NR",
-          "published_at": "2026-12-10T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "ANALYSIS",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_fb3ac81e46e46c3e",
-          "title": "Juan Jesús Vivas, presidente de Ceuta: \"Feijóo ha dejado claro que quiere unas buenas relaciones con Marruecos, pero nuestra soberanía y la de Melilla es irrenunciable\"",
-          "title_key": "juan jesus vivas presidente de ceuta feijoo ha dejado claro que quiere unas buenas relaciones con marruecos pero nuestra soberania y la de melilla es irrenunciable",
-          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPT3otbndWZGxzcVNMM0xISEpZUzFMd2tvcXRkRTIxWDF1ZEUyMUstQ0RRQnlhVEU4ZzltLXV0UUJJQUs1eS1GbnBfa24xV0NWNThUV3N2R1ExOXVFZmRnQW5aMnJfLVhwQU9pSWhxdmZud0pwdHI5UElVX1VCOW5TbGZYSHBFbjFWYS00OVFPUmF4MGxqdWNjUTBQaGxrSDJERnZraXJvSjlNMWVrYnFUaFp1cWpOWWdsYklFanVSZFhLRjYzN05pUFlPdVY4T1VudXNNNHZlTUhFN3h6VXlpQ1AyUEFZaXg2MEJTMUZQOXBwd2JpZnpTTDZHNHQzVnZNT1NaeTFJVXRnN1pncEFmVWx0cUZIeVQzNlY4blNsbVhMQdIBpwJBVV95cUxNLS1XcEpISGdhUVNZTVB4bzFydERicndFaG5keGQwcW9zSnNZNmhqUWo5QVpvM09jeVRtME5TaWtiQU50eFRRaEtSbTU1YWVfU2xWTzIzUk96X1oydnE0R0VjN2thV3JoUFZvZlh6MUc0WlVQOVp0WURhY0l4UGtCVUFRbHN5ZHlyQkxmVE44WDZBZEt0OFBSakFUWExKRjcyUXlsMGJBVHVuN2xHZFA2aC1CNkFCdDdjWFdFZjRoN2NfY1Bmb0dIVVpza0h3X2trWkJyWmx4cVkyZnVXSVd4SENrcWRWcmtWeC1Hem5hNm5UTjBEVjJ4WWtwN095RHdnMkk4N0pjUjdfQ3BqZU1DeXJTWEM2RzRGOTUyVTFiUkpicWlhNzhV",
-          "published_at": "2026-12-10T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 17,
-      "operational_impact": "CONTEXT",
       "operational_eligible": false
     },
     {
@@ -1108,125 +1190,6 @@
       "importance": 4,
       "operational_impact": "NONE",
       "operational_eligible": false
-    },
-    {
-      "event_id": "evt_2eb16808042449d2",
-      "topic": "ceuta",
-      "first_seen": "2026-12-05T14:10:00Z",
-      "last_seen": "2026-12-05T14:10:00Z",
-      "headline": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
-      "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "SINGLE_SOURCE",
-      "verification_reason": "Supported by one usable source; independent corroboration is pending.",
-      "sources": [
-        {
-          "source_id": "euronews",
-          "source_name": "Euronews",
-          "source_domain": "euronews.com",
-          "tier": 3,
-          "official": false,
-          "weight": 3.0
-        },
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "euronews",
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_a82697b5ca229fe3",
-          "title": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
-          "title_key": "moroccan spies identified in ceuta a day before mass migrant crossing",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSU9IdWE5M2c4RnM4ZDhpZE5wYWRVSnVRMEhRNmZjWVFYa2M4aTdIQkpTR20xOHN0Wk5ZdzFQdGw5eTNfdXViVGE5UzR3WFFsR3lRcU9GQkMzRkVJcDJjazBxUzVUMHhOeFRIUHBjNnR2R0EyaE9wMVVYc0VaVHhFR1EzdjZYYVBIR05IcXZDS2tJd2ExWDFyYWVWQU5OQmZJTVE3cDFtejNOb0kyYVUxR0RpY3dPOVVTcUVfaXRR",
-          "published_at": "2026-12-04T08:00:00Z",
-          "observed_at": "",
-          "source_id": "euronews",
-          "source_name": "Euronews",
-          "source_domain": "euronews.com",
-          "tier": 3,
-          "official": false,
-          "weight": 3.0,
-          "topic": "ceuta",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_0af768ed2844b7b5",
-          "title": "Spanish police identify suspected Moroccan spies in migrant surge hotspot Ceuta",
-          "title_key": "spanish police identify suspected moroccan spies in migrant surge hotspot ceuta",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTkctWUhJYkNTNE1Ga0V4WnVQWlVfbnVCVTBXaDNjdlM3endTa0xrbFRsQ0lzLW9vdmdWR3NCbE9Ub2E0ZXRKaE9Ib2FpSVNlX1FtaGZtM25DUTJ4dnhKN1hGM0pjRHVXdXRLTzB6azdsRUkxQ2xQOE45LV95dmYtM0o1bjZHVHM",
-          "published_at": "2026-12-05T14:10:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 66,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_0dacb0fd3458c604",
-      "topic": "melilla",
-      "first_seen": "2026-12-05T08:00:00Z",
-      "last_seen": "2026-12-05T08:00:00Z",
-      "headline": "Miguel Marín, vicepresidente de Melilla: \"Creemos que hubo compra de votos; el modus operandi es idéntico al de 2008\"",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_743ed03738e8054d",
-          "title": "Miguel Marín, vicepresidente de Melilla: \"Creemos que hubo compra de votos; el modus operandi es idéntico al de 2008\"",
-          "title_key": "miguel marin vicepresidente de melilla creemos que hubo compra de votos el modus operandi es identico al de 2008",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORDhLRDBIcUh1Wng3LUVBUHMtV2drbFJZYUhrN1Fqbmw0MkoxY1VhSklhMzIwVDN6dlNuWFg4X1ptWEo5LWlfNktwd2ZyZ1RoM2ZUYTh0TUpodVV1LWJXZ2pFa0lPbDgweU85Zzd2X0RyenBUY01zTHFWWjdneG9xeGJwTVZFUXlDYlpfUzBEVm5LeGppNjRzZERLOGVNQ0N3LVdhNXRnc2JEUGlzRFZVODRnMWs2WWJ2Ry0zMGNwbGtCeDh4WHVHd3BRcGZCU3dRbms3WlhBYnRGZERCMElsNU02YzhUSGtsTVJDLVBnZmFEenpF0gGIAkFVX3lxTE5Xdy1BUmpGMTFqZjRLYmp4M21qLUlDd1lZanFMRnNfR1VHLVEwTTJqajQ1b0VoM1B3WVg3M29ncUFuc3J5aVFyWHJtVDU3SDQ2Z0pqUkc0UmVTSjZnc2pJbFh1SVZYUXZqMFRFRmpycHFUZ2E1YWRJMXRxMjdwWnVSNF9YaHdmQmZheEdqR09DaWoySDE4bzhSSHJ2djI1SENzdzF3b3U4ajRaeERyMmxqVWRMRFVRUklERzZXUHVjZHpxMllvQ2t6cTBKNmF0MUhMdW1LZ2t5QUhKTHE5OUFGSklZeXFGajRTY1N5X3ltRkc2Qm1TdTRWTWFOdTVqN0xPTk0xejgzLQ",
-          "published_at": "2026-12-05T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
     }
   ],
   "verification_summary": {
@@ -1234,10 +1197,10 @@
     "CONFIRMED_PRIMARY": 0,
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 1,
-    "SINGLE_SOURCE": 3,
+    "SINGLE_SOURCE": 2,
     "UNCONFIRMED": 16,
-    "TOTAL": 20
+    "TOTAL": 19
   },
   "article_count": 36,
-  "event_count": 20
+  "event_count": 19
 }

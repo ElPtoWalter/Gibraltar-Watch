@@ -1,58 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T23:07:34.625526+00:00",
+  "generated_at": "2026-12-24T03:23:19.499616+00:00",
   "events": [
-    {
-      "event_id": "evt_be320c6629f1f96b",
-      "topic": "traffic",
-      "first_seen": "2026-12-22T11:26:15Z",
-      "last_seen": "2026-12-22T12:41:26Z",
-      "headline": "Suez Canal matches Cape of Good Hope route in containership traffic",
-      "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_2d11aa553c6b9859",
-          "title": "Suez Canal matches Cape of Good Hope route in containership traffic",
-          "title_key": "suez canal matches cape of good hope route in containership traffic",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMEhhcWpvV29hM0U0SWVMMG1JaXpxZ0g4WlpsYWYxLTg2TEFHdlJPN1p5N3liS2Z2cTJ5cmZoRUk2ZDlmbUZlR2lXTzhTQU1wanRzTGJSUmFyZng1dHFxUW9vNEJ6YXNaRlV4aDVvZU9SeWdGUEl6dlRGbGwyYXAtVFZITVRsZjdSbkxoZzRRMFpUZndFNlE",
-          "published_at": "2026-12-22T12:41:26Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "traffic",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 55,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
     {
       "event_id": "evt_eba63573bed1e59a",
       "topic": "ports",
       "first_seen": "2026-12-21T06:09:13Z",
-      "last_seen": "2026-12-22T11:09:45Z",
+      "last_seen": "2026-12-23T14:26:00Z",
       "headline": "El Puerto de Algeciras superará por primera vez en un año los 500.000 camiones en la línea con Tánger Med",
       "classification": "OPERATIONAL_SIGNAL",
       "verification_status": "SINGLE_SOURCE",
@@ -241,9 +195,73 @@
           "classification": "OPERATIONAL_SIGNAL",
           "signal": "",
           "description": ""
+        },
+        {
+          "article_id": "art_7cc748b428a61c63",
+          "title": "El Puerto de Algeciras espera un tráfico récord de camiones entre España y Marruecos",
+          "title_key": "el puerto de algeciras espera un trafico record de camiones entre espana y marruecos",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONE8yU25vNm96cEZqTzBXX0NtMVF6VVB5VVZ4MFpFTGhMdmFxcnhxcDJwSTVoMlhZNUs5VVdNVWJFWVFaZEpIc0NEYTBnX1ZDNFhEZVJJaWhnMVNxUkt3R0hoSGd3cXBkTFZTTVdyN0FxVVYzSl8yNk9DU0Rwb09ZbDdUNTdNSktlN0tIZ1pZSlFITHJOV1ZUekZaZ0xUWlZ3S2hIR1J5elFlMHliSUFCM3pWMENNZjNwTXN0dXdlYWNPb1gwR3lKaDU3cnJYUQ",
+          "published_at": "2026-12-23T14:26:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ports",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "",
+          "description": ""
         }
       ],
       "importance": 66,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_be320c6629f1f96b",
+      "topic": "traffic",
+      "first_seen": "2026-12-22T11:26:15Z",
+      "last_seen": "2026-12-22T12:41:26Z",
+      "headline": "Suez Canal matches Cape of Good Hope route in containership traffic",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_2d11aa553c6b9859",
+          "title": "Suez Canal matches Cape of Good Hope route in containership traffic",
+          "title_key": "suez canal matches cape of good hope route in containership traffic",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMEhhcWpvV29hM0U0SWVMMG1JaXpxZ0g4WlpsYWYxLTg2TEFHdlJPN1p5N3liS2Z2cTJ5cmZoRUk2ZDlmbUZlR2lXTzhTQU1wanRzTGJSUmFyZng1dHFxUW9vNEJ6YXNaRlV4aDVvZU9SeWdGUEl6dlRGbGwyYXAtVFZITVRsZjdSbkxoZzRRMFpUZndFNlE",
+          "published_at": "2026-12-22T12:41:26Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "traffic",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 55,
       "operational_impact": "POTENTIAL",
       "operational_eligible": false
     },
@@ -455,57 +473,11 @@
       ],
       "articles": [
         {
-          "article_id": "art_75b696fa09145a16",
-          "title": "Elcano descarta un cambio radical en la política española hacia Marruecos con el Gobierno de Feijóo y apunta a Melilla y Ceuta como prioridades",
-          "title_key": "elcano descarta un cambio radical en la politica espanola hacia marruecos con el gobierno de feijoo y apunta a melilla y ceuta como prioridades",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUkVDYklzejMxTHFwYkhUWWpfMlhrTWVTTS1Hanl3UTlTNDlTZVFwOUhQR0l5aVFHTGdwVFFqbmtQX1hoR2swaUNkU3NLdjQ4NUJXMTVaMjdDcHo0WFRqNldNRmM0VmpnbVdPTnh3ZEJtTWxacXJGVFM1eU1sc2lnNFBrTjhNVVFXeGYwYnNKXzRCTHR3VGhXaTV6OURkT1AzY3oyMHpWOVU2eUxYVDY4R256QnF3ODR2RTh1OGEtb2t1N2tPV0gwczZmNkV2Y2xGTW9Md2RpMFpUYUxxU21wQ0tnMVJZcDRCMlF5S0lsTDJ6ai1xSmdtalBB0gH_AUFVX3lxTE11RE9WNHliT1BwMXF0bHkzX0dEV0M2b0s1bUtsR2ZpQi0wRlVBTV9CMEFpb1dybURnblRpTEUwa255TEFqWEJCZDhaZnJyWFVFUGtwdGI5UzhybEMxTnlOU1FUTTdibmhqQ3YycERYVEhzU0xQeFZaOW44ZDZxZXRSRDVWenFYWUNQNU13cHNMNEdBaUFlVFRMV29qa1BFU2lCZTF1WWZqWGtxODdURW9GZGlsb3F3aVRtbFhYQmJ4MW1CZzAyLVU3cUVnUjhGSGZ3U0pIZnlOVERobWMtX2hacFE0cVh5eWtiMW93dVhvNWxLc1gzaGJCMDBvSS16bw",
-          "published_at": "2026-12-19T05:30:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_464f2cb98748c73f",
-      "topic": "relations",
-      "first_seen": "2026-12-14T13:35:10Z",
-      "last_seen": "2026-12-17T05:35:31Z",
-      "headline": "Feijóo pone sobre la mesa la relación con Marruecos tras la invasión de Ceuta en su reunión con Sánchez",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_2862860ba84c6b79",
-          "title": "Feijóo pone sobre la mesa la relación con Marruecos tras la invasión de Ceuta en su reunión con Sánchez",
-          "title_key": "feijoo pone sobre la mesa la relacion con marruecos tras la invasion de ceuta en su reunion con sanchez",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONC1wMnJzR3hKeTd1ZTJhQ2xhcmVuQnVvRUtsb1NOOWwxN2hMU2dqM3B0NHNCblhqbU44aFNtLUlwcnFVQmZHQjJtV0NNMEtTa3lQdzVBeHJqU3owRXVJUTEtOWFNZGwyLWgtNWxNNjJKeWthYi1JRjZvMFBWSjV0amR4Wkw3X0tjYUt5R1I2b3dUbUdaekUwQWlEWDVzNGVUS2FQOGYzWHdUZjhvNlpERFMwTm5iRWFRZVE",
-          "published_at": "2026-12-14T13:35:10Z",
+          "article_id": "art_b091438de5be9f5a",
+          "title": "Enfado en Marruecos con Feijóo por exigir respuestas a Sánchez sobre el Sáhara y la invasión de Ceuta",
+          "title_key": "enfado en marruecos con feijoo por exigir respuestas a sanchez sobre el sahara y la invasion de ceuta",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQXJxU3JHQ21VbFBEOTB6Skg4c1BFV0I1WGdFUi1FaVNhLVFGOGJjYzJjUGtjUXdmOU5qNHZxbjBXc1NTY2ZUVmVIeEVIQk9DRUlaLWdEdk9XLTk2cWRQM1k5TENGUzM1RUtuMjN4ckhjTnV6cjJWZTl3cjBjX2VFM1RBZXpHWTdBYkEycnFCMlctWUVTaDFPc0dxZ1FyN2pOQUYxY0ZqU2d5RXlMbnZXOTRSQmN4Y05wZ2F4S1k0Z3RyR2NQendxaTI1QTZaVmphQjMtRzhwVzBDUWlYUFN0OHlyb2p5MjRlYjQwbnh5Vmx5UdIB_AFBVV95cUxOcFAtSzR3Q2drR3pFVGI0dDFXWnJvWk1BQXpDT0JzSkpYLWFSNWloejd0MVFzS2o0QXB6NGQ4VmlIZGk1eGtHSzR3bHZFZnUwanlHUDJXbk9CX1pDR2tVemttcGdSNmE3V0NtcmYyaVdlOEVIY293NnFfZnU4REgtdUdubHNadXNxazN1c2Nzc1BtQ0M1czJHMGl1b1p4YkJnQkdMaDN4ZmdvSUhXU0Q3WTBhLWdTdy1UdGtrWHhDQnFtczByLU1WNThaRlgtWG53MWlmVmFpZFdkTFA2VWZUTUVIREV1Q2VEMURaanpMOVdVRnktdzJ5aHZsSHc",
+          "published_at": "2026-12-17T05:35:31Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -519,11 +491,11 @@
           "description": ""
         },
         {
-          "article_id": "art_b091438de5be9f5a",
-          "title": "Enfado en Marruecos con Feijóo por exigir respuestas a Sánchez sobre el Sáhara y la invasión de Ceuta",
-          "title_key": "enfado en marruecos con feijoo por exigir respuestas a sanchez sobre el sahara y la invasion de ceuta",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQXJxU3JHQ21VbFBEOTB6Skg4c1BFV0I1WGdFUi1FaVNhLVFGOGJjYzJjUGtjUXdmOU5qNHZxbjBXc1NTY2ZUVmVIeEVIQk9DRUlaLWdEdk9XLTk2cWRQM1k5TENGUzM1RUtuMjN4ckhjTnV6cjJWZTl3cjBjX2VFM1RBZXpHWTdBYkEycnFCMlctWUVTaDFPc0dxZ1FyN2pOQUYxY0ZqU2d5RXlMbnZXOTRSQmN4Y05wZ2F4S1k0Z3RyR2NQendxaTI1QTZaVmphQjMtRzhwVzBDUWlYUFN0OHlyb2p5MjRlYjQwbnh5Vmx5UdIB_AFBVV95cUxOcFAtSzR3Q2drR3pFVGI0dDFXWnJvWk1BQXpDT0JzSkpYLWFSNWloejd0MVFzS2o0QXB6NGQ4VmlIZGk1eGtHSzR3bHZFZnUwanlHUDJXbk9CX1pDR2tVemttcGdSNmE3V0NtcmYyaVdlOEVIY293NnFfZnU4REgtdUdubHNadXNxazN1c2Nzc1BtQ0M1czJHMGl1b1p4YkJnQkdMaDN4ZmdvSUhXU0Q3WTBhLWdTdy1UdGtrWHhDQnFtczByLU1WNThaRlgtWG53MWlmVmFpZFdkTFA2VWZUTUVIREV1Q2VEMURaanpMOVdVRnktdzJ5aHZsSHc",
-          "published_at": "2026-12-17T05:35:31Z",
+          "article_id": "art_75b696fa09145a16",
+          "title": "Elcano descarta un cambio radical en la política española hacia Marruecos con el Gobierno de Feijóo y apunta a Melilla y Ceuta como prioridades",
+          "title_key": "elcano descarta un cambio radical en la politica espanola hacia marruecos con el gobierno de feijoo y apunta a melilla y ceuta como prioridades",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUkVDYklzejMxTHFwYkhUWWpfMlhrTWVTTS1Hanl3UTlTNDlTZVFwOUhQR0l5aVFHTGdwVFFqbmtQX1hoR2swaUNkU3NLdjQ4NUJXMTVaMjdDcHo0WFRqNldNRmM0VmpnbVdPTnh3ZEJtTWxacXJGVFM1eU1sc2lnNFBrTjhNVVFXeGYwYnNKXzRCTHR3VGhXaTV6OURkT1AzY3oyMHpWOVU2eUxYVDY4R256QnF3ODR2RTh1OGEtb2t1N2tPV0gwczZmNkV2Y2xGTW9Md2RpMFpUYUxxU21wQ0tnMVJZcDRCMlF5S0lsTDJ6ai1xSmdtalBB0gH_AUFVX3lxTE11RE9WNHliT1BwMXF0bHkzX0dEV0M2b0s1bUtsR2ZpQi0wRlVBTV9CMEFpb1dybURnblRpTEUwa255TEFqWEJCZDhaZnJyWFVFUGtwdGI5UzhybEMxTnlOU1FUTTdibmhqQ3YycERYVEhzU0xQeFZaOW44ZDZxZXRSRDVWenFYWUNQNU13cHNMNEdBaUFlVFRMV29qa1BFU2lCZTF1WWZqWGtxODdURW9GZGlsb3F3aVRtbFhYQmJ4MW1CZzAyLVU3cUVnUjhGSGZ3U0pIZnlOVERobWMtX2hacFE0cVh5eWtiMW93dVhvNWxLc1gzaGJCMDBvSS16bw",
+          "published_at": "2026-12-19T05:30:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -578,52 +550,6 @@
           "official": false,
           "weight": 1.0,
           "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_e8b0d10337ea1156",
-      "topic": "relations",
-      "first_seen": "2026-12-13T08:00:00Z",
-      "last_seen": "2026-12-13T08:00:00Z",
-      "headline": "Marruecos ante Ceuta: las diferencias entre las crisis migratorias de 2021, 2024 y 2026",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_5ab2813c2a4c6c7f",
-          "title": "Marruecos ante Ceuta: las diferencias entre las crisis migratorias de 2021, 2024 y 2026",
-          "title_key": "marruecos ante ceuta las diferencias entre las crisis migratorias de 2021 2024 y 2026",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MTWZjazFrbXRqa1lWT0daaWJybkVYc1NaWkFsclk2NUVELU9tSjFEM2pxQzhGZi13eE1hblg1SjBHYmZQN00xb2RUM3NSbV9HVnpzejlQZ2RDQVh5LUM3NzFQRlEtN3Zxc2k1aThkZ21sZlY0",
-          "published_at": "2026-12-13T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
@@ -1114,7 +1040,7 @@
       "topic": "ceuta",
       "first_seen": "2026-12-05T14:10:00Z",
       "last_seen": "2026-12-05T14:10:00Z",
-      "headline": "Moroccan spies identified in Ceuta a day before mass migrant crossing",
+      "headline": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
       "classification": "OPERATIONAL_SIGNAL",
       "verification_status": "SINGLE_SOURCE",
       "verification_reason": "Supported by one usable source; independent corroboration is pending.",
@@ -1143,7 +1069,7 @@
       "articles": [
         {
           "article_id": "art_a82697b5ca229fe3",
-          "title": "Moroccan spies identified in Ceuta a day before mass migrant crossing",
+          "title": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
           "title_key": "moroccan spies identified in ceuta a day before mass migrant crossing",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSU9IdWE5M2c4RnM4ZDhpZE5wYWRVSnVRMEhRNmZjWVFYa2M4aTdIQkpTR20xOHN0Wk5ZdzFQdGw5eTNfdXViVGE5UzR3WFFsR3lRcU9GQkMzRkVJcDJjazBxUzVUMHhOeFRIUHBjNnR2R0EyaE9wMVVYc0VaVHhFR1EzdjZYYVBIR05IcXZDS2tJd2ExWDFyYWVWQU5OQmZJTVE3cDFtejNOb0kyYVUxR0RpY3dPOVVTcUVfaXRR",
           "published_at": "2026-12-04T08:00:00Z",
@@ -1227,6 +1153,52 @@
       "importance": 4,
       "operational_impact": "NONE",
       "operational_eligible": false
+    },
+    {
+      "event_id": "evt_cbb9483c9ba37b74",
+      "topic": "melilla",
+      "first_seen": "2026-12-04T08:00:00Z",
+      "last_seen": "2026-12-04T08:00:00Z",
+      "headline": "Cobrar ayudas en España y vivir en Marruecos: el chollo de los marroquíes que votaron al PSOE en Melilla",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_a7da971bcfef1764",
+          "title": "Cobrar ayudas en España y vivir en Marruecos: el chollo de los marroquíes que votaron al PSOE en Melilla",
+          "title_key": "cobrar ayudas en espana y vivir en marruecos el chollo de los marroquies que votaron al psoe en melilla",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSTZHMHdUbmJaQjY0NUVkOEROLTFENVFUeWI5cUFFU1lBYVRuTHhQU3RmM0ZERXFhQkdqcW4yLXgwWlVkZW9oYUlkNFBjOGM5SVp3aFdlXy02LTUwQmgwb0xSUlMwcGRTLUN6bmVvNXI2T2c3X0d2YUdzeDJpZEl1VW5RTlJyWGROT284NktvNmVxa0hHNXRSbk4tVlpKZ2JmOWc0bDBJRFc2ZkViWWNIQ0pQSGlfcURoZUFSbzMwSUczaWxpMkRBWDR4SjBmaml5XzV4V1N2em5ra1FqckVHUnJfY1NxNlpiY0RoOU12aWRaTVdNQWlzOGwzbXZKQdIBiAJBVV95cUxNRHVKbU5Ea0NEQWhQMlp4MmltY3FxNURkTlgxSHJ6YWRCdHlabTk0NjI1WnpmWm5jYWM4WnIyaGFodVRXYXhsTjJjT1hkLWVKY1U1VTQ0ZlZSRkVRbGhfMVpVRFpqblBHaXhIVUVnMVREcWctQkFCYmhpY01nWVhXazNZM051Y1ZObGpKdFI2cTJnSEs0RklXd0oyUVNONzBHY3dwa3dhUDhzb1RtdHNTZjZLaTVhUDVlQlBwOF9DU0JDOTB2TG16NWY0VXZ5cklaLVJtUmZfaWFVTHVPMVFHNmtaMHJoUjlKcEd3ZHFRcGQ2SjhvTllJcEN3b2hkYUdTUWFpOGZ5cVM",
+          "published_at": "2026-12-04T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
     }
   ],
   "verification_summary": {
@@ -1235,9 +1207,9 @@
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 1,
     "SINGLE_SOURCE": 3,
-    "UNCONFIRMED": 16,
-    "TOTAL": 20
+    "UNCONFIRMED": 15,
+    "TOTAL": 19
   },
   "article_count": 36,
-  "event_count": 20
+  "event_count": 19
 }

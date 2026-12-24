@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T11:37:39Z",
+  "generated_at": "2026-12-24T13:53:04Z",
   "state": {
     "code": "watch",
     "label_es": "VIGILANCIA",
@@ -45,8 +45,8 @@
     "ope_passengers_day": 59877,
     "ope_vehicles_day": 15464,
     "ope_rotations_day": 179,
-    "diary_date": "2026-12-23",
-    "diary_source_count": 5
+    "diary_date": "2026-12-24",
+    "diary_source_count": 2
   },
   "anomalies": [],
   "changes": {
@@ -60,24 +60,24 @@
   },
   "health": {
     "overall": "HEALTHY",
-    "generated_at": "2026-12-24T11:37:39Z"
+    "generated_at": "2026-12-24T13:53:04Z"
   },
   "latest_diary": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "headline": "Puertos y logística: qué aportan los titulares y qué falta comprobar",
-    "summary": "Selección automática de 5 referencias de 5 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
-    "published_at": "2026-12-23T14:47+01:00",
-    "updated_at": "2026-12-23T14:47+01:00",
-    "source_count": 5,
+    "summary": "Selección automática de 2 referencias de 2 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
+    "published_at": "2026-12-24T14:53+01:00",
+    "updated_at": "2026-12-24T14:53+01:00",
+    "source_count": 2,
     "indexable": false,
     "edition_label": "Cuaderno portuario",
     "edition_slug": "ports",
-    "fingerprint": "00e93564a9259f5cfcb1",
+    "fingerprint": "d86a75f4cfdb6aebbfad",
     "editor_engine": "rules",
-    "editor_assistant_status": "gemini-http-503",
-    "assistant_status": "gemini-http-503",
+    "editor_assistant_status": "gemini-validation-es",
+    "assistant_status": "gemini-validation-es",
     "validator_version": 2,
-    "factual_packet_hash": "d4b3114d70209b5918e52ced717b11522aa0abe1869c2771d7690134359dc0b5",
+    "factual_packet_hash": "2e47f1c670e738d6af4d51124b7998a473ce8a720c95360d456de417e6b84576",
     "event_ids": [
       "evt_eba63573bed1e59a",
       "evt_f630988236207133",
@@ -90,7 +90,7 @@
       "rtve",
       "unknown"
     ],
-    "timestamp": "2026-12-23T13:47:56.009007+00:00",
+    "timestamp": "2026-12-24T13:53:02.656413+00:00",
     "fallback_used": true,
     "verification_summary": {
       "CONFIRMED_MULTI_SOURCE": 0,
@@ -98,10 +98,10 @@
       "CONFLICTING": 0,
       "DECLARATION_ONLY": 1,
       "SINGLE_SOURCE": 3,
-      "UNCONFIRMED": 17,
-      "TOTAL": 21
+      "UNCONFIRMED": 16,
+      "TOTAL": 20
     },
-    "date_label": "2026-12-23",
+    "date_label": "2026-12-24",
     "slug": "actual.html"
   },
   "latest_ope": {

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T18:51:33.708365+00:00",
+  "generated_at": "2026-12-24T23:31:41.358300+00:00",
   "events": [
     {
       "event_id": "evt_21e38251bee6a143",
@@ -171,6 +171,24 @@
           "description": ""
         },
         {
+          "article_id": "art_7f37b4a1ebb4d4df",
+          "title": "El tráfico del puerto de Algeciras crece un 1,2% entre enero y noviembre de 2026",
+          "title_key": "el trafico del puerto de algeciras crece un 1 2 entre enero y noviembre de 2026",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb1ZTLVFoVjZwU0ZXTXdxYU5lcU9WbW1BYi1pMDM0VFU1Q1NSLWhTdlpJMVRfQTU4cV8yNkZraF9DSDg2bFRJVjJwWTVPbUktRndudHpEX1l3YVljVkxmdElPTzRGOXEyZXRjN3NoNVlfOVItalp1MkxDV2pkS2xBLUxNaVQ2ZjNkOHVKbWIxU2ZyUDVFMDk2cU1Sdmc2aV9Mcm1HRlBQaXNvUzJWbHRvclRHd1dSY2pWb3ZnUmdsVi13emVJWDljQ2Nld21YMDRTdkhTODJDNjRzTmdnbmhqOUJSM3lDVERqdEVfdQ",
+          "published_at": "2026-12-21T12:49:56Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ports",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "",
+          "description": ""
+        },
+        {
           "article_id": "art_33a94cc8673f8370",
           "title": "La línea Algeciras-Tánger Med se encamina a superar por primera vez los 500.000 camiones en un año",
           "title_key": "la linea algeciras tanger med se encamina a superar por primera vez los 500 000 camiones en un ano",
@@ -225,24 +243,6 @@
           "description": ""
         },
         {
-          "article_id": "art_80d7dccd6ec60ffb",
-          "title": "Tánger Med: dónde está, terminales, tráfico y ferris",
-          "title_key": "tanger med donde esta terminales trafico y ferris",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5idkZYeWJ3WmpxSmRTSkJ0a0ZmeTB6c3hzTm9WZ2dseVJVcmNWNDdSWmpMM2dGak9CeUxadVU3SWxJYks3akJOM2JVR21qaGQ1TUllb3hIMERydlpmYVRiZFBR",
-          "published_at": "2026-12-22T11:09:45Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ports",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "",
-          "description": ""
-        },
-        {
           "article_id": "art_7cc748b428a61c63",
           "title": "El Puerto de Algeciras espera un tráfico récord de camiones entre España y Marruecos",
           "title_key": "el puerto de algeciras espera un trafico record de camiones entre espana y marruecos",
@@ -263,52 +263,6 @@
       ],
       "importance": 66,
       "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_e03dbfb362ec902a",
-      "topic": "traffic",
-      "first_seen": "2026-12-22T15:18:32Z",
-      "last_seen": "2026-12-22T15:18:32Z",
-      "headline": "Ten African Security Trends from 2026 in Graphics",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_24c51463d0ff633f",
-          "title": "Ten African Security Trends from 2026 in Graphics",
-          "title_key": "ten african security trends from 2026 in graphics",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMTZlS0lRWjJwVVBYa0RfcTJEb3RLdGxpcTRsSktXallCczh3YUo3R0ZSTERWSHFUT0NudHFqTEhkUFA3VTU2a3FSWThYRjRmX2R3U1BIVk44cmZ6SFFWdXVEYnBPS19XOFJOUVp3a295QjNUcEEtdjY5T0I5c014UVdHdVJIR1dKdTl5bjZR",
-          "published_at": "2026-12-22T15:18:32Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "traffic",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
       "operational_eligible": false
     },
     {
@@ -560,52 +514,6 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_230c532cbf032316",
-      "topic": "melilla",
-      "first_seen": "2026-12-16T17:42:07Z",
-      "last_seen": "2026-12-16T17:42:07Z",
-      "headline": "Exigencias para cruzar la frontera entre Ceuta y Marruecos: de los 1.000 euros al seguro médico",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_5cdc1ae515ad79e0",
-          "title": "Exigencias para cruzar la frontera entre Ceuta y Marruecos: de los 1.000 euros al seguro médico",
-          "title_key": "exigencias para cruzar la frontera entre ceuta y marruecos de los 1 000 euros al seguro medico",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ2lIUWdad3RLWnBZUDNDcnh0V1ROa3FoSVF6VzMyZFJVTTItM1Z5T2dkbmFSMDNTRG5JOUdBeEM3YXcwSWFuaWRZQmEySXU3VVpRQlN0SHhzdTRzU3hiX2lqM2IwWDhhUS1PUnQyMURxbjY0ajk2LXNFZW1sb2tjclpsWFdqcjJZbDdsVUJlUDducXpVZTM4T0syT2dndDhMQzk4bEhKWmFkUUNycXZmMXVRdS1lem5VLW9sOHVIYkRjS3c",
-          "published_at": "2026-12-16T17:42:07Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
       "event_id": "evt_ad7017926ae1fbf3",
       "topic": "ceuta",
       "first_seen": "2026-12-16T09:34:54Z",
@@ -652,11 +560,11 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_e8b0d10337ea1156",
-      "topic": "relations",
-      "first_seen": "2026-12-13T08:00:00Z",
-      "last_seen": "2026-12-13T08:00:00Z",
-      "headline": "Marruecos ante Ceuta: las diferencias entre las crisis migratorias de 2021, 2024 y 2026",
+      "event_id": "evt_230c532cbf032316",
+      "topic": "melilla",
+      "first_seen": "2026-12-16T17:42:07Z",
+      "last_seen": "2026-12-16T08:00:00Z",
+      "headline": "Exigencias para cruzar la frontera entre Ceuta y Marruecos: de los 1.000 euros al seguro médico",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -675,11 +583,11 @@
       ],
       "articles": [
         {
-          "article_id": "art_5ab2813c2a4c6c7f",
-          "title": "Marruecos ante Ceuta: las diferencias entre las crisis migratorias de 2021, 2024 y 2026",
-          "title_key": "marruecos ante ceuta las diferencias entre las crisis migratorias de 2021 2024 y 2026",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MTWZjazFrbXRqa1lWT0daaWJybkVYc1NaWkFsclk2NUVELU9tSjFEM2pxQzhGZi13eE1hblg1SjBHYmZQN00xb2RUM3NSbV9HVnpzejlQZ2RDQVh5LUM3NzFQRlEtN3Zxc2k1aThkZ21sZlY0",
-          "published_at": "2026-12-13T08:00:00Z",
+          "article_id": "art_5cdc1ae515ad79e0",
+          "title": "Exigencias para cruzar la frontera entre Ceuta y Marruecos: de los 1.000 euros al seguro médico",
+          "title_key": "exigencias para cruzar la frontera entre ceuta y marruecos de los 1 000 euros al seguro medico",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ2lIUWdad3RLWnBZUDNDcnh0V1ROa3FoSVF6VzMyZFJVTTItM1Z5T2dkbmFSMDNTRG5JOUdBeEM3YXcwSWFuaWRZQmEySXU3VVpRQlN0SHhzdTRzU3hiX2lqM2IwWDhhUS1PUnQyMURxbjY0ajk2LXNFZW1sb2tjclpsWFdqcjJZbDdsVUJlUDducXpVZTM4T0syT2dndDhMQzk4bEhKWmFkUUNycXZmMXVRdS1lem5VLW9sOHVIYkRjS3c",
+          "published_at": "2026-12-16T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -687,7 +595,7 @@
           "tier": 1,
           "official": false,
           "weight": 1.0,
-          "topic": "relations",
+          "topic": "melilla",
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
@@ -776,52 +684,6 @@
         }
       ],
       "importance": 17,
-      "operational_impact": "CONTEXT",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_f630988236207133",
-      "topic": "relations",
-      "first_seen": "2026-12-10T23:22:00Z",
-      "last_seen": "2026-12-11T08:00:00Z",
-      "headline": "Marruecos mantiene su silencio sobre las elecciones en España - RTVE.es",
-      "classification": "FACT",
-      "verification_status": "SINGLE_SOURCE",
-      "verification_reason": "Supported by one usable source; independent corroboration is pending.",
-      "sources": [
-        {
-          "source_id": "rtve",
-          "source_name": "RTVE",
-          "source_domain": "rtve.es",
-          "tier": 4,
-          "official": false,
-          "weight": 4.0
-        }
-      ],
-      "source_ids": [
-        "rtve"
-      ],
-      "articles": [
-        {
-          "article_id": "art_32e1fb1e4219bc1e",
-          "title": "Marruecos mantiene su silencio sobre las elecciones en España - RTVE.es",
-          "title_key": "marruecos mantiene su silencio sobre las elecciones en espana",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUlRnekFKc0w3aDdFNzI5YXRKdHJkaGU0MjFmamlkMjdBeGVyNnFXbTFmNmd0SVBDWTI1ZFdHMHZsWGQta1BtVXVWci1JdURCcHZnem9fdmdMeWtJaTlNY2haXzVzY2ZuaEZtbkdlX1ZobzBPb0dkRG1UUWxTVGJZSW1uXzhDMjJCaF9IcGZZbU94UjNYQU9QbGV4dXJOSXowdWpNbUtidXpvSmVEczhQVExwbmw3NmJkNUpwbVpiekt4aEc1ZTJGRzR0Z2lLbHhuWXFrQXVySm5tNTUzZnR0Tm9DSQ",
-          "published_at": "2026-12-11T08:00:00Z",
-          "observed_at": "",
-          "source_id": "rtve",
-          "source_name": "RTVE",
-          "source_domain": "rtve.es",
-          "tier": 4,
-          "official": false,
-          "weight": 4.0,
-          "topic": "relations",
-          "classification": "FACT",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 43,
       "operational_impact": "CONTEXT",
       "operational_eligible": false
     },
@@ -1190,6 +1052,125 @@
       "importance": 4,
       "operational_impact": "NONE",
       "operational_eligible": false
+    },
+    {
+      "event_id": "evt_a5c01de79de914ce",
+      "topic": "ceuta",
+      "first_seen": "2026-12-04T08:00:00Z",
+      "last_seen": "2026-12-05T14:10:00Z",
+      "headline": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "SINGLE_SOURCE",
+      "verification_reason": "Supported by one usable source; independent corroboration is pending.",
+      "sources": [
+        {
+          "source_id": "euronews",
+          "source_name": "Euronews",
+          "source_domain": "euronews.com",
+          "tier": 3,
+          "official": false,
+          "weight": 3.0
+        },
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "euronews",
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_a82697b5ca229fe3",
+          "title": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
+          "title_key": "moroccan spies identified in ceuta a day before mass migrant crossing",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSU9IdWE5M2c4RnM4ZDhpZE5wYWRVSnVRMEhRNmZjWVFYa2M4aTdIQkpTR20xOHN0Wk5ZdzFQdGw5eTNfdXViVGE5UzR3WFFsR3lRcU9GQkMzRkVJcDJjazBxUzVUMHhOeFRIUHBjNnR2R0EyaE9wMVVYc0VaVHhFR1EzdjZYYVBIR05IcXZDS2tJd2ExWDFyYWVWQU5OQmZJTVE3cDFtejNOb0kyYVUxR0RpY3dPOVVTcUVfaXRR",
+          "published_at": "2026-12-04T08:00:00Z",
+          "observed_at": "",
+          "source_id": "euronews",
+          "source_name": "Euronews",
+          "source_domain": "euronews.com",
+          "tier": 3,
+          "official": false,
+          "weight": 3.0,
+          "topic": "ceuta",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_0af768ed2844b7b5",
+          "title": "Spanish police identify suspected Moroccan spies in migrant surge hotspot Ceuta",
+          "title_key": "spanish police identify suspected moroccan spies in migrant surge hotspot ceuta",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTkctWUhJYkNTNE1Ga0V4WnVQWlVfbnVCVTBXaDNjdlM3endTa0xrbFRsQ0lzLW9vdmdWR3NCbE9Ub2E0ZXRKaE9Ib2FpSVNlX1FtaGZtM25DUTJ4dnhKN1hGM0pjRHVXdXRLTzB6azdsRUkxQ2xQOE45LV95dmYtM0o1bjZHVHM",
+          "published_at": "2026-12-05T14:10:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 66,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_0dacb0fd3458c604",
+      "topic": "melilla",
+      "first_seen": "2026-12-05T08:00:00Z",
+      "last_seen": "2026-12-05T08:00:00Z",
+      "headline": "Miguel Marín, vicepresidente de Melilla: \"Creemos que hubo compra de votos; el modus operandi es idéntico al de 2008\"",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_743ed03738e8054d",
+          "title": "Miguel Marín, vicepresidente de Melilla: \"Creemos que hubo compra de votos; el modus operandi es idéntico al de 2008\"",
+          "title_key": "miguel marin vicepresidente de melilla creemos que hubo compra de votos el modus operandi es identico al de 2008",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORDhLRDBIcUh1Wng3LUVBUHMtV2drbFJZYUhrN1Fqbmw0MkoxY1VhSklhMzIwVDN6dlNuWFg4X1ptWEo5LWlfNktwd2ZyZ1RoM2ZUYTh0TUpodVV1LWJXZ2pFa0lPbDgweU85Zzd2X0RyenBUY01zTHFWWjdneG9xeGJwTVZFUXlDYlpfUzBEVm5LeGppNjRzZERLOGVNQ0N3LVdhNXRnc2JEUGlzRFZVODRnMWs2WWJ2Ry0zMGNwbGtCeDh4WHVHd3BRcGZCU3dRbms3WlhBYnRGZERCMElsNU02YzhUSGtsTVJDLVBnZmFEenpF0gGIAkFVX3lxTE5Xdy1BUmpGMTFqZjRLYmp4M21qLUlDd1lZanFMRnNfR1VHLVEwTTJqajQ1b0VoM1B3WVg3M29ncUFuc3J5aVFyWHJtVDU3SDQ2Z0pqUkc0UmVTSjZnc2pJbFh1SVZYUXZqMFRFRmpycHFUZ2E1YWRJMXRxMjdwWnVSNF9YaHdmQmZheEdqR09DaWoySDE4bzhSSHJ2djI1SENzdzF3b3U4ajRaeERyMmxqVWRMRFVRUklERzZXUHVjZHpxMllvQ2t6cTBKNmF0MUhMdW1LZ2t5QUhKTHE5OUFGSklZeXFGajRTY1N5X3ltRkc2Qm1TdTRWTWFOdTVqN0xPTk0xejgzLQ",
+          "published_at": "2026-12-05T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
     }
   ],
   "verification_summary": {
@@ -1198,9 +1179,9 @@
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 1,
     "SINGLE_SOURCE": 2,
-    "UNCONFIRMED": 16,
-    "TOTAL": 19
+    "UNCONFIRMED": 15,
+    "TOTAL": 18
   },
   "article_count": 36,
-  "event_count": 19
+  "event_count": 18
 }

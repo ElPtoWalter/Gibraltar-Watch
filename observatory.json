@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T06:16:54Z",
+  "generated_at": "2026-12-25T13:46:12Z",
   "state": {
     "code": "watch",
     "label_es": "VIGILANCIA",
     "color": "yellow",
     "severity": 1,
-    "summary_es": "La situación requiere seguimiento, pero no aparecen señales suficientes para elevar el nivel operativo.",
+    "summary_es": "La situación requiere seguimiento, pero no aparecen señales suficientes para elevar el nivel operativo. Parte de las fuentes necesita actualización, por lo que la lectura debe interpretarse con cautela.",
     "layers": {
       "maritime": {
         "value": "SIN CONFIRMACIÓN RECIENTE",
@@ -26,8 +26,11 @@
       }
     },
     "confidence": "BAJA",
-    "confidence_explanation_es": "Confianza baja: la información disponible no permite una corroboración reciente suficiente.",
-    "sources_pending": [],
+    "confidence_explanation_es": "Confianza baja porque necesitan actualización o revisión: Sismicidad USGS, Actualidad y geopolítica. El estado operativo se mantiene separado de la frescura de esas fuentes.",
+    "sources_pending": [
+      "Sismicidad USGS",
+      "Actualidad y geopolítica"
+    ],
     "alert_level": {
       "code": "informational",
       "label_es": "INFORMATIVO",
@@ -35,7 +38,7 @@
     }
   },
   "metrics": {
-    "news_24h": 1,
+    "news_24h": 0,
     "news_sources": 32,
     "seismic_24h": 0,
     "seismic_7d": 1,
@@ -45,8 +48,8 @@
     "ope_passengers_day": 59877,
     "ope_vehicles_day": 15464,
     "ope_rotations_day": 179,
-    "diary_date": "2026-12-24",
-    "diary_source_count": 2
+    "diary_date": "2026-12-25",
+    "diary_source_count": 1
   },
   "anomalies": [],
   "changes": {
@@ -56,33 +59,33 @@
   },
   "since_yesterday": {
     "reference_date": "2026-12-24",
-    "summary_es": "El nivel general se mantiene en VIGILANCIA. El volumen de referencias de las últimas 24 horas no cambia."
+    "summary_es": "El nivel general se mantiene en VIGILANCIA. El monitor recoge 1 referencias menos en la ventana de 24 horas."
   },
   "health": {
-    "overall": "HEALTHY",
-    "generated_at": "2026-12-25T06:16:54Z"
+    "overall": "DEGRADED",
+    "generated_at": "2026-12-25T13:46:12Z"
   },
   "latest_diary": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "headline": "Puertos y logística: qué aportan los titulares y qué falta comprobar",
-    "summary": "Selección automática de 2 referencias de 2 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
-    "published_at": "2026-12-24T14:53+01:00",
-    "updated_at": "2026-12-24T14:53+01:00",
-    "source_count": 2,
+    "summary": "Selección automática de 1 referencias de 1 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
+    "published_at": "2026-12-25T14:46+01:00",
+    "updated_at": "2026-12-25T14:46+01:00",
+    "source_count": 1,
     "indexable": false,
     "edition_label": "Cuaderno portuario",
     "edition_slug": "ports",
-    "fingerprint": "d86a75f4cfdb6aebbfad",
+    "fingerprint": "6cb4bf62ad7385cebbcc",
     "editor_engine": "rules",
-    "editor_assistant_status": "gemini-validation-es",
-    "assistant_status": "gemini-validation-es",
+    "editor_assistant_status": "insufficient-sources",
+    "assistant_status": "insufficient-sources",
     "validator_version": 2,
-    "factual_packet_hash": "2e47f1c670e738d6af4d51124b7998a473ce8a720c95360d456de417e6b84576",
+    "factual_packet_hash": "619b7c96b3549d1607a7d170d80dbb1482dd40daebb61851f205b80c8dc112f8",
     "event_ids": [
       "evt_eba63573bed1e59a",
-      "evt_f630988236207133",
+      "evt_72c81a3ae271350c",
       "evt_fbf82d536b2183bb",
-      "evt_2eb16808042449d2"
+      "evt_a5c01de79de914ce"
     ],
     "source_ids": [
       "cadena_ser",
@@ -90,7 +93,7 @@
       "rtve",
       "unknown"
     ],
-    "timestamp": "2026-12-24T13:53:02.656413+00:00",
+    "timestamp": "2026-12-25T13:46:11.982655+00:00",
     "fallback_used": true,
     "verification_summary": {
       "CONFIRMED_MULTI_SOURCE": 0,
@@ -98,10 +101,10 @@
       "CONFLICTING": 0,
       "DECLARATION_ONLY": 1,
       "SINGLE_SOURCE": 3,
-      "UNCONFIRMED": 16,
-      "TOTAL": 20
+      "UNCONFIRMED": 14,
+      "TOTAL": 18
     },
-    "date_label": "2026-12-24",
+    "date_label": "2026-12-25",
     "slug": "actual.html"
   },
   "latest_ope": {

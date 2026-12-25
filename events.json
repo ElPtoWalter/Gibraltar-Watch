@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T23:31:41.358300+00:00",
+  "generated_at": "2026-12-25T06:16:54.319825+00:00",
   "events": [
     {
       "event_id": "evt_21e38251bee6a143",
@@ -514,52 +514,6 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_ad7017926ae1fbf3",
-      "topic": "ceuta",
-      "first_seen": "2026-12-16T09:34:54Z",
-      "last_seen": "2026-12-16T09:34:54Z",
-      "headline": "The EU’s humanitarian gap in migration crises: lessons from Ceuta",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_5898c382d84534d3",
-          "title": "The EU’s humanitarian gap in migration crises: lessons from Ceuta",
-          "title_key": "the eu s humanitarian gap in migration crises lessons from ceuta",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zWVlpV0JCZGtaUWxfLUFWOXE5MVJvd3M5Wkg4QkNRRU5sd0FSVUplRWhSb193bVg5a3ctam5JeWN3R1BCclNNUEhaV3dQRGpOOE9kckVxRG1MZXJuWk4tZTJkS2NLaklWUmxoN29SRG9lQW80bWc",
-          "published_at": "2026-12-16T09:34:54Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
       "event_id": "evt_230c532cbf032316",
       "topic": "melilla",
       "first_seen": "2026-12-16T17:42:07Z",
@@ -684,6 +638,52 @@
         }
       ],
       "importance": 17,
+      "operational_impact": "CONTEXT",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_72c81a3ae271350c",
+      "topic": "relations",
+      "first_seen": "2026-12-11T08:00:00Z",
+      "last_seen": "2026-12-11T08:00:00Z",
+      "headline": "Marruecos mantiene su silencio sobre las elecciones en España - RTVE.es",
+      "classification": "FACT",
+      "verification_status": "SINGLE_SOURCE",
+      "verification_reason": "Supported by one usable source; independent corroboration is pending.",
+      "sources": [
+        {
+          "source_id": "rtve",
+          "source_name": "RTVE",
+          "source_domain": "rtve.es",
+          "tier": 4,
+          "official": false,
+          "weight": 4.0
+        }
+      ],
+      "source_ids": [
+        "rtve"
+      ],
+      "articles": [
+        {
+          "article_id": "art_32e1fb1e4219bc1e",
+          "title": "Marruecos mantiene su silencio sobre las elecciones en España - RTVE.es",
+          "title_key": "marruecos mantiene su silencio sobre las elecciones en espana",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUlRnekFKc0w3aDdFNzI5YXRKdHJkaGU0MjFmamlkMjdBeGVyNnFXbTFmNmd0SVBDWTI1ZFdHMHZsWGQta1BtVXVWci1JdURCcHZnem9fdmdMeWtJaTlNY2haXzVzY2ZuaEZtbkdlX1ZobzBPb0dkRG1UUWxTVGJZSW1uXzhDMjJCaF9IcGZZbU94UjNYQU9QbGV4dXJOSXowdWpNbUtidXpvSmVEczhQVExwbmw3NmJkNUpwbVpiekt4aEc1ZTJGRzR0Z2lLbHhuWXFrQXVySm5tNTUzZnR0Tm9DSQ",
+          "published_at": "2026-12-11T08:00:00Z",
+          "observed_at": "",
+          "source_id": "rtve",
+          "source_name": "RTVE",
+          "source_domain": "rtve.es",
+          "tier": 4,
+          "official": false,
+          "weight": 4.0,
+          "topic": "relations",
+          "classification": "FACT",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 43,
       "operational_impact": "CONTEXT",
       "operational_eligible": false
     },
@@ -1178,8 +1178,8 @@
     "CONFIRMED_PRIMARY": 0,
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 1,
-    "SINGLE_SOURCE": 2,
-    "UNCONFIRMED": 15,
+    "SINGLE_SOURCE": 3,
+    "UNCONFIRMED": 14,
     "TOTAL": 18
   },
   "article_count": 36,

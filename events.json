@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T19:55:29.119082+00:00",
+  "generated_at": "2026-12-26T00:10:00.990609+00:00",
   "events": [
     {
       "event_id": "evt_946e5cd5b68bd788",
@@ -92,6 +92,52 @@
       ],
       "importance": 55,
       "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_5f0fd4e634c369e9",
+      "topic": "ceuta",
+      "first_seen": "2026-12-24T02:21:38Z",
+      "last_seen": "2026-12-24T02:21:38Z",
+      "headline": "Migrant Surge in Spain’s Ceuta Sparks Border Crisis",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_1a7750b55695beaa",
+          "title": "Migrant Surge in Spain’s Ceuta Sparks Border Crisis",
+          "title_key": "migrant surge in spain s ceuta sparks border crisis",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTLUQzWnowUnVwV1BlMjZxenhIMVRhWGRPZGZINGpXVWEyZFFqRk5OaUJ3Q2t1WjUyUnlNQWJWSENCSWJWSlJ5b1NGNU45dw",
+          "published_at": "2026-12-24T02:21:38Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
       "operational_eligible": false
     },
     {
@@ -308,52 +354,6 @@
         }
       ],
       "importance": 66,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_be320c6629f1f96b",
-      "topic": "traffic",
-      "first_seen": "2026-12-22T11:26:15Z",
-      "last_seen": "2026-12-22T12:41:26Z",
-      "headline": "Suez Canal matches Cape of Good Hope route in containership traffic",
-      "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_2d11aa553c6b9859",
-          "title": "Suez Canal matches Cape of Good Hope route in containership traffic",
-          "title_key": "suez canal matches cape of good hope route in containership traffic",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMEhhcWpvV29hM0U0SWVMMG1JaXpxZ0g4WlpsYWYxLTg2TEFHdlJPN1p5N3liS2Z2cTJ5cmZoRUk2ZDlmbUZlR2lXTzhTQU1wanRzTGJSUmFyZng1dHFxUW9vNEJ6YXNaRlV4aDVvZU9SeWdGUEl6dlRGbGwyYXAtVFZITVRsZjdSbkxoZzRRMFpUZndFNlE",
-          "published_at": "2026-12-22T12:41:26Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "traffic",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 55,
       "operational_impact": "POTENTIAL",
       "operational_eligible": false
     },
@@ -629,24 +629,6 @@
       ],
       "articles": [
         {
-          "article_id": "art_7bcfc34d17aa6059",
-          "title": "Ceuta y Sáhara Occidental: ¿qué precio tendrá que pagar Feijóo a Marruecos?",
-          "title_key": "ceuta y sahara occidental que precio tendra que pagar feijoo a marruecos",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdldrSm5aVFNrWlo5cHc4RENnMExjOGIxVnFwOFg5NVJmdGc5eVdXZm5oaDdwNzFjTDduZnZmS2lOamVlODVlb1M4cjBib29wa3RLdzFzOENBei0zWmtvTmpRQkJRbTRDTmdsUkt3WV9Sa0FyMldqcFBZcDVEcWtVZHc5ZGNfUEY1Y3gtZm5CNnVhN0lOalB4QzV1TVpmbnNjNmRJX2NR",
-          "published_at": "2026-12-10T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "ANALYSIS",
-          "signal": "",
-          "description": ""
-        },
-        {
           "article_id": "art_fb3ac81e46e46c3e",
           "title": "Juan Jesús Vivas, presidente de Ceuta: \"Feijóo ha dejado claro que quiere unas buenas relaciones con Marruecos, pero nuestra soberanía y la de Melilla es irrenunciable\"",
           "title_key": "juan jesus vivas presidente de ceuta feijoo ha dejado claro que quiere unas buenas relaciones con marruecos pero nuestra soberania y la de melilla es irrenunciable",
@@ -661,6 +643,24 @@
           "weight": 1.0,
           "topic": "relations",
           "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_7bcfc34d17aa6059",
+          "title": "Ceuta y Sáhara Occidental: ¿qué precio tendrá que pagar Feijóo a Marruecos?",
+          "title_key": "ceuta y sahara occidental que precio tendra que pagar feijoo a marruecos",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdldrSm5aVFNrWlo5cHc4RENnMExjOGIxVnFwOFg5NVJmdGc5eVdXZm5oaDdwNzFjTDduZnZmS2lOamVlODVlb1M4cjBib29wa3RLdzFzOENBei0zWmtvTmpRQkJRbTRDTmdsUkt3WV9Sa0FyMldqcFBZcDVEcWtVZHc5ZGNfUEY1Y3gtZm5CNnVhN0lOalB4QzV1TVpmbnNjNmRJX2NR",
+          "published_at": "2026-12-10T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "ANALYSIS",
           "signal": "",
           "description": ""
         },
@@ -1075,24 +1075,6 @@
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
-        },
-        {
-          "article_id": "art_e6c266366f1ad4e5",
-          "title": "Propietarios de viviendas en Melilla facilitan a residentes en Marruecos poder cobrar ayudas como el ingreso mínimo",
-          "title_key": "propietarios de viviendas en melilla facilitan a residentes en marruecos poder cobrar ayudas como el ingreso minimo",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTkZVdk83YnI5Y19oVFNoRlppdWFWUW9WWmdoamF5RWZSNDYzaVlQZGlYZjdENFVpSnI4M2JxaElPcmpBWjFCMUh3cDFPSnh4N3BRdk9oZWxORkY0Nk5DYXlORmhNUjNyb2pKRzRnZ01FbVkwYzU0cDBKb0dDV0MyYVVoN2dIWlgxN3YycThGYXQ5SnFpc2F4d3JVU1d0SlR3SXMyV1lSU3pKZnRlYWdUZTQxcEdlSGfSAbwBQVVfeXFMTnU2OXd4Wm93NWRpT1lrb21UNzdnLUJxS3RpbTQyVk9nTkdJQlV1MnBHUXR4VW9yMHNpNF81SDhWa0lWeXY2UWZQRVdLa1ZUekVRUnkzWXdPbWVDaTgxa2pGNXJyUXhyM09YLS1vbWRaSnVuR09XSVlXQ1dsYk82SngzMFMtQmFKaVhxSE1TSFVFS1FZMi1UNmhva19TMHlFMXZMLU5yeUlBQnlIMW1FQVBUX3ljOTJlbUtXMkU",
-          "published_at": "2026-12-08T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
         }
       ],
       "importance": 4,
@@ -1104,11 +1086,19 @@
       "topic": "ceuta",
       "first_seen": "2026-12-04T08:00:00Z",
       "last_seen": "2026-12-05T14:10:00Z",
-      "headline": "Spanish police identify suspected Moroccan spies in migrant surge hotspot Ceuta",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "headline": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "SINGLE_SOURCE",
+      "verification_reason": "Supported by one usable source; independent corroboration is pending.",
       "sources": [
+        {
+          "source_id": "euronews",
+          "source_name": "Euronews",
+          "source_domain": "euronews.com",
+          "tier": 3,
+          "official": false,
+          "weight": 3.0
+        },
         {
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -1119,9 +1109,28 @@
         }
       ],
       "source_ids": [
+        "euronews",
         "unknown"
       ],
       "articles": [
+        {
+          "article_id": "art_a82697b5ca229fe3",
+          "title": "Moroccan spies identified in Ceuta a day before mass migrant crossing - Euronews.com",
+          "title_key": "moroccan spies identified in ceuta a day before mass migrant crossing",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSU9IdWE5M2c4RnM4ZDhpZE5wYWRVSnVRMEhRNmZjWVFYa2M4aTdIQkpTR20xOHN0Wk5ZdzFQdGw5eTNfdXViVGE5UzR3WFFsR3lRcU9GQkMzRkVJcDJjazBxUzVUMHhOeFRIUHBjNnR2R0EyaE9wMVVYc0VaVHhFR1EzdjZYYVBIR05IcXZDS2tJd2ExWDFyYWVWQU5OQmZJTVE3cDFtejNOb0kyYVUxR0RpY3dPOVVTcUVfaXRR",
+          "published_at": "2026-12-04T08:00:00Z",
+          "observed_at": "",
+          "source_id": "euronews",
+          "source_name": "Euronews",
+          "source_domain": "euronews.com",
+          "tier": 3,
+          "official": false,
+          "weight": 3.0,
+          "topic": "ceuta",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "",
+          "description": ""
+        },
         {
           "article_id": "art_0af768ed2844b7b5",
           "title": "Spanish police identify suspected Moroccan spies in migrant surge hotspot Ceuta",
@@ -1141,8 +1150,8 @@
           "description": ""
         }
       ],
-      "importance": 4,
-      "operational_impact": "NONE",
+      "importance": 66,
+      "operational_impact": "POTENTIAL",
       "operational_eligible": false
     },
     {
@@ -1197,8 +1206,8 @@
     "CONFIRMED_PRIMARY": 0,
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 1,
-    "SINGLE_SOURCE": 2,
-    "UNCONFIRMED": 16,
+    "SINGLE_SOURCE": 3,
+    "UNCONFIRMED": 15,
     "TOTAL": 19
   },
   "article_count": 36,

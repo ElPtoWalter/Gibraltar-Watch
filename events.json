@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T18:55:29.201599+00:00",
+  "generated_at": "2026-12-26T22:50:11.282660+00:00",
   "events": [
     {
       "event_id": "evt_946e5cd5b68bd788",
@@ -39,52 +39,6 @@
           "official": false,
           "weight": 1.0,
           "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_5f0fd4e634c369e9",
-      "topic": "ceuta",
-      "first_seen": "2026-12-24T02:21:38Z",
-      "last_seen": "2026-12-24T17:05:31Z",
-      "headline": "Migrant Surge in Spain’s Ceuta Sparks Border Crisis",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_1a7750b55695beaa",
-          "title": "Migrant Surge in Spain’s Ceuta Sparks Border Crisis",
-          "title_key": "migrant surge in spain s ceuta sparks border crisis",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTLUQzWnowUnVwV1BlMjZxenhIMVRhWGRPZGZINGpXVWEyZFFqRk5OaUJ3Q2t1WjUyUnlNQWJWSENCSWJWSlJ5b1NGNU45dw",
-          "published_at": "2026-12-24T17:05:31Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
@@ -204,24 +158,6 @@
           "title_key": "el trafico del puerto de algeciras crece un 1 2 entre enero y noviembre de 2026",
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb1ZTLVFoVjZwU0ZXTXdxYU5lcU9WbW1BYi1pMDM0VFU1Q1NSLWhTdlpJMVRfQTU4cV8yNkZraF9DSDg2bFRJVjJwWTVPbUktRndudHpEX1l3YVljVkxmdElPTzRGOXEyZXRjN3NoNVlfOVItalp1MkxDV2pkS2xBLUxNaVQ2ZjNkOHVKbWIxU2ZyUDVFMDk2cU1Sdmc2aV9Mcm1HRlBQaXNvUzJWbHRvclRHd1dSY2pWb3ZnUmdsVi13emVJWDljQ2Nld21YMDRTdkhTODJDNjRzTmdnbmhqOUJSM3lDVERqdEVfdQ",
           "published_at": "2026-12-21T12:49:56Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ports",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_384d5639968aecd9",
-          "title": "El tráfico de camiones entre Algeciras y Tánger Med crece un 1,8% hasta noviembre, con 500.000 unidades",
-          "title_key": "el trafico de camiones entre algeciras y tanger med crece un 1 8 hasta noviembre con 500 000 unidades",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLTdQYXZ1S3lpMWV0TGk0aUxKWlRrTE5zTGpJUWJpbUFOUUlFaUwwNTBUczQ1aVlaWm5tamVxQTV0bXdDOE9QOGJLc0NQVl9IZGtYdVBHRHpPTVg2dU9Fb3Y5eEs2TUxzYm9RTHFIajVId2tsR0dOWER1VDZWZ3p4TVQwLXBqN0Vf",
-          "published_at": "2026-12-22T06:01:02Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -560,6 +496,70 @@
       "operational_eligible": false
     },
     {
+      "event_id": "evt_082b875103dd5fec",
+      "topic": "ceuta",
+      "first_seen": "2026-12-10T13:52:17Z",
+      "last_seen": "2026-12-11T14:09:01Z",
+      "headline": "Spanish police suspect Morocco government role in Ceuta border surge",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_5947b571384cd6f0",
+          "title": "Spanish police suspect Morocco government role in Ceuta border surge",
+          "title_key": "spanish police suspect morocco government role in ceuta border surge",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONEZreDVkT3c1bEhTbXhQVWVqU2RLNmpQZE9aM1p6RUc4UFFEak42MnpQRGpHdHhNVDhUSF9aZVJKQXUxRVdVTS03cjlyQWc1YUw4VzBfbW0wczhrMEl4d2YwVkNqR1k1SW1IbGpnTTFncUlEVjNXQW1pOWk4OFRoSlZKZXdlX3VNTUN5NDNIVFRfaktERExlWmxCaVZHOTF6a0JlUVB4YmFjdldUUHE2QldB",
+          "published_at": "2026-12-10T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_b69b220cb9e24c77",
+          "title": "Spanish police suspect Morocco government role in Ceuta crisis",
+          "title_key": "spanish police suspect morocco government role in ceuta crisis",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc2JyWE5wNnNsV05ybXllcnNGWG5heUI1QjFybWRQRHFUUzAzVnNZRjgwZFB4Wi1BbjMyY0FxaWd5bVVReHdVZ3J2ZmczN3AzVjFuVmQxYlZlZWQxdjFCT2ltX0FtZGNTbUUxWXdDSWZ6bTg2R3I1aFJMRWEycmZqRUszUDZvcEpURDFRYjJfSS12bmUyZU1VYm5zaC1WQ05EbVRj0gGoAUFVX3lxTE51dThWZnM1VUVDb0J4b1JsZi1fT2RQZG5faC1WbzdMemhFODRPRzVsblpEcnk4ZndSWDJWTFVvb0tjNFZWbTIxNFMyNWhJOEFMQS1LdDVYQ08weTBRNzZFOUhkWWRpMmFqbUJMc0FGemo5T3FEYkx5clYtUFhjM1hiRzZHSE1hSFJkWUxTVmM0ajQwS2dubWhINC1pWW8wWXNVb0NDRE5rQQ",
+          "published_at": "2026-12-11T14:09:01Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
       "event_id": "evt_72c81a3ae271350c",
       "topic": "relations",
       "first_seen": "2026-12-11T08:00:00Z",
@@ -603,70 +603,6 @@
       ],
       "importance": 43,
       "operational_impact": "CONTEXT",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_082b875103dd5fec",
-      "topic": "ceuta",
-      "first_seen": "2026-12-10T13:52:17Z",
-      "last_seen": "2026-12-11T08:00:00Z",
-      "headline": "Spanish police suspect Morocco government role in Ceuta border surge",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_5947b571384cd6f0",
-          "title": "Spanish police suspect Morocco government role in Ceuta border surge",
-          "title_key": "spanish police suspect morocco government role in ceuta border surge",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONEZreDVkT3c1bEhTbXhQVWVqU2RLNmpQZE9aM1p6RUc4UFFEak42MnpQRGpHdHhNVDhUSF9aZVJKQXUxRVdVTS03cjlyQWc1YUw4VzBfbW0wczhrMEl4d2YwVkNqR1k1SW1IbGpnTTFncUlEVjNXQW1pOWk4OFRoSlZKZXdlX3VNTUN5NDNIVFRfaktERExlWmxCaVZHOTF6a0JlUVB4YmFjdldUUHE2QldB",
-          "published_at": "2026-12-10T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_b69b220cb9e24c77",
-          "title": "Spanish police suspect Morocco government role in Ceuta crisis",
-          "title_key": "spanish police suspect morocco government role in ceuta crisis",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc2JyWE5wNnNsV05ybXllcnNGWG5heUI1QjFybWRQRHFUUzAzVnNZRjgwZFB4Wi1BbjMyY0FxaWd5bVVReHdVZ3J2ZmczN3AzVjFuVmQxYlZlZWQxdjFCT2ltX0FtZGNTbUUxWXdDSWZ6bTg2R3I1aFJMRWEycmZqRUszUDZvcEpURDFRYjJfSS12bmUyZU1VYm5zaC1WQ05EbVRj0gGoAUFVX3lxTE51dThWZnM1VUVDb0J4b1JsZi1fT2RQZG5faC1WbzdMemhFODRPRzVsblpEcnk4ZndSWDJWTFVvb0tjNFZWbTIxNFMyNWhJOEFMQS1LdDVYQ08weTBRNzZFOUhkWWRpMmFqbUJMc0FGemo5T3FEYkx5clYtUFhjM1hiRzZHSE1hSFJkWUxTVmM0ajQwS2dubWhINC1pWW8wWXNVb0NDRE5rQQ",
-          "published_at": "2026-12-11T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
       "operational_eligible": false
     },
     {
@@ -913,11 +849,57 @@
       ],
       "articles": [
         {
-          "article_id": "art_146543c2f8d1088a",
-          "title": "Cruzar la frontera de Melilla con Marruecos supone, al menos, seis horas de espera - El Faro de Melilla",
-          "title_key": "cruzar la frontera de melilla con marruecos supone al menos seis horas de espera el faro de melilla",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeHJQT0NxcDFsX291ZTA5NHYyZ3FQN3BiOEs1ODlsN0pKTTZaMW1vTUFudHBpU2V0QmJteHV3aEpxSjg0SmJ6WGRpdURQTmdwSy15NmNOazRFVGNiVkJjeDdrLWRCWFdudlZsQ1U3VU4wUmJFQndGNENsTnVOczVkMTdNWW56OWNBYWlqR0M5RmNCRFhYMkxyczJaVndzRjBjZzFtOG50d1JNY3ZR0gGyAUFVX3lxTFAxUkxzbk1fMF9sa2FwZ0pDOHZVUlB1b21DOTQ5TXlpVVBvZzh6YlBpNE8yeFY1cGQ0SDZmWlBOblhDcmg1WnFtRDJ0X0M1bTNhN0NLZzhWR3VFb3cwSEZsS2Q5aDFCYzF2YVZGUjM1Tlk0MFN1SzlJalBOOF9OVHJZdXU0aURHOG80WGN1SnlpRTZUVlFpaG5seVJXZUxaMHFnVy1SOUU2TWp6YVMzaVBreFE",
-          "published_at": "2026-12-06T08:00:00Z",
+          "article_id": "art_bd793c49bed1d890",
+          "title": "Tres furgonetas trasladaban a votantes residentes en Marruecos desde la frontera hasta su colegio electoral en Melilla",
+          "title_key": "tres furgonetas trasladaban a votantes residentes en marruecos desde la frontera hasta su colegio electoral en melilla",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeTMyZ0RFanJEaURnb1Q5YlVXUnl0b0tvYlBhNVZkUUZrYVhhb183VGE0RjRQVloxODJLN2IzV1RVTzAyUXhPSEV6YVF0ajBYV2dIa1MzN3Z1NjdqUVkwNTFfUnRYZDgyRU9PVTJnbWk2YnVySkFXZUZLNWswMHA2bTBleDhpdXl2MERpeGtSc0lUdy1aYkNRNUtWdDJRZDMtM3ZUbFp1czRMTHpId3N1Tmd1dTdZQdIBuwFBVV95cUxNR2pSQnhlMWNPbUdheU1NTVh6Y2hxNzBIX3dWQ25ST1QxVnFXNzdoRE5iMWt1UFE0VzN4MXdKaU1sdGx4MmR4dk5GUW0wdVlSSTFSbVRSMUhzbE5ncVF5T1Z3bDljSkt4MER6OUZvTFZZYnh5bzFuYWlQMW5pYl9JVHdHNVJjeFM1aVdaUTZwcGJOOXlxZ1NhM3hodGNtbGtkNjJ4alNCZ3VveXR1MHdfSjdQTE9MTFVoUVFV",
+          "published_at": "2026-12-08T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_67f9677181e242bf",
+      "topic": "melilla",
+      "first_seen": "2026-12-08T08:00:00Z",
+      "last_seen": "2026-12-06T08:00:00Z",
+      "headline": "El agujero de los hispano-marroquíes que viven en Marruecos, cobran \"la paga\" española y votaron al PSOE en Melilla",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_910a19b41a4ba633",
+          "title": "El agujero de los hispano-marroquíes que viven en Marruecos, cobran \"la paga\" española y votaron al PSOE en Melilla",
+          "title_key": "el agujero de los hispano marroquies que viven en marruecos cobran la paga espanola y votaron al psoe en melilla",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45VWxJOC1kLXdfMHlTRVFUOVpoTi1GNjkzMmdjSmNLbS1BT1NTdXNaazVsX09hY0ZfU2tCSExJRFlKOTRZc0VZOEV6U3ViQTgtR3ZzZ0xWT1pYM1JhOW5qZE5PbFFJSDZ1b3RGVXhETTF2cTlSdG5tV25R0gF6QVVfeXFMTjgzNWlScy0ydnVyM05KVlJ0QjFtR0RTVldXUEpWXzZIemVKMDhyQ2pIdHUzejJ5bnV3TjVQU1F1bzVTcU1nRHFfVllxWVZHbXY1MUhiNUY5b1VFOFJqNFA0emE4b3NsTUs5b3hGOWZRNUNKb1hhTl8wWUE",
+          "published_at": "2026-12-03T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -931,11 +913,47 @@
           "description": ""
         },
         {
-          "article_id": "art_bd793c49bed1d890",
-          "title": "Tres furgonetas trasladaban a votantes residentes en Marruecos desde la frontera hasta su colegio electoral en Melilla",
-          "title_key": "tres furgonetas trasladaban a votantes residentes en marruecos desde la frontera hasta su colegio electoral en melilla",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeTMyZ0RFanJEaURnb1Q5YlVXUnl0b0tvYlBhNVZkUUZrYVhhb183VGE0RjRQVloxODJLN2IzV1RVTzAyUXhPSEV6YVF0ajBYV2dIa1MzN3Z1NjdqUVkwNTFfUnRYZDgyRU9PVTJnbWk2YnVySkFXZUZLNWswMHA2bTBleDhpdXl2MERpeGtSc0lUdy1aYkNRNUtWdDJRZDMtM3ZUbFp1czRMTHpId3N1Tmd1dTdZQdIBuwFBVV95cUxNR2pSQnhlMWNPbUdheU1NTVh6Y2hxNzBIX3dWQ25ST1QxVnFXNzdoRE5iMWt1UFE0VzN4MXdKaU1sdGx4MmR4dk5GUW0wdVlSSTFSbVRSMUhzbE5ncVF5T1Z3bDljSkt4MER6OUZvTFZZYnh5bzFuYWlQMW5pYl9JVHdHNVJjeFM1aVdaUTZwcGJOOXlxZ1NhM3hodGNtbGtkNjJ4alNCZ3VveXR1MHdfSjdQTE9MTFVoUVFV",
-          "published_at": "2026-12-08T08:00:00Z",
+          "article_id": "art_57facaf88e3a37ee",
+          "title": "Información detectó el reparto de papeletas del PSOE en la frontera de Melilla con Marruecos",
+          "title_key": "informacion detecto el reparto de papeletas del psoe en la frontera de melilla con marruecos",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYjlxd1dQWVNtOFpjRXlfZ3RqNVJlM05pS1NkZ0w5UFFSNlBBTExFQ2pCS1l5U2tEYkxMcTJIMXdveWdQaU10ckd2c2FfaDBvdEJLbmtCblF2dElnN1pQYlYxVDFkZXFJLVpYdXFaY19JMjVMUFhMSkNtU3BGTGlocjBoN19rNUZMc3dIQVdFMWFuT3d1a0Zycm5tLTRNNkZlZ3lIUmw5Y2dseTZtTEFON29JTFE3ZHF5Z1IxUThUSUV0VGJabVlLNzJOV1FUckIxcUFN0gHnAUFVX3lxTE5FXzJibC1pVWtHSk5iNkppa1c4MExQS04xdnF0VVBBVktwYVNtdm1IalF6WkhvNDUzdk9JQ2hTbURGblFaVmJMU1FtdkVHam9ZSkNKejRJX2w2eWRNVHFtMXRGYVZkWXFzRndVN2ZDcU5JdldWTkpTaFRoNzl0UVBJVW9mejJNYXYyT3piMk8yMUVGcXBjSm5XWWhzNTZfbWRyeVFWMGVMTC12Zjc5QmVKR1JndVRKODVXeUQ4OUJZYlZnVXhCcDlybWZpanhfeGhCa2J1MGJXbDBTZlhCb3JZV2dLQlMwWQ",
+          "published_at": "2026-12-03T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_a7da971bcfef1764",
+          "title": "Cobrar ayudas en España y vivir en Marruecos: el chollo de los marroquíes que votaron al PSOE en Melilla",
+          "title_key": "cobrar ayudas en espana y vivir en marruecos el chollo de los marroquies que votaron al psoe en melilla",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSTZHMHdUbmJaQjY0NUVkOEROLTFENVFUeWI5cUFFU1lBYVRuTHhQU3RmM0ZERXFhQkdqcW4yLXgwWlVkZW9oYUlkNFBjOGM5SVp3aFdlXy02LTUwQmgwb0xSUlMwcGRTLUN6bmVvNXI2T2c3X0d2YUdzeDJpZEl1VW5RTlJyWGROT284NktvNmVxa0hHNXRSbk4tVlpKZ2JmOWc0bDBJRFc2ZkViWWNIQ0pQSGlfcURoZUFSbzMwSUczaWxpMkRBWDR4SjBmaml5XzV4V1N2em5ra1FqckVHUnJfY1NxNlpiY0RoOU12aWRaTVdNQWlzOGwzbXZKQdIBiAJBVV95cUxNRHVKbU5Ea0NEQWhQMlp4MmltY3FxNURkTlgxSHJ6YWRCdHlabTk0NjI1WnpmWm5jYWM4WnIyaGFodVRXYXhsTjJjT1hkLWVKY1U1VTQ0ZlZSRkVRbGhfMVpVRFpqblBHaXhIVUVnMVREcWctQkFCYmhpY01nWVhXazNZM051Y1ZObGpKdFI2cTJnSEs0RklXd0oyUVNONzBHY3dwa3dhUDhzb1RtdHNTZjZLaTVhUDVlQlBwOF9DU0JDOTB2TG16NWY0VXZ5cklaLVJtUmZfaWFVTHVPMVFHNmtaMHJoUjlKcEd3ZHFRcGQ2SjhvTllJcEN3b2hkYUdTUWFpOGZ5cVM",
+          "published_at": "2026-12-04T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_146543c2f8d1088a",
+          "title": "Cruzar la frontera de Melilla con Marruecos supone, al menos, seis horas de espera - El Faro de Melilla",
+          "title_key": "cruzar la frontera de melilla con marruecos supone al menos seis horas de espera el faro de melilla",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeHJQT0NxcDFsX291ZTA5NHYyZ3FQN3BiOEs1ODlsN0pKTTZaMW1vTUFudHBpU2V0QmJteHV3aEpxSjg0SmJ6WGRpdURQTmdwSy15NmNOazRFVGNiVkJjeDdrLWRCWFdudlZsQ1U3VU4wUmJFQndGNENsTnVOczVkMTdNWW56OWNBYWlqR0M5RmNCRFhYMkxyczJaVndzRjBjZzFtOG50d1JNY3ZR0gGyAUFVX3lxTFAxUkxzbk1fMF9sa2FwZ0pDOHZVUlB1b21DOTQ5TXlpVVBvZzh6YlBpNE8yeFY1cGQ0SDZmWlBOblhDcmg1WnFtRDJ0X0M1bTNhN0NLZzhWR3VFb3cwSEZsS2Q5aDFCYzF2YVZGUjM1Tlk0MFN1SzlJalBOOF9OVHJZdXU0aURHOG80WGN1SnlpRTZUVlFpaG5seVJXZUxaMHFnVy1SOUU2TWp6YVMzaVBreFE",
+          "published_at": "2026-12-06T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -1030,8 +1048,8 @@
       "event_id": "evt_0dacb0fd3458c604",
       "topic": "melilla",
       "first_seen": "2026-12-05T08:00:00Z",
-      "last_seen": "2026-12-05T08:00:00Z",
-      "headline": "Miguel Marín, vicepresidente de Melilla: \"Creemos que hubo compra de votos; el modus operandi es idéntico al de 2008\"",
+      "last_seen": "2026-12-04T08:00:00Z",
+      "headline": "La frontera de Melilla registró más de 10.000 entradas y hubo que abrir cuatro carriles el 29N",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -1054,70 +1072,6 @@
           "title": "La frontera de Melilla registró más de 10.000 entradas y hubo que abrir cuatro carriles el 29N",
           "title_key": "la frontera de melilla registro mas de 10 000 entradas y hubo que abrir cuatro carriles el 29n",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNVowakxtQUxtcFNlUWpkd3J1RFJqWGwtWEFRWGRhY2dOMjl5SXhlU3pXWjdaSnFYSjlzOEJzSTdabDlaQVk3U2dLYWViRUEzTGFPd1drSkt3eWVsXzVwTkpXS0hVY0tKc0trRHNIYk9OS01Ud3VhS1ZkdkNKUFF3TnJuemdzSk5HcDFzc3dTR0lEaW0xV2JqWGZGY0hoY3VGSWVoetIBqgFBVV95cUxOQnVKR2tHUDQ5Q21hRmtDRmtwbXNsNHlQQm1CUGNNVXI1R2ZrNkxiaUZ3V0hZRzNvVThTU1VuOWVCdHI0OXVnd1FyUGxHWm5EU3BQTW5Xdi1YTHpmcEl1Znk2ZVp0MWhReWdLbnROVGFNaWFZTUlkWWpMUUJ2blRaWXpCY2ctY0RxVG5pTXZpMVV5VUtpd2MxbGhtUC11cW56YklRQU1xdF9qdw",
-          "published_at": "2026-12-04T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_743ed03738e8054d",
-          "title": "Miguel Marín, vicepresidente de Melilla: \"Creemos que hubo compra de votos; el modus operandi es idéntico al de 2008\"",
-          "title_key": "miguel marin vicepresidente de melilla creemos que hubo compra de votos el modus operandi es identico al de 2008",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORDhLRDBIcUh1Wng3LUVBUHMtV2drbFJZYUhrN1Fqbmw0MkoxY1VhSklhMzIwVDN6dlNuWFg4X1ptWEo5LWlfNktwd2ZyZ1RoM2ZUYTh0TUpodVV1LWJXZ2pFa0lPbDgweU85Zzd2X0RyenBUY01zTHFWWjdneG9xeGJwTVZFUXlDYlpfUzBEVm5LeGppNjRzZERLOGVNQ0N3LVdhNXRnc2JEUGlzRFZVODRnMWs2WWJ2Ry0zMGNwbGtCeDh4WHVHd3BRcGZCU3dRbms3WlhBYnRGZERCMElsNU02YzhUSGtsTVJDLVBnZmFEenpF0gGIAkFVX3lxTE5Xdy1BUmpGMTFqZjRLYmp4M21qLUlDd1lZanFMRnNfR1VHLVEwTTJqajQ1b0VoM1B3WVg3M29ncUFuc3J5aVFyWHJtVDU3SDQ2Z0pqUkc0UmVTSjZnc2pJbFh1SVZYUXZqMFRFRmpycHFUZ2E1YWRJMXRxMjdwWnVSNF9YaHdmQmZheEdqR09DaWoySDE4bzhSSHJ2djI1SENzdzF3b3U4ajRaeERyMmxqVWRMRFVRUklERzZXUHVjZHpxMllvQ2t6cTBKNmF0MUhMdW1LZ2t5QUhKTHE5OUFGSklZeXFGajRTY1N5X3ltRkc2Qm1TdTRWTWFOdTVqN0xPTk0xejgzLQ",
-          "published_at": "2026-12-05T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_cbb9483c9ba37b74",
-      "topic": "melilla",
-      "first_seen": "2026-12-04T08:00:00Z",
-      "last_seen": "2026-12-04T08:00:00Z",
-      "headline": "Cobrar ayudas en España y vivir en Marruecos: el chollo de los marroquíes que votaron al PSOE en Melilla",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_a7da971bcfef1764",
-          "title": "Cobrar ayudas en España y vivir en Marruecos: el chollo de los marroquíes que votaron al PSOE en Melilla",
-          "title_key": "cobrar ayudas en espana y vivir en marruecos el chollo de los marroquies que votaron al psoe en melilla",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSTZHMHdUbmJaQjY0NUVkOEROLTFENVFUeWI5cUFFU1lBYVRuTHhQU3RmM0ZERXFhQkdqcW4yLXgwWlVkZW9oYUlkNFBjOGM5SVp3aFdlXy02LTUwQmgwb0xSUlMwcGRTLUN6bmVvNXI2T2c3X0d2YUdzeDJpZEl1VW5RTlJyWGROT284NktvNmVxa0hHNXRSbk4tVlpKZ2JmOWc0bDBJRFc2ZkViWWNIQ0pQSGlfcURoZUFSbzMwSUczaWxpMkRBWDR4SjBmaml5XzV4V1N2em5ra1FqckVHUnJfY1NxNlpiY0RoOU12aWRaTVdNQWlzOGwzbXZKQdIBiAJBVV95cUxNRHVKbU5Ea0NEQWhQMlp4MmltY3FxNURkTlgxSHJ6YWRCdHlabTk0NjI1WnpmWm5jYWM4WnIyaGFodVRXYXhsTjJjT1hkLWVKY1U1VTQ0ZlZSRkVRbGhfMVpVRFpqblBHaXhIVUVnMVREcWctQkFCYmhpY01nWVhXazNZM051Y1ZObGpKdFI2cTJnSEs0RklXd0oyUVNONzBHY3dwa3dhUDhzb1RtdHNTZjZLaTVhUDVlQlBwOF9DU0JDOTB2TG16NWY0VXZ5cklaLVJtUmZfaWFVTHVPMVFHNmtaMHJoUjlKcEd3ZHFRcGQ2SjhvTllJcEN3b2hkYUdTUWFpOGZ5cVM",
           "published_at": "2026-12-04T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
@@ -1219,6 +1173,52 @@
           "official": false,
           "weight": 1.0,
           "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_55347c2c0582a96a",
+      "topic": "melilla",
+      "first_seen": "2026-12-03T08:00:00Z",
+      "last_seen": "2026-12-03T08:00:00Z",
+      "headline": "Mientras se vuelca con Nador, en la frontera con Melilla, Marruecos se olvida de Castillejos, en la de Ceuta",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_64312846401b5cbe",
+          "title": "Mientras se vuelca con Nador, en la frontera con Melilla, Marruecos se olvida de Castillejos, en la de Ceuta",
+          "title_key": "mientras se vuelca con nador en la frontera con melilla marruecos se olvida de castillejos en la de ceuta",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOFgtd0YxZTB1MVpSaEFWZXAxcl9wQTZkRDVIdTRtcVRtU3FxVWpVbXBDRVJ5NnRoa3RMUnprRE80VEpodFo4aEMxazQwby02VVAyNmdtRnhaaER1ajU3bEpQZmxMVzdXWGl4a2hIOEZjOW1PNVNkcFQ2S0IxaGFLLUNoM3A1Sm5tUkpOS0dWY29BTWx2el9xWVZIaXVkWlFERG1reFBGVGdEWGVnOGpKMWlQQWtvNzVoVktyWDdpX1MxZFpiOG5DdmNHclF6VW15TFM1cFlfdDfSAewBQVVfeXFMT25FTmwxYlJWbFc2M3kzbzVHM25UVU1hdWJOM2gxb2NIX3lsR1phbnZuR0hhZHhBOGNoZFE5WFFnYlk5VllheUNKRzdaU1czR1lTZHFZUXlMR195WXluSkNFZTBlUlRVQjVuTDZ4SjhudDEwaDN3bkZVNzVTcnJ1UVBXYTAwWjFIdzZQN002R01tM1VaLUpCU0tfOWJTVGtxX1hyZXR2Tm56eldhMGY4SDVmWEVvckFzNlhVMlllRVBlckZ2LWRqNGR0MGxEN1dzOHhmQkJ3MG9TTTR1YmVvbDR4cDk0RUluUFFFa20",
+          "published_at": "2026-12-03T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""

@@ -1,46 +1,5 @@
 [
   {
-    "at": "2026-08-03T13:45:00Z",
-    "status": {
-      "maritime_status": {
-        "es": "OPERATIVO",
-        "en": "OPERATIONAL"
-      },
-      "maritime_note": {
-        "es": "El corredor permanece abierto; los avisos oficiales prevalecen.",
-        "en": "The corridor remains open; official notices remain authoritative."
-      },
-      "border_pressure": {
-        "es": "ALTA",
-        "en": "HIGH"
-      },
-      "border_note": {
-        "es": "Crisis humanitaria y logística activa en Ceuta.",
-        "en": "An active humanitarian and logistical crisis in Ceuta."
-      },
-      "bilateral_tension": {
-        "es": "ELEVADA",
-        "en": "ELEVATED"
-      },
-      "bilateral_note": {
-        "es": "Cooperación operativa y fricción política simultáneas.",
-        "en": "Operational cooperation and political friction coexist."
-      },
-      "security_status": {
-        "es": "VIGILANCIA REFORZADA",
-        "en": "REINFORCED MONITORING"
-      },
-      "security_note": {
-        "es": "Refuerzo fronterizo y seguimiento europeo.",
-        "en": "Reinforced border measures and European scrutiny."
-      },
-      "confidence": {
-        "es": "MEDIA",
-        "en": "MEDIUM"
-      }
-    }
-  },
-  {
     "at": "2026-08-03T14:22:06.238620+00:00",
     "status": {
       "maritime_status": {
@@ -7649,6 +7608,53 @@
         "last_signal_at": "2026-12-25T10:05:28+00:00",
         "hold_until": "2026-12-27T10:05:28+00:00",
         "signal_sources": 1,
+        "hold_hours": 48
+      },
+      "bilateral_tension": {
+        "es": "ESTABLE",
+        "en": "STABLE"
+      },
+      "bilateral_note": {
+        "es": "No se detecta una escalada bilateral clara en las fuentes recientes.",
+        "en": "No clear bilateral escalation is detected in recent sources."
+      },
+      "security_status": {
+        "es": "SIN ALERTA ESPECÍFICA",
+        "en": "NO SPECIFIC ALERT"
+      },
+      "security_note": {
+        "es": "No se detectan señales suficientes para una alerta editorial.",
+        "en": "There are not enough signals for an editorial alert."
+      },
+      "confidence": {
+        "es": "BAJA",
+        "en": "LOW"
+      }
+    }
+  },
+  {
+    "at": "2026-12-27T10:26:26.972369+00:00",
+    "status": {
+      "maritime_status": {
+        "es": "SIN CONFIRMACIÓN RECIENTE",
+        "en": "NO RECENT CONFIRMATION"
+      },
+      "maritime_note": {
+        "es": "No hay evidencia positiva reciente suficiente para afirmar operatividad; la ausencia de alertas no se trata como prueba.",
+        "en": "There is not enough recent positive evidence to confirm operation; absence of alerts is not treated as proof."
+      },
+      "border_pressure": {
+        "es": "VIGILANCIA PREVENTIVA",
+        "en": "PREVENTIVE WATCH"
+      },
+      "border_note": {
+        "es": "Se mantienen medidas preventivas o alertas recientes; el nivel no baja todavía a normalidad.",
+        "en": "Recent preventive measures or alerts remain in place; the level has not yet returned to normal."
+      },
+      "border_watch": {
+        "last_signal_at": "2026-12-27T08:28:18+00:00",
+        "hold_until": "2026-12-29T08:28:18+00:00",
+        "signal_sources": 2,
         "hold_hours": 48
       },
       "bilateral_tension": {

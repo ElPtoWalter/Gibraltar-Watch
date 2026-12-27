@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T10:26:35.844274+00:00",
+  "generated_at": "2026-12-27T17:24:51.695728+00:00",
   "events": [
     {
       "event_id": "evt_946e5cd5b68bd788",
       "topic": "melilla",
       "first_seen": "2026-12-25T10:05:28Z",
-      "last_seen": "2026-12-27T08:28:18Z",
+      "last_seen": "2026-12-27T11:58:02Z",
       "headline": "Marruecos refuerza las fronteras con Ceuta y Melilla para evitar asaltos durante las fiestas de Año Nuevo",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
@@ -49,6 +49,24 @@
           "title_key": "marruecos refuerza la frontera en ceuta y melilla por las fiestas navidenas el faro de melilla",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNkUyNzBtQ2pWa19vSHpXYmk5VjRURXBKeEp6SVV4ajMtb1hwZnNoUHZ5MFE5Ry1LNi1uaTN0U20wdkZhN2gzcEF2Yk5feVJFRE80cTEtZENvZzdSZ3B6ZzR1bTRGTENPRWpMdllZT2xaOGpPREllXzZ6bDMxYm55bU04WmEtMDZWQzFYM0I5NnJ3U1F3YU1YUEh0ZW01cG1MUGNGdXB30gGrAUFVX3lxTFB5UVR5dmVCUGtSR2c4a2FTamxQZEVNc0I0NVdkcTlWUkEyZDRZR2VJVWFhWkZ5akpNQ1Vsa1NLd1FkUXJ2emtSM0UzcHJRelpxRFZPTTd3UC1HelpGRE5ES0JVY0ZndjloVGpPdnhZZmZNRGdTbm4xMExaU2xRaFlJdW9UUFcyREQ1WVc0ejBhbUhtYTZCcnpuWVZsWVhCV29XZXJuYUVxU3ZOVQ",
           "published_at": "2026-12-27T08:28:18Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_d5bddc76d3ca0ddf",
+          "title": "Estrasburgo planta cara a las injerencias de Marruecos en inmigración para defender Ceuta y Melilla",
+          "title_key": "estrasburgo planta cara a las injerencias de marruecos en inmigracion para defender ceuta y melilla",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYmsyS1BBQUNyZG1JbC1qMzlYU1hiZWJvX0hrTWdrVS11YXVTQzJnM1FTYm85bGxsYWNRbFNKTmx4d0dDS3Z2NFBtWl96cnVxbV9NNURzZ0tHSmptaDJQSFp3azBZSGlnbnVMVUNKSGs3STFhcFhkMEV4RFRsTVNhYUxTTzdUWWp1ZGJMUHNUUndRc19qMFZ2S1FOSnFGeUFYTE9UeE1kakZ2Nk85ZUN6ZkFRa2NZZmV5RDF0ZG9GUU5Sd1o0eFZESVVLRW1CaS1hUnN5VQ",
+          "published_at": "2026-12-27T11:58:02Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -1144,52 +1162,6 @@
       "importance": 4,
       "operational_impact": "NONE",
       "operational_eligible": false
-    },
-    {
-      "event_id": "evt_67f9677181e242bf",
-      "topic": "melilla",
-      "first_seen": "2026-12-08T08:00:00Z",
-      "last_seen": "2026-12-04T08:00:00Z",
-      "headline": "Cobrar ayudas en España y vivir en Marruecos: el chollo de los marroquíes que votaron al PSOE en Melilla",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_a7da971bcfef1764",
-          "title": "Cobrar ayudas en España y vivir en Marruecos: el chollo de los marroquíes que votaron al PSOE en Melilla",
-          "title_key": "cobrar ayudas en espana y vivir en marruecos el chollo de los marroquies que votaron al psoe en melilla",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSTZHMHdUbmJaQjY0NUVkOEROLTFENVFUeWI5cUFFU1lBYVRuTHhQU3RmM0ZERXFhQkdqcW4yLXgwWlVkZW9oYUlkNFBjOGM5SVp3aFdlXy02LTUwQmgwb0xSUlMwcGRTLUN6bmVvNXI2T2c3X0d2YUdzeDJpZEl1VW5RTlJyWGROT284NktvNmVxa0hHNXRSbk4tVlpKZ2JmOWc0bDBJRFc2ZkViWWNIQ0pQSGlfcURoZUFSbzMwSUczaWxpMkRBWDR4SjBmaml5XzV4V1N2em5ra1FqckVHUnJfY1NxNlpiY0RoOU12aWRaTVdNQWlzOGwzbXZKQdIBiAJBVV95cUxNRHVKbU5Ea0NEQWhQMlp4MmltY3FxNURkTlgxSHJ6YWRCdHlabTk0NjI1WnpmWm5jYWM4WnIyaGFodVRXYXhsTjJjT1hkLWVKY1U1VTQ0ZlZSRkVRbGhfMVpVRFpqblBHaXhIVUVnMVREcWctQkFCYmhpY01nWVhXazNZM051Y1ZObGpKdFI2cTJnSEs0RklXd0oyUVNONzBHY3dwa3dhUDhzb1RtdHNTZjZLaTVhUDVlQlBwOF9DU0JDOTB2TG16NWY0VXZ5cklaLVJtUmZfaWFVTHVPMVFHNmtaMHJoUjlKcEd3ZHFRcGQ2SjhvTllJcEN3b2hkYUdTUWFpOGZ5cVM",
-          "published_at": "2026-12-04T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
     }
   ],
   "verification_summary": {
@@ -1198,9 +1170,9 @@
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 1,
     "SINGLE_SOURCE": 2,
-    "UNCONFIRMED": 16,
-    "TOTAL": 19
+    "UNCONFIRMED": 15,
+    "TOTAL": 18
   },
   "article_count": 36,
-  "event_count": 19
+  "event_count": 18
 }

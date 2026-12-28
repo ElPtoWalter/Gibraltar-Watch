@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T22:23:58.835591+00:00",
+  "generated_at": "2026-12-28T02:53:51.988497+00:00",
   "events": [
     {
       "event_id": "evt_946e5cd5b68bd788",
@@ -135,7 +135,7 @@
       "topic": "ports",
       "first_seen": "2026-12-24T08:35:00Z",
       "last_seen": "2026-12-24T08:35:00Z",
-      "headline": "El tráfico ro-ro de camiones en el puerto de Algeciras superó las 48.600 unidades en noviembre",
+      "headline": "Marruecos impulsa el tráfico de Algeciras mientras Tánger Med le gana terreno en contenedores - Le360 - Le média des actualités du Maroc",
       "classification": "OPERATIONAL_SIGNAL",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -153,70 +153,6 @@
         "unknown"
       ],
       "articles": [
-        {
-          "article_id": "art_1971bf02bd45d7d9",
-          "title": "El tráfico ro-ro de camiones en el puerto de Algeciras superó las 48.600 unidades en noviembre",
-          "title_key": "el trafico ro ro de camiones en el puerto de algeciras supero las 48 600 unidades en noviembre",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSlFpOHJEa2JKaEJzYkFNVGJSSXJkajhvMFVKVDdFd2NLV0Nocy1jRExxWlFZWU9GcktzNnRpYm1CUl9DbENUR21PQ1cxQVZmVXZwdG5naThUcFZ2SUt2QVFOVTZ0ZGZxYXg4U0pnZkJneXAtODluaWs1SnVCd0R5bV9EcEhzMFNoRDBPV3RVT1NVaXNQWThuMmUzV2FwOVNaTXZaWnBIV0FDWGJGVFNpVHplbFFyZEM2T0JSdS1PNnVFUFRmSExFMU1lUGkzRDhuMXFEem8tODdvZkxPd1F3SHRXa2xCSDNXWS1QWkVGdjVFaV9jUGhB",
-          "published_at": "2026-12-24T08:35:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ports",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 55,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_eba63573bed1e59a",
-      "topic": "ports",
-      "first_seen": "2026-12-21T06:09:13Z",
-      "last_seen": "2026-12-23T14:26:00Z",
-      "headline": "La línea Algeciras-Tánger Med se acerca al medio millón de camiones y el puerto acumula 94 millones de toneladas a un mes del cierre de 2026",
-      "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_a32ff739c0feadc9",
-          "title": "La línea Algeciras-Tánger Med se acerca al medio millón de camiones y el puerto acumula 94 millones de toneladas a un mes del cierre de 2026",
-          "title_key": "la linea algeciras tanger med se acerca al medio millon de camiones y el puerto acumula 94 millones de toneladas a un mes del cierre de 2026",
-          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPQnJrWnYzSmdFYWVDWXE3TkE3RWMydkRabmdIYVBtRkhySzJLQU90OGVFYy1YWksyVTJ5dmNrWWpVU0tDcEp1bFFJZk1UN1lSUzRmdEpKN0E2ZUJIM2lRMHZYc0FOT05HaTFNbDZ6ZDRMUE0xNFl3eXhaOEszY19MXzkyUUVCZ0RJWl9PX3A1RFVDMGQ1TUhvendSc0hnRHd0cmlmM3Q5SjZDazBVbnRYNjRYWks2ZnE4NHJNSVRpRHlaUzI3N2dlelAzX1RKQ0c0THdXbG9uUkwyYU1OSk9wNUI0dTM5Rl9qZmJzRzdnejhrTEhfZ1N5bDNGSlJyOTdJcExjYmJPZGFPVWlIcjA2V0Y3WENHZ1M3dVRVTmdWZ0xZbWdUdWhFUkJvRUZZV09UM2g0",
-          "published_at": "2026-12-21T08:26:37Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ports",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "",
-          "description": ""
-        },
         {
           "article_id": "art_73f263b64f80e05f",
           "title": "El Puerto de Algeciras superará por primera vez el medio millón de camiones en la línea con Tánger Med",
@@ -254,11 +190,11 @@
           "description": ""
         },
         {
-          "article_id": "art_bc605c611983ef00",
-          "title": "Algeciras rompe su techo: medio millón de camiones en la línea con Tánger Med",
-          "title_key": "algeciras rompe su techo medio millon de camiones en la linea con tanger med",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1ZzVtYU05RmoxR0NRYnV5NnlCM0UwOHlVSkdlWHN2UlN3dmpCS2t4THdYblVOZEZXZ2RHX1lKT0E2OTFLRDhaRzQxQjZyVFA2MlBkNUo4QlNYeFZTR3hfZDZRVlNIdS1mdEFBRUFUZDY5czRTSlE",
-          "published_at": "2026-12-21T10:58:34Z",
+          "article_id": "art_f24d10d5806a1820",
+          "title": "El Puerto de Algeciras proyecta cerrar 2026 con récord de tráfico de camiones con Marruecos en el Estrecho",
+          "title_key": "el puerto de algeciras proyecta cerrar 2026 con record de trafico de camiones con marruecos en el estrecho",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZmducUhIdzFrRVN2YjJDdDJvTHJwN2FsZXh2S0RfbGVRQjdfUVZjVEd6dTRqM2ptSGRnT0J0ZHlUcFROUUgzelZRLUtReHEtSGdzcjRJT2I0WDZTdlowc0Z0UC1uc2xScEN3NUVGU205N1RjejQwX3lFRWY3TFlDSl9hcHJ1U19ocUt4U0lwV0VlbVl6N0psd3FadFV3NXJOanRyVlVJSi1xdVowSXhWXzZWTldraTDSAbwBQVVfeXFMT25WQWhwcjVDTVBpb3FxNUtpNEVpaGI0aTAtOWp6bk02WjN4QXhtcDBwRlhOTDJZUTBFdFRlNF9lX1Z0QWpXenJQdjF3SFgweld6NlRhUy12ZzB6N2RNZS01bnVXM2JyWGwyM2RnSTBESkk0MnF6dG5UMndtQnNDRm9acVg5YkVkdU5aY2hsYXN2WUdkTmI2ODlVLUQ3RGl4RmZ0Q01iRHYyWXV2MlRJYjd5U2d6cnFkbUxqY0Q",
+          "published_at": "2026-12-21T10:00:45Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -267,7 +203,7 @@
           "official": false,
           "weight": 1.0,
           "topic": "ports",
-          "classification": "UNCONFIRMED",
+          "classification": "OPERATIONAL_SIGNAL",
           "signal": "",
           "description": ""
         },
@@ -308,24 +244,6 @@
           "description": ""
         },
         {
-          "article_id": "art_384d5639968aecd9",
-          "title": "El tráfico de camiones entre Algeciras y Tánger Med crece un 1,8% hasta noviembre, con 500.000 unidades",
-          "title_key": "el trafico de camiones entre algeciras y tanger med crece un 1 8 hasta noviembre con 500 000 unidades",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLTdQYXZ1S3lpMWV0TGk0aUxKWlRrTE5zTGpJUWJpbUFOUUlFaUwwNTBUczQ1aVlaWm5tamVxQTV0bXdDOE9QOGJLc0NQVl9IZGtYdVBHRHpPTVg2dU9Fb3Y5eEs2TUxzYm9RTHFIajVId2tsR0dOWER1VDZWZ3p4TVQwLXBqN0Vf",
-          "published_at": "2026-12-22T06:01:02Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ports",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "",
-          "description": ""
-        },
-        {
           "article_id": "art_a4f53e0355ca23c2",
           "title": "Marruecos impulsa el tráfico de Algeciras mientras Tánger Med le gana terreno en contenedores - Le360 - Le média des actualités du Maroc",
           "title_key": "marruecos impulsa el trafico de algeciras mientras tanger med le gana terreno en contenedores le360 le media des actualites du maroc",
@@ -349,6 +267,24 @@
           "title_key": "el puerto de algeciras espera un trafico record de camiones entre espana y marruecos",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONE8yU25vNm96cEZqTzBXX0NtMVF6VVB5VVZ4MFpFTGhMdmFxcnhxcDJwSTVoMlhZNUs5VVdNVWJFWVFaZEpIc0NEYTBnX1ZDNFhEZVJJaWhnMVNxUkt3R0hoSGd3cXBkTFZTTVdyN0FxVVYzSl8yNk9DU0Rwb09ZbDdUNTdNSktlN0tIZ1pZSlFITHJOV1ZUekZaZ0xUWlZ3S2hIR1J5elFlMHliSUFCM3pWMENNZjNwTXN0dXdlYWNPb1gwR3lKaDU3cnJYUQ",
           "published_at": "2026-12-23T14:26:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ports",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_1971bf02bd45d7d9",
+          "title": "El tráfico ro-ro de camiones en el puerto de Algeciras superó las 48.600 unidades en noviembre",
+          "title_key": "el trafico ro ro de camiones en el puerto de algeciras supero las 48 600 unidades en noviembre",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSlFpOHJEa2JKaEJzYkFNVGJSSXJkajhvMFVKVDdFd2NLV0Nocy1jRExxWlFZWU9GcktzNnRpYm1CUl9DbENUR21PQ1cxQVZmVXZwdG5naThUcFZ2SUt2QVFOVTZ0ZGZxYXg4U0pnZkJneXAtODluaWs1SnVCd0R5bV9EcEhzMFNoRDBPV3RVT1NVaXNQWThuMmUzV2FwOVNaTXZaWnBIV0FDWGJGVFNpVHplbFFyZEM2T0JSdS1PNnVFUFRmSExFMU1lUGkzRDhuMXFEem8tODdvZkxPd1F3SHRXa2xCSDNXWS1QWkVGdjVFaV9jUGhB",
+          "published_at": "2026-12-24T08:35:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -410,52 +346,6 @@
       ],
       "importance": 4,
       "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_21665adc9194ffd2",
-      "topic": "ports",
-      "first_seen": "2026-12-21T10:41:39Z",
-      "last_seen": "2026-12-21T10:41:39Z",
-      "headline": "El puerto de Algeciras dinamiza sus flujos cargada rodada",
-      "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_e0fec9b14d3024f2",
-          "title": "El puerto de Algeciras dinamiza sus flujos cargada rodada",
-          "title_key": "el puerto de algeciras dinamiza sus flujos cargada rodada",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2clVIZ3UtMlB4aFJQeEk3ZjVvYmZkdGNVLU80WjFaZ0trbnoxYmNxa09pNEZUX3J1amNyWkRRdUlOZURLcGFUM1g1dTJBbzJTNTl5TU11dFFfYUNKLXNsWXlWWmhkUnFBdXhzVVU2TkNjVTA",
-          "published_at": "2026-12-21T10:41:39Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ports",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 55,
-      "operational_impact": "POTENTIAL",
       "operational_eligible": false
     },
     {
@@ -1162,6 +1052,144 @@
       "importance": 4,
       "operational_impact": "NONE",
       "operational_eligible": false
+    },
+    {
+      "event_id": "evt_cbb9483c9ba37b74",
+      "topic": "melilla",
+      "first_seen": "2026-12-04T08:00:00Z",
+      "last_seen": "2026-12-04T08:00:00Z",
+      "headline": "Cobrar ayudas en España y vivir en Marruecos: el chollo de los marroquíes que votaron al PSOE en Melilla",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_a7da971bcfef1764",
+          "title": "Cobrar ayudas en España y vivir en Marruecos: el chollo de los marroquíes que votaron al PSOE en Melilla",
+          "title_key": "cobrar ayudas en espana y vivir en marruecos el chollo de los marroquies que votaron al psoe en melilla",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSTZHMHdUbmJaQjY0NUVkOEROLTFENVFUeWI5cUFFU1lBYVRuTHhQU3RmM0ZERXFhQkdqcW4yLXgwWlVkZW9oYUlkNFBjOGM5SVp3aFdlXy02LTUwQmgwb0xSUlMwcGRTLUN6bmVvNXI2T2c3X0d2YUdzeDJpZEl1VW5RTlJyWGROT284NktvNmVxa0hHNXRSbk4tVlpKZ2JmOWc0bDBJRFc2ZkViWWNIQ0pQSGlfcURoZUFSbzMwSUczaWxpMkRBWDR4SjBmaml5XzV4V1N2em5ra1FqckVHUnJfY1NxNlpiY0RoOU12aWRaTVdNQWlzOGwzbXZKQdIBiAJBVV95cUxNRHVKbU5Ea0NEQWhQMlp4MmltY3FxNURkTlgxSHJ6YWRCdHlabTk0NjI1WnpmWm5jYWM4WnIyaGFodVRXYXhsTjJjT1hkLWVKY1U1VTQ0ZlZSRkVRbGhfMVpVRFpqblBHaXhIVUVnMVREcWctQkFCYmhpY01nWVhXazNZM051Y1ZObGpKdFI2cTJnSEs0RklXd0oyUVNONzBHY3dwa3dhUDhzb1RtdHNTZjZLaTVhUDVlQlBwOF9DU0JDOTB2TG16NWY0VXZ5cklaLVJtUmZfaWFVTHVPMVFHNmtaMHJoUjlKcEd3ZHFRcGQ2SjhvTllJcEN3b2hkYUdTUWFpOGZ5cVM",
+          "published_at": "2026-12-04T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_bfcd6dea34ecf587",
+      "topic": "relations",
+      "first_seen": "2026-12-04T08:00:00Z",
+      "last_seen": "2026-12-04T08:00:00Z",
+      "headline": "Spain's shift to the right strains relations with Morocco",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_d5e5215fe04e4b74",
+          "title": "Spain's shift to the right strains relations with Morocco",
+          "title_key": "spain s shift to the right strains relations with morocco",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQkh5c1lpamJDRTFBSnJiQzQxazh6QXFVRHpMd2xmeExaMnBZa1ZlaE04OVFzQTl1SGFZOEFwcWFUTmZKdWZ5YjVYUGE4TVJzMGtvWENTV0ZvYWlmemY2eDliYlJkSHkwV2JJQ0NmYjF4dGdKNW9STm1yVnlnVkhWLXgyU0xoelBpWHlUdjFFTFhrNnlDWFljdjc4TmxWVzgwRkRFWkY2VDhnZEZReE9TZ2cwblFkNGVIQklYVkFkQjdXZmRZY0NjUmV5R203RFZIMlBhcmxheDdzTVZQc1FUZGI5bG1ZMS1NcXdTTndYZ3hZemRCU3oxdHFpZWFiWnBkWUpN",
+          "published_at": "2026-12-04T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_4730675cc06a8b25",
+      "topic": "ceuta",
+      "first_seen": "2026-12-03T08:00:00Z",
+      "last_seen": "2026-12-03T08:00:00Z",
+      "headline": "Felipe VI apunta a Marruecos al calificar de \"gravísimo atentado\" la crisis migratoria de Ceuta y reclama que la UE proteja sus fronteras",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_11600050ba53d1cc",
+          "title": "Felipe VI apunta a Marruecos al calificar de \"gravísimo atentado\" la crisis migratoria de Ceuta y reclama que la UE proteja sus fronteras",
+          "title_key": "felipe vi apunta a marruecos al calificar de gravisimo atentado la crisis migratoria de ceuta y reclama que la ue proteja sus fronteras",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNWEZlRlpQVGdCRzV2b3hPRjRtN3lDMEJKYktkaG1WMGtpbU16azFXaFNIWXlzeVNINUkyT2szcWwxVUlobDE5cjcyVTJDVnBRa0F2bUx0S3o4T3pNQ1FTWnRtTjZoQzFDVHNQTC1KNnZqQU15cy11TGFXUmxRLUlndVkyM25MU2pPd1p1bUxQeHgzdjQ0YjZRTjlucnRsNzVzd052bGtTcTRMY3VYNnNUVkdxc0dCSGxnOHYzWHY0OHd6OUZrQ3BhTkpjcGFEbHlpcHhPVFhQbEZxWTc1bVNyN3diMS0zWnI2bktvcGxnQzRjMm9tSHFScA",
+          "published_at": "2026-12-03T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
     }
   ],
   "verification_summary": {
@@ -1170,9 +1198,9 @@
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 1,
     "SINGLE_SOURCE": 2,
-    "UNCONFIRMED": 15,
-    "TOTAL": 18
+    "UNCONFIRMED": 16,
+    "TOTAL": 19
   },
   "article_count": 36,
-  "event_count": 18
+  "event_count": 19
 }

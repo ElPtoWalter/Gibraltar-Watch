@@ -1,7 +1,53 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T02:53:51.988497+00:00",
+  "generated_at": "2026-12-28T11:43:50.039169+00:00",
   "events": [
+    {
+      "event_id": "evt_ea8d08e0b5651b1d",
+      "topic": "melilla",
+      "first_seen": "2026-12-28T06:50:00Z",
+      "last_seen": "2026-12-28T06:50:00Z",
+      "headline": "Nueva Melilla denuncia el “sufrimiento humano” en la frontera, con colas que superan las diez horas para los vehículos y hasta cuatro para los peatones",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_88e7ccc8f8ab7ae6",
+          "title": "Nueva Melilla denuncia el “sufrimiento humano” en la frontera, con colas que superan las diez horas para los vehículos y hasta cuatro para los peatones",
+          "title_key": "nueva melilla denuncia el sufrimiento humano en la frontera con colas que superan las diez horas para los vehiculos y hasta cuatro para los peatones",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPbnRTMmV5cjVEcjRsUkhCc2pQSDJLWXU4OC10TURMN2pEQzNqOVlWMkRyeFN3UnZwLWhhbXl1bnNjRUE3dzhWa3N3OWl2N3lVTTFvZDNEbEVhLXZJdGxLR3VMSDZtQXlqTnFpbTdLX3F0cUVsSHRPcXNST21ydDNXOE9jeDBCM083eHJ1czFKbERZTGZsblNjaU9rdE11OFVsVjZpX3NPYlBwTE9kbWRTVER3d2taTFRMTm1LamVyWHdoTjhKcGpzekVDYUVObFN3MXVuZ3NUWlp0V2xEQVlrUlZzNG1UaDBRTlliOUxRUF92RzRnTnpuempjdDRBb0Ja0gGGAkFVX3lxTE0tREs5ZGdBYmFUYWNQSjFKTFVTU1NPWGdBSUhzQU5sVWNVb3FsakVhVGREQWpJYnNRaHhnYzRlcVFMZng5R05NSEJxUzhxbU1iMnMtazF3ZWFSSW0xamk0UTNaLTBOUHA4R2lzcFR4Q1pUZnVXRllEaXBGeVJ6elk0SWNPRHFmRXdWSTBMRVVQOFpvZmxfRFU4aTdsSVE3Qm5mbERsQU9NRk1lS3g3ZWIxLVowS3psc0ptLS1GRTNBNEh5Q1pHRm9jMWZrVVVzM2tTNlB2RlVwYmpkZjhaVnk1Y3NVbmZ5ME85UmNrbUdpbmh0dE9Cb3ZIa0gwT2pTNW1Ua1BjWVE",
+          "published_at": "2026-12-28T06:50:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
     {
       "event_id": "evt_946e5cd5b68bd788",
       "topic": "melilla",
@@ -135,7 +181,7 @@
       "topic": "ports",
       "first_seen": "2026-12-24T08:35:00Z",
       "last_seen": "2026-12-24T08:35:00Z",
-      "headline": "Marruecos impulsa el tráfico de Algeciras mientras Tánger Med le gana terreno en contenedores - Le360 - Le média des actualités du Maroc",
+      "headline": "El tráfico ro-ro de camiones en el puerto de Algeciras superó las 48.600 unidades en noviembre",
       "classification": "OPERATIONAL_SIGNAL",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -154,6 +200,79 @@
       ],
       "articles": [
         {
+          "article_id": "art_1971bf02bd45d7d9",
+          "title": "El tráfico ro-ro de camiones en el puerto de Algeciras superó las 48.600 unidades en noviembre",
+          "title_key": "el trafico ro ro de camiones en el puerto de algeciras supero las 48 600 unidades en noviembre",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSlFpOHJEa2JKaEJzYkFNVGJSSXJkajhvMFVKVDdFd2NLV0Nocy1jRExxWlFZWU9GcktzNnRpYm1CUl9DbENUR21PQ1cxQVZmVXZwdG5naThUcFZ2SUt2QVFOVTZ0ZGZxYXg4U0pnZkJneXAtODluaWs1SnVCd0R5bV9EcEhzMFNoRDBPV3RVT1NVaXNQWThuMmUzV2FwOVNaTXZaWnBIV0FDWGJGVFNpVHplbFFyZEM2T0JSdS1PNnVFUFRmSExFMU1lUGkzRDhuMXFEem8tODdvZkxPd1F3SHRXa2xCSDNXWS1QWkVGdjVFaV9jUGhB",
+          "published_at": "2026-12-24T08:35:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ports",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 55,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_21e38251bee6a143",
+      "topic": "ports",
+      "first_seen": "2026-12-24T08:35:00Z",
+      "last_seen": "2026-12-23T14:26:00Z",
+      "headline": "El Puerto de Algeciras superará por primera vez en un año los 500.000 camiones en la línea con Tánger Med",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "SINGLE_SOURCE",
+      "verification_reason": "Supported by one usable source; independent corroboration is pending.",
+      "sources": [
+        {
+          "source_id": "cadena_ser",
+          "source_name": "Cadena SER",
+          "source_domain": "cadenaser.com",
+          "tier": 3,
+          "official": false,
+          "weight": 3.0
+        },
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "cadena_ser",
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_e6ac8836caccc34c",
+          "title": "El Puerto de Algeciras superará por primera vez en un año los 500.000 camiones en la línea con Tánger Med",
+          "title_key": "el puerto de algeciras superara por primera vez en un ano los 500 000 camiones en la linea con tanger med",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbXhmZExwQ2g0eUdfRDI3UkRzckNCdUxUM1BSSkxmXzdodlVoSVRmLWdKdFdQalpSX003OXFiQXFhVHRIV1pqYllqcDk0RDk3N0E2THRPS0NMSkkyRkNqMVgwOGxjY0ttUmQ2Z05pclBmM1REWk5NYnZ0U2Y0cE82SGFUTFNFNkt0WHlyVEZVUlBVRWpMWC1XT3pCc1hCQjJEMnNVX0QtN09UZ0hPT3JlY2ozTHI5cXk1c09NQ2FUcWp4R1lQQndvb0hacGt0aC1jeGtwakhlV3dPM1RtNWFaeFpRQ3lGNnExcDM3QUxKODBxNXFWeUJF0gGLAkFVX3lxTFAtRHNvcjlaQV9LaWNNYVBFdi1qVHlWeVR2TWpWbHRNbnlRVS04dXZGXzRORlpJSkhmWUV3cXpxa0VlLXRVN2NveVpfbzBFaVFJM192ZTNZRnhieFhPRVc3Vk1WeDhENXV2ZWNpbXprQy1IX3c3NGhoUTNib1cteml3TENGV0RDVHhVc01aWDk0SHFxUWlQcWw1N2lkcFd4TUlMTEdzTWtBSXlCM2hBTHpSMFM0YmZWX2tWWUFuWWRYd3F0Qjh1b2NUVjdzdGVNUGFvSF9oS1RUZEhLckx0TlYwMXBtYlRIOHVpbE9zMG9XWTd5bmtZcDA0QUdsdmZaeEhHOURTeW93X0RuTQ",
+          "published_at": "2026-12-21T06:09:13Z",
+          "observed_at": "",
+          "source_id": "cadena_ser",
+          "source_name": "Cadena SER",
+          "source_domain": "cadenaser.com",
+          "tier": 3,
+          "official": false,
+          "weight": 3.0,
+          "topic": "ports",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "",
+          "description": ""
+        },
+        {
           "article_id": "art_73f263b64f80e05f",
           "title": "El Puerto de Algeciras superará por primera vez el medio millón de camiones en la línea con Tánger Med",
           "title_key": "el puerto de algeciras superara por primera vez el medio millon de camiones en la linea con tanger med",
@@ -168,24 +287,6 @@
           "weight": 1.0,
           "topic": "ports",
           "classification": "OPERATIONAL_SIGNAL",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_de83125cfba42b62",
-          "title": "La línea Algeciras-Tánger Med superará por primera vez el medio millón de camiones anuales",
-          "title_key": "la linea algeciras tanger med superara por primera vez el medio millon de camiones anuales",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdnlHUTd3ZUJDVDVHNEtiTHgtallQclcwSW56dllqLV9iUzhKSldQcHVacGZiMjVBTjJObHhYU3ZPOGdRZjBkekczTmZUdkhVdENHUTFUaUFVN2JGRFBSUmNrbjdHT1BNckk2ZVc5M1FIQ0N2dmxoR1B1ZVBHZXcwLUE3eGJSWGRMckpDTks1d3lWMElCc3hCQVBHRFFpSElrM3FqUFFFVGlRSnRIeVBRTnhCTTBQc21xaFBrLS1KSVBPZG9NaWxRUHhnYVlHVlV5TkZ3bFlXMnhudw",
-          "published_at": "2026-12-21T09:23:02Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ports",
-          "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
         },
@@ -226,24 +327,6 @@
           "description": ""
         },
         {
-          "article_id": "art_33a94cc8673f8370",
-          "title": "La línea Algeciras-Tánger Med se encamina a superar por primera vez los 500.000 camiones en un año",
-          "title_key": "la linea algeciras tanger med se encamina a superar por primera vez los 500 000 camiones en un ano",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOGl1YUwzWGJ4S1J5RlFEWjVsUHlYZWtOXzk0ZzNxYjZ0dGVHRTN6d0xxMmhmR2pDT0U0WkxvdWdPZVlQTW8xN21iVXRLaVRBQndZd2JzWTRtRDA1MGlFLVYyWGJrU1pUOFdmS3JZdzZYV2lrcTFabWFpWEhlTnQzQmJXWC1VNkt1Qm96eXl3MFJNS21UQUh0MFNQVENrb2xXdmpocEs2OTM2cFBPUnhuRXdUcG13TGlOY0dfSS14LXhyQQ",
-          "published_at": "2026-12-22T01:37:06Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ports",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
           "article_id": "art_a4f53e0355ca23c2",
           "title": "Marruecos impulsa el tráfico de Algeciras mientras Tánger Med le gana terreno en contenedores - Le360 - Le média des actualités du Maroc",
           "title_key": "marruecos impulsa el trafico de algeciras mientras tanger med le gana terreno en contenedores le360 le media des actualites du maroc",
@@ -278,27 +361,9 @@
           "classification": "OPERATIONAL_SIGNAL",
           "signal": "",
           "description": ""
-        },
-        {
-          "article_id": "art_1971bf02bd45d7d9",
-          "title": "El tráfico ro-ro de camiones en el puerto de Algeciras superó las 48.600 unidades en noviembre",
-          "title_key": "el trafico ro ro de camiones en el puerto de algeciras supero las 48 600 unidades en noviembre",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSlFpOHJEa2JKaEJzYkFNVGJSSXJkajhvMFVKVDdFd2NLV0Nocy1jRExxWlFZWU9GcktzNnRpYm1CUl9DbENUR21PQ1cxQVZmVXZwdG5naThUcFZ2SUt2QVFOVTZ0ZGZxYXg4U0pnZkJneXAtODluaWs1SnVCd0R5bV9EcEhzMFNoRDBPV3RVT1NVaXNQWThuMmUzV2FwOVNaTXZaWnBIV0FDWGJGVFNpVHplbFFyZEM2T0JSdS1PNnVFUFRmSExFMU1lUGkzRDhuMXFEem8tODdvZkxPd1F3SHRXa2xCSDNXWS1QWkVGdjVFaV9jUGhB",
-          "published_at": "2026-12-24T08:35:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ports",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "",
-          "description": ""
         }
       ],
-      "importance": 55,
+      "importance": 66,
       "operational_impact": "POTENTIAL",
       "operational_eligible": false
     },
@@ -651,6 +716,52 @@
       "operational_eligible": false
     },
     {
+      "event_id": "evt_6111ec6270fad44b",
+      "topic": "relations",
+      "first_seen": "2026-12-10T02:07:23Z",
+      "last_seen": "2026-12-10T08:00:00Z",
+      "headline": "Spain And Morocco: Rediscovering The Spirit Of Convivencia – From Electoral Confrontation To A Shared Mediterranean And African Future - Analysis",
+      "classification": "ANALYSIS",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_e897efd62fc9efa8",
+          "title": "Spain And Morocco: Rediscovering The Spirit Of Convivencia – From Electoral Confrontation To A Shared Mediterranean And African Future - Analysis",
+          "title_key": "spain and morocco rediscovering the spirit of convivencia from electoral confrontation to a shared mediterranean and african future analysis",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNMDVXTnJ0dDRaSUpEVDB4VHEzdGd6UjdQcUJuaEppUmxDX3hGZlZkT2dUNkw3LXdwTmRhUUJrRjFTbzBqU3RXVzFQTGJZcUs0Nl9qVlRvalI4SHhPV3ZjSU1XVFJqZGw2UERpdDUwOEltVG93TW1MaHctQ1Ytdml6SmhSVmdZa2FmWnJvS1NKR0JPTWZ0UEVuV0VLa21Rd0IyUXQwVFVadGktVnBpOGJQbk1iVFRXQXRBaFp2NmtucE1HLUlZRXZLZG9vN08wV2phZW90U2JjTXVXUmdDdmpYb0VhczJoSHZyWmstNnRoa1ZhN0pMYkdpb2R0b2dXTDFNaXM3clA2NWVmV1BM",
+          "published_at": "2026-12-10T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "ANALYSIS",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 17,
+      "operational_impact": "CONTEXT",
+      "operational_eligible": false
+    },
+    {
       "event_id": "evt_23048c1584e92a6a",
       "topic": "melilla",
       "first_seen": "2026-12-09T09:57:43Z",
@@ -694,52 +805,6 @@
       ],
       "importance": 4,
       "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_6111ec6270fad44b",
-      "topic": "relations",
-      "first_seen": "2026-12-10T02:07:23Z",
-      "last_seen": "2026-12-10T02:07:23Z",
-      "headline": "Spain And Morocco: Rediscovering The Spirit Of Convivencia – From Electoral Confrontation To A Shared Mediterranean And African Future - Analysis",
-      "classification": "ANALYSIS",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_e897efd62fc9efa8",
-          "title": "Spain And Morocco: Rediscovering The Spirit Of Convivencia – From Electoral Confrontation To A Shared Mediterranean And African Future - Analysis",
-          "title_key": "spain and morocco rediscovering the spirit of convivencia from electoral confrontation to a shared mediterranean and african future analysis",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNMDVXTnJ0dDRaSUpEVDB4VHEzdGd6UjdQcUJuaEppUmxDX3hGZlZkT2dUNkw3LXdwTmRhUUJrRjFTbzBqU3RXVzFQTGJZcUs0Nl9qVlRvalI4SHhPV3ZjSU1XVFJqZGw2UERpdDUwOEltVG93TW1MaHctQ1Ytdml6SmhSVmdZa2FmWnJvS1NKR0JPTWZ0UEVuV0VLa21Rd0IyUXQwVFVadGktVnBpOGJQbk1iVFRXQXRBaFp2NmtucE1HLUlZRXZLZG9vN08wV2phZW90U2JjTXVXUmdDdmpYb0VhczJoSHZyWmstNnRoa1ZhN0pMYkdpb2R0b2dXTDFNaXM3clA2NWVmV1BM",
-          "published_at": "2026-12-10T02:07:23Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "ANALYSIS",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 17,
-      "operational_impact": "CONTEXT",
       "operational_eligible": false
     },
     {
@@ -1197,10 +1262,10 @@
     "CONFIRMED_PRIMARY": 0,
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 1,
-    "SINGLE_SOURCE": 2,
-    "UNCONFIRMED": 16,
-    "TOTAL": 19
+    "SINGLE_SOURCE": 3,
+    "UNCONFIRMED": 17,
+    "TOTAL": 21
   },
   "article_count": 36,
-  "event_count": 19
+  "event_count": 21
 }

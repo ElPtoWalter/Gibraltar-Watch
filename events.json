@@ -1,7 +1,117 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T04:40:35.694359+00:00",
+  "generated_at": "2026-12-29T13:38:03.768080+00:00",
   "events": [
+    {
+      "event_id": "evt_657e8d7fcaba8d2e",
+      "topic": "ceuta",
+      "first_seen": "2026-12-28T12:21:21Z",
+      "last_seen": "2026-12-29T11:51:09Z",
+      "headline": "Marruecos refuerza la vigilancia en la frontera con Ceuta ante las celebraciones de Año Nuevo",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_a4666ba46cf28905",
+          "title": "Marruecos refuerza la vigilancia en la frontera con Ceuta ante las celebraciones de Año Nuevo",
+          "title_key": "marruecos refuerza la vigilancia en la frontera con ceuta ante las celebraciones de ano nuevo",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa2pBXzlBSVJaUVByVzFhTGVTbWZRa3c4eHJmS1l5MnNvOU1fZ2tXaWROR19jYXV3ZDJPLWg3LWZLNlpSb3VFd1UydEM0LV9HTFFNYVZxOUpwMUE3bDl4QmZjVVVDQ0VWUGFJSGZac1pPYkJtQ3JEdTdIbm9xWVNvZ05MWHFqLUIwWDdFU0sxc29GRkJzR0dXM1B0RTFiM0J2WkliUlZob2NrQlNTRTA2dkFjTkttOWM",
+          "published_at": "2026-12-28T12:21:21Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_1a243ac3660fea23",
+          "title": "Marruecos blinda su frontera con Ceuta para evitar nuevas entradas durante Nochevieja",
+          "title_key": "marruecos blinda su frontera con ceuta para evitar nuevas entradas durante nochevieja",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWVJQTlBFdUR5VFY3ZWxWNFVlXzg1V0o2UlRxWHZ4cm0xcEg5bEIzazEzNkJmYTNibjdnYXU2VE1pNkM4SHN4cVNSRy1BRHR1OHVJMlc0NG9MRnh0ay0xMy1kNG1WZmN0UVRBQjZvUldlZE1JRGxPT3lZVGh6WTBCVDBnOWNyemxXUVhlRTJiZXFNQ3l4Tk1odlJERUlEa04zYWtFbWtYZ0UzQ2Foc2pQeWZfNVdUVm95c0J6R0gzOUwxUzZhZ0tYT1g3TmEwak5Ic2tIdUJXVXVpd9IB2gFBVV95cUxQQmJfdjBvcFd1em1kZ3hZcERhRFZfXzdoRHRhTzEzVHVmTlNMU2RrODdmLXRkc0NHbEZmTGc2Y1JBMVBZZTRzNU15QjktZ3dvbkVzcDZ2TURUWl96WVFHOUdPSlFtOXZKRy0yX1lLanh1Uld4WHpCalhLZEljeFhRMGpFOWJ1N3hoOUYtNmU5Y3B4blpjZTZ2SnAwM3FzNThfeUFfSkNFcVJSLXdjLVl4bFVsd20tQllPOUdLMkhVOW5vTE9yYTJwWlY3VVVjWkRxVUFOV3dKODV1UQ",
+          "published_at": "2026-12-29T11:51:09Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_8ee6339f8cf22158",
+      "topic": "melilla",
+      "first_seen": "2026-12-29T10:58:47Z",
+      "last_seen": "2026-12-29T10:58:47Z",
+      "headline": "Crecer entre Melilla y Marruecos: una infancia cruzando la frontera - RTVE.es",
+      "classification": "FACT",
+      "verification_status": "SINGLE_SOURCE",
+      "verification_reason": "Supported by one usable source; independent corroboration is pending.",
+      "sources": [
+        {
+          "source_id": "rtve",
+          "source_name": "RTVE",
+          "source_domain": "rtve.es",
+          "tier": 4,
+          "official": false,
+          "weight": 4.0
+        }
+      ],
+      "source_ids": [
+        "rtve"
+      ],
+      "articles": [
+        {
+          "article_id": "art_a44bc5b349a4142f",
+          "title": "Crecer entre Melilla y Marruecos: una infancia cruzando la frontera - RTVE.es",
+          "title_key": "crecer entre melilla y marruecos una infancia cruzando la frontera",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbEw0bGJkSk55bDJzckQ1aHFQTXYxc1FsOGttM24tZXhkQzlNdmZJVlhDX3JIbnlvZzYyVFN2dFN1WTJLbTM1NVRkeTJITWNyaUxUcWN3eEl2Rzl6TjNoUHVUMlBTaHpvWlBXQ0x5RWZXeVIzNVVjRkh4OU9xSlBiNEF5OThram5lZXpjLUkxUDJ2bmp3Q29tNGFYWDFzalp0cWRLVTl0Qkd3bDM0Ujdn",
+          "published_at": "2026-12-29T10:58:47Z",
+          "observed_at": "",
+          "source_id": "rtve",
+          "source_name": "RTVE",
+          "source_domain": "rtve.es",
+          "tier": 4,
+          "official": false,
+          "weight": 4.0,
+          "topic": "melilla",
+          "classification": "FACT",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 43,
+      "operational_impact": "CONTEXT",
+      "operational_eligible": false
+    },
     {
       "event_id": "evt_c178a371e46e91a5",
       "topic": "ports",
@@ -49,57 +159,11 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_657e8d7fcaba8d2e",
-      "topic": "ceuta",
-      "first_seen": "2026-12-28T12:21:21Z",
-      "last_seen": "2026-12-28T12:21:21Z",
-      "headline": "Marruecos refuerza la vigilancia en la frontera con Ceuta ante las celebraciones de Año Nuevo",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_a4666ba46cf28905",
-          "title": "Marruecos refuerza la vigilancia en la frontera con Ceuta ante las celebraciones de Año Nuevo",
-          "title_key": "marruecos refuerza la vigilancia en la frontera con ceuta ante las celebraciones de ano nuevo",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa2pBXzlBSVJaUVByVzFhTGVTbWZRa3c4eHJmS1l5MnNvOU1fZ2tXaWROR19jYXV3ZDJPLWg3LWZLNlpSb3VFd1UydEM0LV9HTFFNYVZxOUpwMUE3bDl4QmZjVVVDQ0VWUGFJSGZac1pPYkJtQ3JEdTdIbm9xWVNvZ05MWHFqLUIwWDdFU0sxc29GRkJzR0dXM1B0RTFiM0J2WkliUlZob2NrQlNTRTA2dkFjTkttOWM",
-          "published_at": "2026-12-28T12:21:21Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
       "event_id": "evt_946e5cd5b68bd788",
       "topic": "melilla",
       "first_seen": "2026-12-25T10:05:28Z",
-      "last_seen": "2026-12-28T09:47:45Z",
-      "headline": "Marruecos refuerza las fronteras con Ceuta y Melilla para evitar asaltos durante las fiestas de Año Nuevo",
+      "last_seen": "2026-12-28T09:52:00Z",
+      "headline": "Marruecos despliega a sus fuerzas en la frontera de Ceuta antes de Nochevieja: qué está pasando y por qué se temen entradas masivas",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -177,6 +241,24 @@
           "title_key": "medios marroquies senalan a espana por las colas en la frontera el faro de melilla",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY29wWVJnWlJhM1VqMGNfNkV5OGZQYzg2U3F1aEcyYW51Y2xHamFybV9RcnFrY2p5ZXppRm94bkVoV1lWNTV6YlA4bzRBSzBSclZiMVppRHR0QktXZllsdXpzb3BuQ0JGM1hudkwxRkc2WXBoVUp5dVM2dFo1RVhzZlRWT1pLOUpEeTU1YXVGelJoX1N0SFHSAZsBQVVfeXFMT0JfelI4bDdhWWJsVVFTRjJpOGJEQmpNakFNMkFtOXNXdGpQY0ZUa3VsRG1wUGdhLVFvYnh5Y3RIQ3FTeHNYMFBrYXVNekVSTlhjTFUwaV9ZbjBPUm9pZzNFS2h3a1BLblZ2b3VHbm1zaWhwdlJ1S0pvSzBjZTUxVmdOV2NsSWI2Nm5vVS1RWE9LTHZ6b2dKQldJR2s",
           "published_at": "2026-12-28T09:47:45Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_c9af05763354d3fc",
+          "title": "Marruecos despliega a sus fuerzas en la frontera de Ceuta antes de Nochevieja: qué está pasando y por qué se temen entradas masivas",
+          "title_key": "marruecos despliega a sus fuerzas en la frontera de ceuta antes de nochevieja que esta pasando y por que se temen entradas masivas",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZVllT1dGN0FyTGxQR3BSNDVWT1IwSVhBOTdsVlVlcUFiN0FQN0JCb0xHX3o2Z3BCb29hX19rX3ljdzdCZXVtcHJxMFpHaUhjU0Q0S2dwTmN3TjZnY0RJMm9fai1YMDhpZWZNZHNzVlNzWnljN0NuWDZTR0VfTWJ4NFFSOXJZSWZIb2lDVlgzTHlKOFFZTDJ5UUVhNFBKT2lTWFdwaDNFTFUwNFlQV2NkRlczYVhPeWhnaURGTVV4c25uSkU",
+          "published_at": "2026-12-28T09:52:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -524,12 +606,12 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_f2d2200ac2f1f08f",
+      "event_id": "evt_be320c6629f1f96b",
       "topic": "traffic",
-      "first_seen": "2026-12-22T07:30:25Z",
-      "last_seen": "2026-12-22T07:30:25Z",
-      "headline": "Caribbean Maritime Security Hub",
-      "classification": "UNCONFIRMED",
+      "first_seen": "2026-12-22T12:41:26Z",
+      "last_seen": "2026-12-22T12:41:26Z",
+      "headline": "Suez Canal matches Cape of Good Hope route in containership traffic",
+      "classification": "OPERATIONAL_SIGNAL",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
       "sources": [
@@ -547,11 +629,11 @@
       ],
       "articles": [
         {
-          "article_id": "art_5a6dc81f63c36274",
-          "title": "Caribbean Maritime Security Hub",
-          "title_key": "caribbean maritime security hub",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SaXlFOFFyQlc5TXZlZ1ZWejJ6OFhUUDZfaEthZDl3eVJYQmZ3YTgwNC1aWVc4M01kaF9SdXlfaG0ydGs2T19vYXRmbkJhbGRsTkFHWl9PbkNUYUVpNnRMYnZ1aGNXY21KOXpwRXctUGFSZUhhbWZhY3I4OA",
-          "published_at": "2026-12-22T07:30:25Z",
+          "article_id": "art_2d11aa553c6b9859",
+          "title": "Suez Canal matches Cape of Good Hope route in containership traffic",
+          "title_key": "suez canal matches cape of good hope route in containership traffic",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMEhhcWpvV29hM0U0SWVMMG1JaXpxZ0g4WlpsYWYxLTg2TEFHdlJPN1p5N3liS2Z2cTJ5cmZoRUk2ZDlmbUZlR2lXTzhTQU1wanRzTGJSUmFyZng1dHFxUW9vNEJ6YXNaRlV4aDVvZU9SeWdGUEl6dlRGbGwyYXAtVFZITVRsZjdSbkxoZzRRMFpUZndFNlE",
+          "published_at": "2026-12-22T12:41:26Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -560,13 +642,13 @@
           "official": false,
           "weight": 1.0,
           "topic": "traffic",
-          "classification": "UNCONFIRMED",
+          "classification": "OPERATIONAL_SIGNAL",
           "signal": "",
           "description": ""
         }
       ],
-      "importance": 4,
-      "operational_impact": "NONE",
+      "importance": 55,
+      "operational_impact": "POTENTIAL",
       "operational_eligible": false
     },
     {
@@ -666,19 +748,11 @@
       "topic": "relations",
       "first_seen": "2026-12-10T08:00:00Z",
       "last_seen": "2026-12-12T10:58:00Z",
-      "headline": "La Policía plantea a la jueza la “hipótesis” de que parte del Gobierno de Marruecos esté detrás de la entrada masiva a Ceuta",
-      "classification": "FACT",
-      "verification_status": "SINGLE_SOURCE",
-      "verification_reason": "Supported by one usable source; independent corroboration is pending.",
+      "headline": "Juan Jesús Vivas, presidente de Ceuta: \"Feijóo ha dejado claro que quiere unas buenas relaciones con Marruecos, pero nuestra soberanía y la de Melilla es irrenunciable\"",
+      "classification": "ANALYSIS",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
       "sources": [
-        {
-          "source_id": "elpais",
-          "source_name": "El País",
-          "source_domain": "elpais.com",
-          "tier": 3,
-          "official": false,
-          "weight": 3.0
-        },
         {
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -689,28 +763,9 @@
         }
       ],
       "source_ids": [
-        "elpais",
         "unknown"
       ],
       "articles": [
-        {
-          "article_id": "art_b29182ae30bffded",
-          "title": "La Policía plantea a la jueza la “hipótesis” de que parte del Gobierno de Marruecos esté detrás de la entrada masiva a Ceuta",
-          "title_key": "la policia plantea a la jueza la hipotesis de que parte del gobierno de marruecos este detras de la entrada masiva a ceuta",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMGQzNlNudTRSNThueFM3OXRIRzh0WGxkYkVCNFhTZXZsVjlfN1BWVGVGRUR6T0Vyb0dnQjRpM05ld0hMeUhPanExbVpCcjBxc0RoaVNZVDRFeE14WklFRHVQai1KYkI1VEx4aFo2S2l4X0dtU29kNzljUksteDEwMGRKbzNtcTRzb3BQTXR1dE93OTRJb2o4Rl9TaHVxdVZ1Umswb2RIVFNJS0VNcEhJdWEyZjNjeTFRd3J5RVd2UUdKeFZrUEt3UkljMkpTNHU2cVhYVjJjNDVyVEQ2MzVUTjh0MW9GNFFFYWczb2Iya1RpRVFJRzYw0gGLAkFVX3lxTFB6UUkwQkwxdGpNdjNoc1ptVzEtMlJ6bXY0bTItX1lzR0hjSjl0OUFKbDFsQ0hLeUN6VUZ1ZDhaS2pVSnhFTkx0clJ1c243WGhNTmVhNllyd3pFRldmVmtUQVk5RmZJNEZGVXhfekFINFRLcndITnBXejhzSUxMRFd1Z3JwenV4WnA5YXplY2FDaDNJYVBTTUc2Y1ZDMlBXd0czUTBVdUhpVHJsYnVpQWFadHVyeFlObngwdXVodmZZOXFpV2pyTEVwTVlQMDcxSkdGSmtTdFYxaVdYVjVLUXFTUmp0Y056Y2syRmRZQkNVUFRUZ2pqVm1xMTdzSENTSW5OSXVKMHczcXBvZw",
-          "published_at": "2026-12-10T08:00:00Z",
-          "observed_at": "",
-          "source_id": "elpais",
-          "source_name": "El País",
-          "source_domain": "elpais.com",
-          "tier": 3,
-          "official": false,
-          "weight": 3.0,
-          "topic": "relations",
-          "classification": "FACT",
-          "signal": "",
-          "description": ""
-        },
         {
           "article_id": "art_fb3ac81e46e46c3e",
           "title": "Juan Jesús Vivas, presidente de Ceuta: \"Feijóo ha dejado claro que quiere unas buenas relaciones con Marruecos, pero nuestra soberanía y la de Melilla es irrenunciable\"",
@@ -766,7 +821,7 @@
           "description": ""
         }
       ],
-      "importance": 46,
+      "importance": 17,
       "operational_impact": "CONTEXT",
       "operational_eligible": false
     },
@@ -1191,98 +1246,6 @@
       "importance": 4,
       "operational_impact": "NONE",
       "operational_eligible": false
-    },
-    {
-      "event_id": "evt_53fbe983beb8087f",
-      "topic": "melilla",
-      "first_seen": "2026-12-06T08:00:00Z",
-      "last_seen": "2026-12-06T08:00:00Z",
-      "headline": "Melilla, la ciudad de las 15.238 \"paguitas\": el fraude de cobrar 1.600 € en ayudas españolas, vivir en Nador e ir a votar al PSOE",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_d6095068cabafbd1",
-          "title": "Melilla, la ciudad de las 15.238 \"paguitas\": el fraude de cobrar 1.600 € en ayudas españolas, vivir en Nador e ir a votar al PSOE",
-          "title_key": "melilla la ciudad de las 15 238 paguitas el fraude de cobrar 1 600 en ayudas espanolas vivir en nador e ir a votar al psoe",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSjZ2cUkwZEFHeHlWRFBQYy1FYmpoc2U2XzVVRHNNOWRfVC1jNGdPa0tKN08xYlREaHFfOEVySjJrODR4azZMTHZxbWZJTUpmeWZEQlU5blVwRUI3REhJaG5aZEtaTHRCNDN1ZE9zbDZFNENpSzl6bVE5NnY5cEozblBYRDQ4TGk1dEdGVk84Y05aYmxKLUE4YVdSR0hhY21QMkFEOGwxakZ1TEhaTkxoVWI3M09jTUVCdzl3bktCWUw1SWthODIxUGNITDBjT0o1V3NaTldzLWwxbnI2OExYeGVuSWxDd9IB6wFBVV95cUxNR2h3RWs5NnVJRkZjMXpIYVRBRHcwMUxsZUpaNE5mM3RSdzNMVWdxT2xIX2xYejFmaXZjei1KNVhZNDZIVm1wNDB2Y25OQUhEOXdocHhNSzBWRDJaYU5DSTEzSm84cjc2SGVaSjlDMEJ0Q3ZwaXBkX3Y0SGFtS0RZam51WlJpNVZySXNVNEQ0ekFBU3NTdWR2ZVhZRDkzZzJ2aG14MjJXcm9oZVlURGtlSFBkQVhJdEY2dkNKLXZ2SzdVSkttQ2VtTmJ3bEFlUVpyd05sakFha3YxQnRfNkRWZlVhLXZpV0U5c0pj",
-          "published_at": "2026-12-06T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_a5c01de79de914ce",
-      "topic": "ceuta",
-      "first_seen": "2026-12-04T08:00:00Z",
-      "last_seen": "2026-12-05T14:10:00Z",
-      "headline": "Spanish police identify suspected Moroccan spies in migrant surge hotspot Ceuta",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_0af768ed2844b7b5",
-          "title": "Spanish police identify suspected Moroccan spies in migrant surge hotspot Ceuta",
-          "title_key": "spanish police identify suspected moroccan spies in migrant surge hotspot ceuta",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTkctWUhJYkNTNE1Ga0V4WnVQWlVfbnVCVTBXaDNjdlM3endTa0xrbFRsQ0lzLW9vdmdWR3NCbE9Ub2E0ZXRKaE9Ib2FpSVNlX1FtaGZtM25DUTJ4dnhKN1hGM0pjRHVXdXRLTzB6azdsRUkxQ2xQOE45LV95dmYtM0o1bjZHVHM",
-          "published_at": "2026-12-05T14:10:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
     }
   ],
   "verification_summary": {
@@ -1291,9 +1254,9 @@
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 1,
     "SINGLE_SOURCE": 3,
-    "UNCONFIRMED": 18,
-    "TOTAL": 22
+    "UNCONFIRMED": 17,
+    "TOTAL": 21
   },
   "article_count": 36,
-  "event_count": 22
+  "event_count": 21
 }

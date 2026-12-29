@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T13:38:03.768080+00:00",
+  "generated_at": "2026-12-29T21:16:11.519245+00:00",
   "events": [
     {
       "event_id": "evt_657e8d7fcaba8d2e",
@@ -277,52 +277,6 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_5392daa228333346",
-      "topic": "relations",
-      "first_seen": "2026-12-28T07:45:37Z",
-      "last_seen": "2026-12-28T07:45:37Z",
-      "headline": "Marruecos corta las exportaciones de diésel a España tras la crisis de Ceuta y desaparecen los envíos en los últimos registros",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_18c9e825dd0cfa12",
-          "title": "Marruecos corta las exportaciones de diésel a España tras la crisis de Ceuta y desaparecen los envíos en los últimos registros",
-          "title_key": "marruecos corta las exportaciones de diesel a espana tras la crisis de ceuta y desaparecen los envios en los ultimos registros",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONE9qd0h1X1NPVjNuTWJkd1VHRlByVkxieU9nSmljT1VNa3plbUE2cjNWd0ZtRVFKLUhmMm1DZ0hQUUJiVktXS1UtWm5XSmIzNU9qSWtLeU1GeU54V3B4VHlRa1lydXRoOGdpRjRmLXRWYllvUnVyVjhZV2NCR1F2QlFqVW9FQ2RHSTBhODV1aU90ejFrdWhLUmltYTBIMkJVdlRrOUxuamU5UHBwRVBVM1N6NmRIbzRRenNqcDdrR1NTXy1KWmZibFBjc2FYV0Y4YThqQTlMYXVFVmxhaEQyamdPNA",
-          "published_at": "2026-12-28T07:45:37Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
       "event_id": "evt_ea8d08e0b5651b1d",
       "topic": "melilla",
       "first_seen": "2026-12-28T06:50:00Z",
@@ -359,52 +313,6 @@
           "official": false,
           "weight": 1.0,
           "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_5f0fd4e634c369e9",
-      "topic": "ceuta",
-      "first_seen": "2026-12-24T17:05:31Z",
-      "last_seen": "2026-12-24T17:05:31Z",
-      "headline": "Migrant Surge in Spain’s Ceuta Sparks Border Crisis",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_1a7750b55695beaa",
-          "title": "Migrant Surge in Spain’s Ceuta Sparks Border Crisis",
-          "title_key": "migrant surge in spain s ceuta sparks border crisis",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTLUQzWnowUnVwV1BlMjZxenhIMVRhWGRPZGZINGpXVWEyZFFqRk5OaUJ3Q2t1WjUyUnlNQWJWSENCSWJWSlJ5b1NGNU45dw",
-          "published_at": "2026-12-24T17:05:31Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
@@ -606,12 +514,12 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_be320c6629f1f96b",
+      "event_id": "evt_f2d2200ac2f1f08f",
       "topic": "traffic",
-      "first_seen": "2026-12-22T12:41:26Z",
-      "last_seen": "2026-12-22T12:41:26Z",
-      "headline": "Suez Canal matches Cape of Good Hope route in containership traffic",
-      "classification": "OPERATIONAL_SIGNAL",
+      "first_seen": "2026-12-22T07:30:25Z",
+      "last_seen": "2026-12-22T07:30:25Z",
+      "headline": "Caribbean Maritime Security Hub",
+      "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
       "sources": [
@@ -629,11 +537,11 @@
       ],
       "articles": [
         {
-          "article_id": "art_2d11aa553c6b9859",
-          "title": "Suez Canal matches Cape of Good Hope route in containership traffic",
-          "title_key": "suez canal matches cape of good hope route in containership traffic",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMEhhcWpvV29hM0U0SWVMMG1JaXpxZ0g4WlpsYWYxLTg2TEFHdlJPN1p5N3liS2Z2cTJ5cmZoRUk2ZDlmbUZlR2lXTzhTQU1wanRzTGJSUmFyZng1dHFxUW9vNEJ6YXNaRlV4aDVvZU9SeWdGUEl6dlRGbGwyYXAtVFZITVRsZjdSbkxoZzRRMFpUZndFNlE",
-          "published_at": "2026-12-22T12:41:26Z",
+          "article_id": "art_5a6dc81f63c36274",
+          "title": "Caribbean Maritime Security Hub",
+          "title_key": "caribbean maritime security hub",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SaXlFOFFyQlc5TXZlZ1ZWejJ6OFhUUDZfaEthZDl3eVJYQmZ3YTgwNC1aWVc4M01kaF9SdXlfaG0ydGs2T19vYXRmbkJhbGRsTkFHWl9PbkNUYUVpNnRMYnZ1aGNXY21KOXpwRXctUGFSZUhhbWZhY3I4OA",
+          "published_at": "2026-12-22T07:30:25Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -642,13 +550,13 @@
           "official": false,
           "weight": 1.0,
           "topic": "traffic",
-          "classification": "OPERATIONAL_SIGNAL",
+          "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
         }
       ],
-      "importance": 55,
-      "operational_impact": "POTENTIAL",
+      "importance": 4,
+      "operational_impact": "NONE",
       "operational_eligible": false
     },
     {
@@ -688,6 +596,70 @@
           "official": false,
           "weight": 1.0,
           "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_738ba52c86955cc2",
+      "topic": "relations",
+      "first_seen": "2026-12-11T08:00:00Z",
+      "last_seen": "2026-12-14T08:00:00Z",
+      "headline": "Feijóo pone sobre la mesa la relación con Marruecos tras la invasión de Ceuta en su reunión con Sánchez",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_02ea8f9ffd4c20d0",
+          "title": "La relación con Marruecos: un diagnóstico",
+          "title_key": "la relacion con marruecos un diagnostico",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT1E0VTdyQVBWTko3TlBzWEJwMzZNUmQzMmdFdmRMR2FHY0FFb3BqanFuTDMwNzF5U3F4bFh5MFJiVXRmTDBXZWx2RXVMbzhHOUdCcjJhVFIzTG10ZktVVHhFQmJyV3NJWmplWUpBdnd4V0t5QWpKYlFEMlNFWkhBU0FLNGpSNlNVaGloTTRieUhPNG16c0RtM0pnelJ3ZHRxbkdyS2FR0gGrAUFVX3lxTFAxcVBtTzBPbjFxbWxOVG1nMy1veGUwUllxY3dRY3AzRHVGY3MwM3J4ZVgxajBBRFo4Y3Y5bWtGUDVMVGs3OFNTZ1dORFFjVVhaRWxackVlMVZxUVlXVWtpWlFvOUVDT1k2Q0ZpRnhvVFI1U0VBZEVzc3ROdndpQnJJXzg1TGNsczF2SVJ2Nm16cUZwWEpHYVRnQjFIM09qdTZZSTNNWGxDU2R5dw",
+          "published_at": "2026-12-11T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_2862860ba84c6b79",
+          "title": "Feijóo pone sobre la mesa la relación con Marruecos tras la invasión de Ceuta en su reunión con Sánchez",
+          "title_key": "feijoo pone sobre la mesa la relacion con marruecos tras la invasion de ceuta en su reunion con sanchez",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONC1wMnJzR3hKeTd1ZTJhQ2xhcmVuQnVvRUtsb1NOOWwxN2hMU2dqM3B0NHNCblhqbU44aFNtLUlwcnFVQmZHQjJtV0NNMEtTa3lQdzVBeHJqU3owRXVJUTEtOWFNZGwyLWgtNWxNNjJKeWthYi1JRjZvMFBWSjV0amR4Wkw3X0tjYUt5R1I2b3dUbUdaekUwQWlEWDVzNGVUS2FQOGYzWHdUZjhvNlpERFMwTm5iRWFRZVE",
+          "published_at": "2026-12-14T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
@@ -869,52 +841,6 @@
       ],
       "importance": 43,
       "operational_impact": "CONTEXT",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_738ba52c86955cc2",
-      "topic": "relations",
-      "first_seen": "2026-12-11T08:00:00Z",
-      "last_seen": "2026-12-11T08:00:00Z",
-      "headline": "La relación con Marruecos: un diagnóstico",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_02ea8f9ffd4c20d0",
-          "title": "La relación con Marruecos: un diagnóstico",
-          "title_key": "la relacion con marruecos un diagnostico",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT1E0VTdyQVBWTko3TlBzWEJwMzZNUmQzMmdFdmRMR2FHY0FFb3BqanFuTDMwNzF5U3F4bFh5MFJiVXRmTDBXZWx2RXVMbzhHOUdCcjJhVFIzTG10ZktVVHhFQmJyV3NJWmplWUpBdnd4V0t5QWpKYlFEMlNFWkhBU0FLNGpSNlNVaGloTTRieUhPNG16c0RtM0pnelJ3ZHRxbkdyS2FR0gGrAUFVX3lxTFAxcVBtTzBPbjFxbWxOVG1nMy1veGUwUllxY3dRY3AzRHVGY3MwM3J4ZVgxajBBRFo4Y3Y5bWtGUDVMVGs3OFNTZ1dORFFjVVhaRWxackVlMVZxUVlXVWtpWlFvOUVDT1k2Q0ZpRnhvVFI1U0VBZEVzc3ROdndpQnJJXzg1TGNsczF2SVJ2Nm16cUZwWEpHYVRnQjFIM09qdTZZSTNNWGxDU2R5dw",
-          "published_at": "2026-12-11T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
       "operational_eligible": false
     },
     {
@@ -1246,6 +1172,52 @@
       "importance": 4,
       "operational_impact": "NONE",
       "operational_eligible": false
+    },
+    {
+      "event_id": "evt_2eb16808042449d2",
+      "topic": "ceuta",
+      "first_seen": "2026-12-05T14:10:00Z",
+      "last_seen": "2026-12-05T14:10:00Z",
+      "headline": "Spanish police identify suspected Moroccan spies in migrant surge hotspot Ceuta",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_0af768ed2844b7b5",
+          "title": "Spanish police identify suspected Moroccan spies in migrant surge hotspot Ceuta",
+          "title_key": "spanish police identify suspected moroccan spies in migrant surge hotspot ceuta",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTkctWUhJYkNTNE1Ga0V4WnVQWlVfbnVCVTBXaDNjdlM3endTa0xrbFRsQ0lzLW9vdmdWR3NCbE9Ub2E0ZXRKaE9Ib2FpSVNlX1FtaGZtM25DUTJ4dnhKN1hGM0pjRHVXdXRLTzB6azdsRUkxQ2xQOE45LV95dmYtM0o1bjZHVHM",
+          "published_at": "2026-12-05T14:10:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
     }
   ],
   "verification_summary": {
@@ -1254,9 +1226,9 @@
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 1,
     "SINGLE_SOURCE": 3,
-    "UNCONFIRMED": 17,
-    "TOTAL": 21
+    "UNCONFIRMED": 16,
+    "TOTAL": 20
   },
   "article_count": 36,
-  "event_count": 21
+  "event_count": 20
 }

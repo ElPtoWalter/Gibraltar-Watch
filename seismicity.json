@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-29T13:37:41Z",
+  "checked_at": "2026-12-29T21:15:42Z",
   "source": "USGS Earthquake Catalog",
-  "source_query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-29T13%3A37%3A41Z&endtime=2026-12-29T13%3A37%3A41Z&minlatitude=34.0&maxlatitude=38.0&minlongitude=-8.0&maxlongitude=-1.5&minmagnitude=1.0&orderby=time&limit=20000",
+  "source_query": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-29T21%3A15%3A42Z&endtime=2026-12-29T21%3A15%3A42Z&minlatitude=34.0&maxlatitude=38.0&minlongitude=-8.0&maxlongitude=-1.5&minmagnitude=1.0&orderby=time&limit=20000",
   "status": "OK",
   "data_note_es": "Actividad reciente con un evento máximo de magnitud 4.8. Consulta siempre la información oficial del IGN.",
   "data_note_en": "Recent activity includes a maximum magnitude 4.8 event. Always consult official seismic authorities.",
   "periods": {
     "24h": 0,
-    "7d": 1,
+    "7d": 0,
     "30d": 1
   },
   "max_magnitude_30d": 4.8,

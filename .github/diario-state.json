@@ -1,9 +1,9 @@
 {
   "version": 4,
   "latest_entry": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "headline": "Ceuta y Melilla: qué aportan los titulares y qué falta comprobar",
-    "summary": "Selección automática de 3 referencias de 3 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
+    "summary": "Selección automática de 7 referencias de 6 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
     "url": "diario/actual.html",
     "material_archive": false,
     "status_snapshot": {
@@ -25,45 +25,50 @@
       }
     },
     "source_keys": [
-      "88e7ccc8f8ab7ae619eb",
-      "d482342b350b83f8b2d8",
-      "d5bddc76d3ca0ddff8b7"
+      "18c9e825dd0cfa127064",
+      "1a243ac3660fea2375b9",
+      "4f4da34cc59254961a9c",
+      "740849405ede2e8200ec",
+      "a44bc5b349a4142fd58a",
+      "a4666ba46cf2890515b2",
+      "c9af05763354d3fca38b"
     ],
-    "published_at": "2026-12-28T17:38+01:00",
-    "updated_at": "2026-12-28T17:38+01:00",
-    "published_rfc822": "Mon, 28 Dec 2026 17:38:00 +0100",
-    "source_count": 3,
-    "fingerprint": "529a72f4364445c2d41a",
-    "mode": "brief",
-    "significance": 34,
+    "published_at": "2026-12-29T15:59+01:00",
+    "updated_at": "2026-12-29T15:59+01:00",
+    "published_rfc822": "Tue, 29 Dec 2026 15:59:00 +0100",
+    "source_count": 7,
+    "fingerprint": "89d607a87f0e2b00af97",
+    "mode": "full",
+    "significance": 70,
     "significance_reasons": [
+      "actualidad repartida en tres o más ámbitos",
+      "volumen informativo relevante",
       "indicadores operativos o geopolíticos fuera de la normalidad"
     ],
     "indexable": false,
     "editor_engine": "rules",
-    "assistant_status": "gemini-http-503",
-    "editor_assistant_status": "gemini-http-503",
+    "assistant_status": "gemini-validation-es",
+    "editor_assistant_status": "gemini-validation-es",
     "editorial_trace": {
       "validator_version": 2,
-      "factual_packet_sha256": "e0baac9c719db31788a6fb1f246dc654cff59290a7c466e9079e3081ba4d8395",
+      "factual_packet_sha256": "398738f0d2c4c260d5d09d3fe48fbebf609fbda7ce05677e749c4a4e2898f0f8",
       "provider": "rules",
-      "status": "gemini-http-503",
+      "status": "gemini-validation-es",
       "attempts": [
         {
           "provider": "gemini",
           "model": "gemini-3.5-flash-lite"
         }
       ],
-      "factual_packet_hash": "e0baac9c719db31788a6fb1f246dc654cff59290a7c466e9079e3081ba4d8395",
+      "factual_packet_hash": "398738f0d2c4c260d5d09d3fe48fbebf609fbda7ce05677e749c4a4e2898f0f8",
       "event_ids": [
+        "evt_8ee6339f8cf22158",
         "evt_21e38251bee6a143",
         "evt_72c81a3ae271350c",
-        "evt_fbf82d536b2183bb",
-        "evt_a5c01de79de914ce"
+        "evt_fbf82d536b2183bb"
       ],
       "source_ids": [
         "cadena_ser",
-        "euronews",
         "rtve",
         "unknown"
       ],
@@ -76,24 +81,23 @@
         "UNCONFIRMED": 17,
         "TOTAL": 21
       },
-      "timestamp": "2026-12-28T16:38:40.681441+00:00",
+      "timestamp": "2026-12-29T14:59:37.363060+00:00",
       "fallback_used": true
     },
     "validator_version": 2,
-    "factual_packet_hash": "e0baac9c719db31788a6fb1f246dc654cff59290a7c466e9079e3081ba4d8395",
+    "factual_packet_hash": "398738f0d2c4c260d5d09d3fe48fbebf609fbda7ce05677e749c4a4e2898f0f8",
     "event_ids": [
+      "evt_8ee6339f8cf22158",
       "evt_21e38251bee6a143",
       "evt_72c81a3ae271350c",
-      "evt_fbf82d536b2183bb",
-      "evt_a5c01de79de914ce"
+      "evt_fbf82d536b2183bb"
     ],
     "source_ids": [
       "cadena_ser",
-      "euronews",
       "rtve",
       "unknown"
     ],
-    "timestamp": "2026-12-28T16:38:40.681441+00:00",
+    "timestamp": "2026-12-29T14:59:37.363060+00:00",
     "fallback_used": true,
     "verification_summary": {
       "CONFIRMED_MULTI_SOURCE": 0,

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T13:38:04Z",
+  "generated_at": "2026-12-29T14:59:39Z",
   "state": {
     "code": "watch",
     "label_es": "VIGILANCIA",
@@ -45,8 +45,8 @@
     "ope_passengers_day": 59877,
     "ope_vehicles_day": 15464,
     "ope_rotations_day": 179,
-    "diary_date": "2026-12-28",
-    "diary_source_count": 3
+    "diary_date": "2026-12-29",
+    "diary_source_count": 7
   },
   "anomalies": [],
   "changes": {
@@ -60,37 +60,36 @@
   },
   "health": {
     "overall": "HEALTHY",
-    "generated_at": "2026-12-29T13:38:04Z"
+    "generated_at": "2026-12-29T14:59:39Z"
   },
   "latest_diary": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "headline": "Ceuta y Melilla: qué aportan los titulares y qué falta comprobar",
-    "summary": "Selección automática de 3 referencias de 3 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
-    "published_at": "2026-12-28T17:38+01:00",
-    "updated_at": "2026-12-28T17:38+01:00",
-    "source_count": 3,
+    "summary": "Selección automática de 7 referencias de 6 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
+    "published_at": "2026-12-29T15:59+01:00",
+    "updated_at": "2026-12-29T15:59+01:00",
+    "source_count": 7,
     "indexable": false,
     "edition_label": "Cuaderno de las dos orillas",
     "edition_slug": "shores",
-    "fingerprint": "529a72f4364445c2d41a",
+    "fingerprint": "89d607a87f0e2b00af97",
     "editor_engine": "rules",
-    "editor_assistant_status": "gemini-http-503",
-    "assistant_status": "gemini-http-503",
+    "editor_assistant_status": "gemini-validation-es",
+    "assistant_status": "gemini-validation-es",
     "validator_version": 2,
-    "factual_packet_hash": "e0baac9c719db31788a6fb1f246dc654cff59290a7c466e9079e3081ba4d8395",
+    "factual_packet_hash": "398738f0d2c4c260d5d09d3fe48fbebf609fbda7ce05677e749c4a4e2898f0f8",
     "event_ids": [
+      "evt_8ee6339f8cf22158",
       "evt_21e38251bee6a143",
       "evt_72c81a3ae271350c",
-      "evt_fbf82d536b2183bb",
-      "evt_a5c01de79de914ce"
+      "evt_fbf82d536b2183bb"
     ],
     "source_ids": [
       "cadena_ser",
-      "euronews",
       "rtve",
       "unknown"
     ],
-    "timestamp": "2026-12-28T16:38:40.681441+00:00",
+    "timestamp": "2026-12-29T14:59:37.363060+00:00",
     "fallback_used": true,
     "verification_summary": {
       "CONFIRMED_MULTI_SOURCE": 0,
@@ -101,7 +100,7 @@
       "UNCONFIRMED": 17,
       "TOTAL": 21
     },
-    "date_label": "2026-12-28",
+    "date_label": "2026-12-29",
     "slug": "actual.html"
   },
   "latest_ope": {

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T17:43:05.857459+00:00",
+  "generated_at": "2026-12-30T23:42:03.297837+00:00",
   "events": [
     {
       "event_id": "evt_5cf760ff72d80a5b",
       "topic": "ceuta",
       "first_seen": "2026-12-30T16:39:03Z",
-      "last_seen": "2026-12-30T16:39:03Z",
+      "last_seen": "2026-12-30T16:39:07Z",
       "headline": "How the Ceuta Migration Crisis Became a Political, Ideological Pretext Against Morocco",
       "classification": "ANALYSIS",
       "verification_status": "UNCONFIRMED",
@@ -30,7 +30,7 @@
           "title": "How the Ceuta Migration Crisis Became a Political, Ideological Pretext Against Morocco",
           "title_key": "how the ceuta migration crisis became a political ideological pretext against morocco",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZndUTUxDZldNUkd5T3dvN3ZNX3dVZFlpMzQtd2ttZ2c2b3JOQThIakpFeDRqX3RZYmtycTZpTF9mTGZxd1VKbkpwaS1TdU9ncWl6d0JjaVZqNHA0WENyUTJDMF82cTVMMFJOZjh0bHRHVzZSdmZ4NUQ0QkdwbXRzNExoREF5ZGxSelkwMVhXRldGZWk4aUNPWWswb1JHM2Zrck45NWdyWTlQZUhBVHlaZ1lDVlBfcTN0VUEtYThGUm9EWTF5UFlGRkh1US1wcEE",
-          "published_at": "2026-12-30T16:39:03Z",
+          "published_at": "2026-12-30T16:39:07Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -400,52 +400,6 @@
       "event_id": "evt_21e38251bee6a143",
       "topic": "ports",
       "first_seen": "2026-12-24T08:35:00Z",
-      "last_seen": "2026-12-24T08:35:00Z",
-      "headline": "El tráfico ro-ro de camiones en el puerto de Algeciras superó las 48.600 unidades en noviembre",
-      "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_1971bf02bd45d7d9",
-          "title": "El tráfico ro-ro de camiones en el puerto de Algeciras superó las 48.600 unidades en noviembre",
-          "title_key": "el trafico ro ro de camiones en el puerto de algeciras supero las 48 600 unidades en noviembre",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSlFpOHJEa2JKaEJzYkFNVGJSSXJkajhvMFVKVDdFd2NLV0Nocy1jRExxWlFZWU9GcktzNnRpYm1CUl9DbENUR21PQ1cxQVZmVXZwdG5naThUcFZ2SUt2QVFOVTZ0ZGZxYXg4U0pnZkJneXAtODluaWs1SnVCd0R5bV9EcEhzMFNoRDBPV3RVT1NVaXNQWThuMmUzV2FwOVNaTXZaWnBIV0FDWGJGVFNpVHplbFFyZEM2T0JSdS1PNnVFUFRmSExFMU1lUGkzRDhuMXFEem8tODdvZkxPd1F3SHRXa2xCSDNXWS1QWkVGdjVFaV9jUGhB",
-          "published_at": "2026-12-24T08:35:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ports",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 55,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_21e38251bee6a143",
-      "topic": "ports",
-      "first_seen": "2026-12-24T08:35:00Z",
       "last_seen": "2026-12-23T14:26:00Z",
       "headline": "El Puerto de Algeciras superará por primera vez en un año los 500.000 camiones en la línea con Tánger Med",
       "classification": "OPERATIONAL_SIGNAL",
@@ -479,7 +433,7 @@
           "title": "El Puerto de Algeciras superará por primera vez en un año los 500.000 camiones en la línea con Tánger Med",
           "title_key": "el puerto de algeciras superara por primera vez en un ano los 500 000 camiones en la linea con tanger med",
           "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbXhmZExwQ2g0eUdfRDI3UkRzckNCdUxUM1BSSkxmXzdodlVoSVRmLWdKdFdQalpSX003OXFiQXFhVHRIV1pqYllqcDk0RDk3N0E2THRPS0NMSkkyRkNqMVgwOGxjY0ttUmQ2Z05pclBmM1REWk5NYnZ0U2Y0cE82SGFUTFNFNkt0WHlyVEZVUlBVRWpMWC1XT3pCc1hCQjJEMnNVX0QtN09UZ0hPT3JlY2ozTHI5cXk1c09NQ2FUcWp4R1lQQndvb0hacGt0aC1jeGtwakhlV3dPM1RtNWFaeFpRQ3lGNnExcDM3QUxKODBxNXFWeUJF0gGLAkFVX3lxTFAtRHNvcjlaQV9LaWNNYVBFdi1qVHlWeVR2TWpWbHRNbnlRVS04dXZGXzRORlpJSkhmWUV3cXpxa0VlLXRVN2NveVpfbzBFaVFJM192ZTNZRnhieFhPRVc3Vk1WeDhENXV2ZWNpbXprQy1IX3c3NGhoUTNib1cteml3TENGV0RDVHhVc01aWDk0SHFxUWlQcWw1N2lkcFd4TUlMTEdzTWtBSXlCM2hBTHpSMFM0YmZWX2tWWUFuWWRYd3F0Qjh1b2NUVjdzdGVNUGFvSF9oS1RUZEhLckx0TlYwMXBtYlRIOHVpbE9zMG9XWTd5bmtZcDA0QUdsdmZaeEhHOURTeW93X0RuTQ",
-          "published_at": "2026-12-21T06:09:13Z",
+          "published_at": "2026-12-21T08:00:00Z",
           "observed_at": "",
           "source_id": "cadena_ser",
           "source_name": "Cadena SER",
@@ -1230,6 +1184,52 @@
           "title_key": "tres furgonetas trasladaban a votantes residentes en marruecos desde la frontera hasta su colegio electoral en melilla",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeTMyZ0RFanJEaURnb1Q5YlVXUnl0b0tvYlBhNVZkUUZrYVhhb183VGE0RjRQVloxODJLN2IzV1RVTzAyUXhPSEV6YVF0ajBYV2dIa1MzN3Z1NjdqUVkwNTFfUnRYZDgyRU9PVTJnbWk2YnVySkFXZUZLNWswMHA2bTBleDhpdXl2MERpeGtSc0lUdy1aYkNRNUtWdDJRZDMtM3ZUbFp1czRMTHpId3N1Tmd1dTdZQdIBuwFBVV95cUxNR2pSQnhlMWNPbUdheU1NTVh6Y2hxNzBIX3dWQ25ST1QxVnFXNzdoRE5iMWt1UFE0VzN4MXdKaU1sdGx4MmR4dk5GUW0wdVlSSTFSbVRSMUhzbE5ncVF5T1Z3bDljSkt4MER6OUZvTFZZYnh5bzFuYWlQMW5pYl9JVHdHNVJjeFM1aVdaUTZwcGJOOXlxZ1NhM3hodGNtbGtkNjJ4alNCZ3VveXR1MHdfSjdQTE9MTFVoUVFV",
           "published_at": "2026-12-08T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_53fbe983beb8087f",
+      "topic": "melilla",
+      "first_seen": "2026-12-06T08:00:00Z",
+      "last_seen": "2026-12-06T08:00:00Z",
+      "headline": "Melilla, la ciudad de las 15.238 \"paguitas\": el fraude de cobrar 1.600 € en ayudas españolas, vivir en Nador e ir a votar al PSOE",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_d6095068cabafbd1",
+          "title": "Melilla, la ciudad de las 15.238 \"paguitas\": el fraude de cobrar 1.600 € en ayudas españolas, vivir en Nador e ir a votar al PSOE",
+          "title_key": "melilla la ciudad de las 15 238 paguitas el fraude de cobrar 1 600 en ayudas espanolas vivir en nador e ir a votar al psoe",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSjZ2cUkwZEFHeHlWRFBQYy1FYmpoc2U2XzVVRHNNOWRfVC1jNGdPa0tKN08xYlREaHFfOEVySjJrODR4azZMTHZxbWZJTUpmeWZEQlU5blVwRUI3REhJaG5aZEtaTHRCNDN1ZE9zbDZFNENpSzl6bVE5NnY5cEozblBYRDQ4TGk1dEdGVk84Y05aYmxKLUE4YVdSR0hhY21QMkFEOGwxakZ1TEhaTkxoVWI3M09jTUVCdzl3bktCWUw1SWthODIxUGNITDBjT0o1V3NaTldzLWwxbnI2OExYeGVuSWxDd9IB6wFBVV95cUxNR2h3RWs5NnVJRkZjMXpIYVRBRHcwMUxsZUpaNE5mM3RSdzNMVWdxT2xIX2xYejFmaXZjei1KNVhZNDZIVm1wNDB2Y25OQUhEOXdocHhNSzBWRDJaYU5DSTEzSm84cjc2SGVaSjlDMEJ0Q3ZwaXBkX3Y0SGFtS0RZam51WlJpNVZySXNVNEQ0ekFBU3NTdWR2ZVhZRDkzZzJ2aG14MjJXcm9oZVlURGtlSFBkQVhJdEY2dkNKLXZ2SzdVSkttQ2VtTmJ3bEFlUVpyd05sakFha3YxQnRfNkRWZlVhLXZpV0U5c0pj",
+          "published_at": "2026-12-06T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",

@@ -1,7 +1,99 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T09:26:48.483120+00:00",
+  "generated_at": "2026-12-30T17:43:05.857459+00:00",
   "events": [
+    {
+      "event_id": "evt_5cf760ff72d80a5b",
+      "topic": "ceuta",
+      "first_seen": "2026-12-30T16:39:03Z",
+      "last_seen": "2026-12-30T16:39:03Z",
+      "headline": "How the Ceuta Migration Crisis Became a Political, Ideological Pretext Against Morocco",
+      "classification": "ANALYSIS",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_1bee0e7bb2d1513d",
+          "title": "How the Ceuta Migration Crisis Became a Political, Ideological Pretext Against Morocco",
+          "title_key": "how the ceuta migration crisis became a political ideological pretext against morocco",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZndUTUxDZldNUkd5T3dvN3ZNX3dVZFlpMzQtd2ttZ2c2b3JOQThIakpFeDRqX3RZYmtycTZpTF9mTGZxd1VKbkpwaS1TdU9ncWl6d0JjaVZqNHA0WENyUTJDMF82cTVMMFJOZjh0bHRHVzZSdmZ4NUQ0QkdwbXRzNExoREF5ZGxSelkwMVhXRldGZWk4aUNPWWswb1JHM2Zrck45NWdyWTlQZUhBVHlaZ1lDVlBfcTN0VUEtYThGUm9EWTF5UFlGRkh1US1wcEE",
+          "published_at": "2026-12-30T16:39:03Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ceuta",
+          "classification": "ANALYSIS",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 17,
+      "operational_impact": "CONTEXT",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_c57caabd3d822f53",
+      "topic": "melilla",
+      "first_seen": "2026-12-30T04:00:00Z",
+      "last_seen": "2026-12-30T04:00:00Z",
+      "headline": "El año en el que Marruecos invadió Ceuta y atacó Melilla electoralmente: así desplegó su guerra híbrida contra España",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_1f8ec33471337705",
+          "title": "El año en el que Marruecos invadió Ceuta y atacó Melilla electoralmente: así desplegó su guerra híbrida contra España",
+          "title_key": "el ano en el que marruecos invadio ceuta y ataco melilla electoralmente asi desplego su guerra hibrida contra espana",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRmYySUN0S3g4cmloQVlVZHllc29PUXBISlgwbm5SbE1pbnF2TE5kTWMwZENlZ1RpTUdBOVBrWlhvYUxZT3hOWVF0dXZlN3pwa2E5YmxHQV9pbUo4X0FITXlWLWQtLUtvVTZHakZ0Y091ZzJwVGJJOGRESFM4aFNBbDh1Wm53Ymt3b2loSUU5cXg5MFV1eDg0Y21iNnF1Z1JHR1hQSFhqeGVwVTc3Tl9KM0FxZ1h1Y2d2eWJ6ejVjalZQX0hHNC00MHBrZENVWENHajdJMFQwUU5kVHZJTVBHc0lMYkXSAeoBQVVfeXFMTUJXbkQ3MUVOMVVqOXlrUURPLTRHek5vYTlVWk5naFBybTRpYmY4dGdrMmdPakNwTnR4VFBLR1ViQXFvN1JoMmFXNDhzcFN3TmlvX2xDVUsxQlpGbG9KOHJpd3pUdm5HZW1wbHFDS2EzMENlenNtZDhvVS0wdGdraTFTckVjdWktZ3ZZZGNJOC1GU2hpVTB6SzRsVU9wZGxvTWhQY0JoMU9MNGZYdmtPQ2JkVWxsZWwtZURocmdDcGdnT2ZLOVRRQWVmUHdBSTNqb216MnVXcVJCQkZkOGVuZ3RxMjJPdDJGclFn",
+          "published_at": "2026-12-30T04:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
     {
       "event_id": "evt_657e8d7fcaba8d2e",
       "topic": "ceuta",
@@ -182,10 +274,10 @@
           "description": ""
         },
         {
-          "article_id": "art_d482342b350b83f8",
+          "article_id": "art_b6f46fe312f4f9ab",
           "title": "Marruecos refuerza la frontera en Ceuta y Melilla por las fiestas navideñas - El Faro de Melilla",
           "title_key": "marruecos refuerza la frontera en ceuta y melilla por las fiestas navidenas el faro de melilla",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNkUyNzBtQ2pWa19vSHpXYmk5VjRURXBKeEp6SVV4ajMtb1hwZnNoUHZ5MFE5Ry1LNi1uaTN0U20wdkZhN2gzcEF2Yk5feVJFRE80cTEtZENvZzdSZ3B6ZzR1bTRGTENPRWpMdllZT2xaOGpPREllXzZ6bDMxYm55bU04WmEtMDZWQzFYM0I5NnJ3U1F3YU1YUEh0ZW01cG1MUGNGdXB30gGrAUFVX3lxTFB5UVR5dmVCUGtSR2c4a2FTamxQZEVNc0I0NVdkcTlWUkEyZDRZR2VJVWFhWkZ5akpNQ1Vsa1NLd1FkUXJ2emtSM0UzcHJRelpxRFZPTTd3UC1HelpGRE5ES0JVY0ZndjloVGpPdnhZZmZNRGdTbm4xMExaU2xRaFlJdW9UUFcyREQ1WVc0ejBhbUhtYTZCcnpuWVZsWVhCV29XZXJuYUVxU3ZOVQ",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcS1GOGJ2MTQzZ2VzNDhWM29leE9QYVJ1al9MR1AyMjFLVVNMRjliclluSWJwWEQ5VnBtRzgzOEMzM2RYaWx6Mm5Xa0dnTG9rZmItbmRCTEtTOHk3ZjdMSUN2WnBjTlZYeWVRNXR4RUszc2RsbTBVVUlIY0xPak0tbFhtQ1JxNnhUWE9fQWx3cGYzaFJzak45QUlFbXJGbEItSzJVZNIBqwFBVV95cUxQeVFUeXZlQlBrUkdnOGthU2psUGRFTXNCNDVXZHE5VlJBMmQ0WUdlSVVhYVpGeWpKTUNVbGtTS3dRZFFydnprUjNFM3ByUXpacURWT003d1AtR3paRkROREtCVWNGZ3Y5aFRqT3Z4WWZmTURnU25uMTBMWlNsUWhZSXVvVFBXMkRENVlXNHowYW1IbWE2QnJ6bllWbFlYQldvV2VybmFFcVN2TlU",
           "published_at": "2026-12-27T08:28:18Z",
           "observed_at": "",
           "source_id": "unknown",
@@ -588,9 +680,73 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_738ba52c86955cc2",
+      "event_id": "evt_15a1438a4483db05",
       "topic": "relations",
-      "first_seen": "2026-12-11T08:00:00Z",
+      "first_seen": "2026-12-10T08:00:00Z",
+      "last_seen": "2026-12-14T19:55:47Z",
+      "headline": "Feijóo exige información sobre las relaciones con Marruecos: \"La buena vecindad exige antes que nada verdad\"",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_7fbcbb60e53ac619",
+          "title": "Marruecos evita valorar la victoria del PP y destaca las relaciones \"privilegiadas\" con España",
+          "title_key": "marruecos evita valorar la victoria del pp y destaca las relaciones privilegiadas con espana",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObzRxR2lrV0dNUHdjNk1TNWtxRTM5d09jZmlzNmlHSXBQUnZ4alQ4Q2tQdGNQQ1RfT3M2SUZtbFAtQXZDNnN1bXVGQkJhME1rMWhxRUtid211aFNobmJycnJHZTh6RUY5dmJacGRpRUoydmw3X3hfd1I3MWoyZk9qTA",
+          "published_at": "2026-12-12T10:58:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_189a6df2a5e4025c",
+          "title": "Feijóo exige información sobre las relaciones con Marruecos: \"La buena vecindad exige antes que nada verdad\"",
+          "title_key": "feijoo exige informacion sobre las relaciones con marruecos la buena vecindad exige antes que nada verdad",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWGdfTnhWZXF0NFBzLVZTN3ljd3p4SFIwd1l6M2tmT3hjWmM0dkViN1YzS3ZMaVlJM3FsQWsxM05oUDUzS2hCbThHTGx5WXNjRWE1Rmt3eTNZUm1xQ2k5eDBYTzJRblNWeGZHazF5Tks2bldWV0hnQUpXZ2RmcGJSd1VBX1pybE1xWkFycHhlallURUluQjF4OFRscHUwZ1FEVWFVdWlmbTNIbVNZYlZiNE530gG3AUFVX3lxTE5NaDVOTkJrblpyTkVDU3VLMERoZEhJZVZzbk43QXFTbFJhYmROczdoR0IxN0l2dHo0UUtjbWdvNmdRR29zNVZJeFZtdFhFQ0x2LUNFc3E2TDJkU19fLXpPSG9abEhrQVlBVkI1Zkl6NFBNRHZhUWFzczhWb2E3RkR0T1pvNEJpUUY2Vm9hNnZ5XzB5a1JtdWswMEZrU1FkUi1RTDUzNXRYck8zY1dvYWY1cVJEWFZ6MA",
+          "published_at": "2026-12-14T19:55:47Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_464f2cb98748c73f",
+      "topic": "relations",
+      "first_seen": "2026-12-14T08:00:00Z",
       "last_seen": "2026-12-14T08:00:00Z",
       "headline": "Feijóo pone sobre la mesa la relación con Marruecos tras la invasión de Ceuta en su reunión con Sánchez",
       "classification": "UNCONFIRMED",
@@ -610,24 +766,6 @@
         "unknown"
       ],
       "articles": [
-        {
-          "article_id": "art_02ea8f9ffd4c20d0",
-          "title": "La relación con Marruecos: un diagnóstico",
-          "title_key": "la relacion con marruecos un diagnostico",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT1E0VTdyQVBWTko3TlBzWEJwMzZNUmQzMmdFdmRMR2FHY0FFb3BqanFuTDMwNzF5U3F4bFh5MFJiVXRmTDBXZWx2RXVMbzhHOUdCcjJhVFIzTG10ZktVVHhFQmJyV3NJWmplWUpBdnd4V0t5QWpKYlFEMlNFWkhBU0FLNGpSNlNVaGloTTRieUhPNG16c0RtM0pnelJ3ZHRxbkdyS2FR0gGrAUFVX3lxTFAxcVBtTzBPbjFxbWxOVG1nMy1veGUwUllxY3dRY3AzRHVGY3MwM3J4ZVgxajBBRFo4Y3Y5bWtGUDVMVGs3OFNTZ1dORFFjVVhaRWxackVlMVZxUVlXVWtpWlFvOUVDT1k2Q0ZpRnhvVFI1U0VBZEVzc3ROdndpQnJJXzg1TGNsczF2SVJ2Nm16cUZwWEpHYVRnQjFIM09qdTZZSTNNWGxDU2R5dw",
-          "published_at": "2026-12-11T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
         {
           "article_id": "art_2862860ba84c6b79",
           "title": "Feijóo pone sobre la mesa la relación con Marruecos tras la invasión de Ceuta en su reunión con Sánchez",
@@ -698,88 +836,6 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_15a1438a4483db05",
-      "topic": "relations",
-      "first_seen": "2026-12-10T08:00:00Z",
-      "last_seen": "2026-12-12T10:58:00Z",
-      "headline": "Juan Jesús Vivas, presidente de Ceuta: \"Feijóo ha dejado claro que quiere unas buenas relaciones con Marruecos, pero nuestra soberanía y la de Melilla es irrenunciable\"",
-      "classification": "ANALYSIS",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_fb3ac81e46e46c3e",
-          "title": "Juan Jesús Vivas, presidente de Ceuta: \"Feijóo ha dejado claro que quiere unas buenas relaciones con Marruecos, pero nuestra soberanía y la de Melilla es irrenunciable\"",
-          "title_key": "juan jesus vivas presidente de ceuta feijoo ha dejado claro que quiere unas buenas relaciones con marruecos pero nuestra soberania y la de melilla es irrenunciable",
-          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPT3otbndWZGxzcVNMM0xISEpZUzFMd2tvcXRkRTIxWDF1ZEUyMUstQ0RRQnlhVEU4ZzltLXV0UUJJQUs1eS1GbnBfa24xV0NWNThUV3N2R1ExOXVFZmRnQW5aMnJfLVhwQU9pSWhxdmZud0pwdHI5UElVX1VCOW5TbGZYSHBFbjFWYS00OVFPUmF4MGxqdWNjUTBQaGxrSDJERnZraXJvSjlNMWVrYnFUaFp1cWpOWWdsYklFanVSZFhLRjYzN05pUFlPdVY4T1VudXNNNHZlTUhFN3h6VXlpQ1AyUEFZaXg2MEJTMUZQOXBwd2JpZnpTTDZHNHQzVnZNT1NaeTFJVXRnN1pncEFmVWx0cUZIeVQzNlY4blNsbVhMQdIBpwJBVV95cUxNLS1XcEpISGdhUVNZTVB4bzFydERicndFaG5keGQwcW9zSnNZNmhqUWo5QVpvM09jeVRtME5TaWtiQU50eFRRaEtSbTU1YWVfU2xWTzIzUk96X1oydnE0R0VjN2thV3JoUFZvZlh6MUc0WlVQOVp0WURhY0l4UGtCVUFRbHN5ZHlyQkxmVE44WDZBZEt0OFBSakFUWExKRjcyUXlsMGJBVHVuN2xHZFA2aC1CNkFCdDdjWFdFZjRoN2NfY1Bmb0dIVVpza0h3X2trWkJyWmx4cVkyZnVXSVd4SENrcWRWcmtWeC1Hem5hNm5UTjBEVjJ4WWtwN095RHdnMkk4N0pjUjdfQ3BqZU1DeXJTWEM2RzRGOTUyVTFiUkpicWlhNzhV",
-          "published_at": "2026-12-10T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_7bcfc34d17aa6059",
-          "title": "Ceuta y Sáhara Occidental: ¿qué precio tendrá que pagar Feijóo a Marruecos?",
-          "title_key": "ceuta y sahara occidental que precio tendra que pagar feijoo a marruecos",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdldrSm5aVFNrWlo5cHc4RENnMExjOGIxVnFwOFg5NVJmdGc5eVdXZm5oaDdwNzFjTDduZnZmS2lOamVlODVlb1M4cjBib29wa3RLdzFzOENBei0zWmtvTmpRQkJRbTRDTmdsUkt3WV9Sa0FyMldqcFBZcDVEcWtVZHc5ZGNfUEY1Y3gtZm5CNnVhN0lOalB4QzV1TVpmbnNjNmRJX2NR",
-          "published_at": "2026-12-10T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "ANALYSIS",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_7fbcbb60e53ac619",
-          "title": "Marruecos evita valorar la victoria del PP y destaca las relaciones \"privilegiadas\" con España",
-          "title_key": "marruecos evita valorar la victoria del pp y destaca las relaciones privilegiadas con espana",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObzRxR2lrV0dNUHdjNk1TNWtxRTM5d09jZmlzNmlHSXBQUnZ4alQ4Q2tQdGNQQ1RfT3M2SUZtbFAtQXZDNnN1bXVGQkJhME1rMWhxRUtid211aFNobmJycnJHZTh6RUY5dmJacGRpRUoydmw3X3hfd1I3MWoyZk9qTA",
-          "published_at": "2026-12-12T10:58:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 17,
-      "operational_impact": "CONTEXT",
-      "operational_eligible": false
-    },
-    {
       "event_id": "evt_72c81a3ae271350c",
       "topic": "relations",
       "first_seen": "2026-12-11T08:00:00Z",
@@ -822,6 +878,124 @@
         }
       ],
       "importance": 43,
+      "operational_impact": "CONTEXT",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_738ba52c86955cc2",
+      "topic": "relations",
+      "first_seen": "2026-12-11T08:00:00Z",
+      "last_seen": "2026-12-11T08:00:00Z",
+      "headline": "Juan Jesús Vivas, presidente de Ceuta: \"Feijóo ha dejado claro que quiere unas buenas relaciones con Marruecos, pero nuestra soberanía y la de Melilla es irrenunciable\"",
+      "classification": "ANALYSIS",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_3641b288d85121f2",
+          "title": "¿Cómo deben ser las relaciones del nuevo Gobierno con Marruecos? Feijóo ha prometido que \"no consentirá\" otra entrada masiva en Ceuta",
+          "title_key": "como deben ser las relaciones del nuevo gobierno con marruecos feijoo ha prometido que no consentira otra entrada masiva en ceuta",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORmhzUGJoVjZacVdXaGpuVy10WFBBS2RmeGRKRENnNzJkeXRQOEM5Q2Z0ckVxZVN6am95YVIyS013UnN1d0tFLVVLY0c5b2YwQTNSb25ZV05RcjlWaldHQS04Tm9zdGkzaFJJQUNaWUlvdHJJRFVLR1Q2NF9oVWhlaVB4RHFZbjJRWEVCYzFnOWVpNV9pZDljN2R5NUt3T1UxTjlDQkpWWFotVmpwOGhVYi01cURwVk9UbVg3MjdublZVNkJRYWtyWjNqZ1lsWnlKTmR1N21zVXNxZjdHRUdHa1BxVjQ0RVpUMXBDT0ZDTVpxNWNlWmfSAfsBQVVfeXFMTi1iVTRfTlhSSGRxd0haM1VVVVZwVV9INEZ1MVlRM2xQN2FuMl9oZVBsSkZISTFiaUZRV1hVRi1VQkhZUndFQ1VXUW1uYzFSMlBuZ3REc21jTV9uWDNOUlBVZXJIbEpaYTBCNHBKUlJ6NmNyMDhzQW11ZEF3SW0yS0pYWUdhYWRMR2xTWUlOWHJmc1hpa0pmT1BUcHprLU1ZUnJfMUROaF9LdzdEMnR6TXMyTzJMdExiSXZidXhwQzhJTk5JQUFYNDJJXzRxRzNrVW1xclRZQVZ0TnZkYzZnTExTNVhYRUV1Z3ZPVUtNSWVtZE5NU3ZlRGM1anc",
+          "published_at": "2026-12-08T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "ANALYSIS",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_2f096b42f320b53c",
+          "title": "La relación de Marruecos con España bajo un gobierno PP-Vox, en el foco de la prensa francesa",
+          "title_key": "la relacion de marruecos con espana bajo un gobierno pp vox en el foco de la prensa francesa",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRW5jUXFGRE9EbXVNaHNHbGJkSkItWF83TGpWTjNDX2RYUzhfNmNvZGdVc1BJbE9ZdnJHOUdiVjg0bHlROVhBRTI3d1BGS2lBUldDUmhqbGh6LVFHNmRZUmk2di12MVdYZFk3Z1VvNVJTaGI5dWhtS0MzcVlFTVZTRTRR",
+          "published_at": "2026-12-09T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_fb3ac81e46e46c3e",
+          "title": "Juan Jesús Vivas, presidente de Ceuta: \"Feijóo ha dejado claro que quiere unas buenas relaciones con Marruecos, pero nuestra soberanía y la de Melilla es irrenunciable\"",
+          "title_key": "juan jesus vivas presidente de ceuta feijoo ha dejado claro que quiere unas buenas relaciones con marruecos pero nuestra soberania y la de melilla es irrenunciable",
+          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPT3otbndWZGxzcVNMM0xISEpZUzFMd2tvcXRkRTIxWDF1ZEUyMUstQ0RRQnlhVEU4ZzltLXV0UUJJQUs1eS1GbnBfa24xV0NWNThUV3N2R1ExOXVFZmRnQW5aMnJfLVhwQU9pSWhxdmZud0pwdHI5UElVX1VCOW5TbGZYSHBFbjFWYS00OVFPUmF4MGxqdWNjUTBQaGxrSDJERnZraXJvSjlNMWVrYnFUaFp1cWpOWWdsYklFanVSZFhLRjYzN05pUFlPdVY4T1VudXNNNHZlTUhFN3h6VXlpQ1AyUEFZaXg2MEJTMUZQOXBwd2JpZnpTTDZHNHQzVnZNT1NaeTFJVXRnN1pncEFmVWx0cUZIeVQzNlY4blNsbVhMQdIBpwJBVV95cUxNLS1XcEpISGdhUVNZTVB4bzFydERicndFaG5keGQwcW9zSnNZNmhqUWo5QVpvM09jeVRtME5TaWtiQU50eFRRaEtSbTU1YWVfU2xWTzIzUk96X1oydnE0R0VjN2thV3JoUFZvZlh6MUc0WlVQOVp0WURhY0l4UGtCVUFRbHN5ZHlyQkxmVE44WDZBZEt0OFBSakFUWExKRjcyUXlsMGJBVHVuN2xHZFA2aC1CNkFCdDdjWFdFZjRoN2NfY1Bmb0dIVVpza0h3X2trWkJyWmx4cVkyZnVXSVd4SENrcWRWcmtWeC1Hem5hNm5UTjBEVjJ4WWtwN095RHdnMkk4N0pjUjdfQ3BqZU1DeXJTWEM2RzRGOTUyVTFiUkpicWlhNzhV",
+          "published_at": "2026-12-10T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_7bcfc34d17aa6059",
+          "title": "Ceuta y Sáhara Occidental: ¿qué precio tendrá que pagar Feijóo a Marruecos?",
+          "title_key": "ceuta y sahara occidental que precio tendra que pagar feijoo a marruecos",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdldrSm5aVFNrWlo5cHc4RENnMExjOGIxVnFwOFg5NVJmdGc5eVdXZm5oaDdwNzFjTDduZnZmS2lOamVlODVlb1M4cjBib29wa3RLdzFzOENBei0zWmtvTmpRQkJRbTRDTmdsUkt3WV9Sa0FyMldqcFBZcDVEcWtVZHc5ZGNfUEY1Y3gtZm5CNnVhN0lOalB4QzV1TVpmbnNjNmRJX2NR",
+          "published_at": "2026-12-10T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "ANALYSIS",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_02ea8f9ffd4c20d0",
+          "title": "La relación con Marruecos: un diagnóstico",
+          "title_key": "la relacion con marruecos un diagnostico",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT1E0VTdyQVBWTko3TlBzWEJwMzZNUmQzMmdFdmRMR2FHY0FFb3BqanFuTDMwNzF5U3F4bFh5MFJiVXRmTDBXZWx2RXVMbzhHOUdCcjJhVFIzTG10ZktVVHhFQmJyV3NJWmplWUpBdnd4V0t5QWpKYlFEMlNFWkhBU0FLNGpSNlNVaGloTTRieUhPNG16c0RtM0pnelJ3ZHRxbkdyS2FR0gGrAUFVX3lxTFAxcVBtTzBPbjFxbWxOVG1nMy1veGUwUllxY3dRY3AzRHVGY3MwM3J4ZVgxajBBRFo4Y3Y5bWtGUDVMVGs3OFNTZ1dORFFjVVhaRWxackVlMVZxUVlXVWtpWlFvOUVDT1k2Q0ZpRnhvVFI1U0VBZEVzc3ROdndpQnJJXzg1TGNsczF2SVJ2Nm16cUZwWEpHYVRnQjFIM09qdTZZSTNNWGxDU2R5dw",
+          "published_at": "2026-12-11T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "relations",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 17,
       "operational_impact": "CONTEXT",
       "operational_eligible": false
     },
@@ -964,88 +1138,6 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_fbf82d536b2183bb",
-      "topic": "relations",
-      "first_seen": "2026-12-09T15:20:42Z",
-      "last_seen": "2026-12-09T08:00:00Z",
-      "headline": "¿Cómo deben ser las relaciones del nuevo Gobierno con Marruecos? Feijóo ha prometido que \"no consentirá\" otra entrada masiva en Ceuta",
-      "classification": "DECLARATION",
-      "verification_status": "DECLARATION_ONLY",
-      "verification_reason": "The record is a declaration and is not treated as an operational fact.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_05c1fd7d28ff7eb0",
-          "title": "Marruecos amenaza con poner en riesgo la cooperación con España tras las informaciones sobre sus agentes secretos en Ceuta",
-          "title_key": "marruecos amenaza con poner en riesgo la cooperacion con espana tras las informaciones sobre sus agentes secretos en ceuta",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQclZqZEJva1QxS3pVWGRockdPN1pJeWo0TkJWNHNpd3d0MFNyY2hRQ3ZUajBHSHg2c1ktMDZIbnBoTVVNbXB1NlFvM09yVk1HWTBZZWVtYTBFUVFSSUtLSDRITFE1SWJVbmp4RW0zVmZPeFhVaWhteEViNm1PdWE1UmxZdGhVT2Y2MEllVjhDOFdpdnRYM0xITlJwdGRBWmQ1azFCUDdKYTFuejNDWnBKR2g5TVk5RVIybU5kbWVtRUhCWDl4Q0ZybFRqUlRsS2dZQVhPNXJtRFdyVDc3cWc",
-          "published_at": "2026-12-06T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "DECLARATION",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_3641b288d85121f2",
-          "title": "¿Cómo deben ser las relaciones del nuevo Gobierno con Marruecos? Feijóo ha prometido que \"no consentirá\" otra entrada masiva en Ceuta",
-          "title_key": "como deben ser las relaciones del nuevo gobierno con marruecos feijoo ha prometido que no consentira otra entrada masiva en ceuta",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORmhzUGJoVjZacVdXaGpuVy10WFBBS2RmeGRKRENnNzJkeXRQOEM5Q2Z0ckVxZVN6am95YVIyS013UnN1d0tFLVVLY0c5b2YwQTNSb25ZV05RcjlWaldHQS04Tm9zdGkzaFJJQUNaWUlvdHJJRFVLR1Q2NF9oVWhlaVB4RHFZbjJRWEVCYzFnOWVpNV9pZDljN2R5NUt3T1UxTjlDQkpWWFotVmpwOGhVYi01cURwVk9UbVg3MjdublZVNkJRYWtyWjNqZ1lsWnlKTmR1N21zVXNxZjdHRUdHa1BxVjQ0RVpUMXBDT0ZDTVpxNWNlWmfSAfsBQVVfeXFMTi1iVTRfTlhSSGRxd0haM1VVVVZwVV9INEZ1MVlRM2xQN2FuMl9oZVBsSkZISTFiaUZRV1hVRi1VQkhZUndFQ1VXUW1uYzFSMlBuZ3REc21jTV9uWDNOUlBVZXJIbEpaYTBCNHBKUlJ6NmNyMDhzQW11ZEF3SW0yS0pYWUdhYWRMR2xTWUlOWHJmc1hpa0pmT1BUcHprLU1ZUnJfMUROaF9LdzdEMnR6TXMyTzJMdExiSXZidXhwQzhJTk5JQUFYNDJJXzRxRzNrVW1xclRZQVZ0TnZkYzZnTExTNVhYRUV1Z3ZPVUtNSWVtZE5NU3ZlRGM1anc",
-          "published_at": "2026-12-08T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "ANALYSIS",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_2f096b42f320b53c",
-          "title": "La relación de Marruecos con España bajo un gobierno PP-Vox, en el foco de la prensa francesa",
-          "title_key": "la relacion de marruecos con espana bajo un gobierno pp vox en el foco de la prensa francesa",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRW5jUXFGRE9EbXVNaHNHbGJkSkItWF83TGpWTjNDX2RYUzhfNmNvZGdVc1BJbE9ZdnJHOUdiVjg0bHlROVhBRTI3d1BGS2lBUldDUmhqbGh6LVFHNmRZUmk2di12MVdYZFk3Z1VvNVJTaGI5dWhtS0MzcVlFTVZTRTRR",
-          "published_at": "2026-12-09T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "relations",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 30,
-      "operational_impact": "POTENTIAL",
-      "operational_eligible": false
-    },
-    {
       "event_id": "evt_570e287828392136",
       "topic": "melilla",
       "first_seen": "2026-12-09T15:51:44Z",
@@ -1115,10 +1207,10 @@
       ],
       "articles": [
         {
-          "article_id": "art_146543c2f8d1088a",
+          "article_id": "art_2712d54b28429daa",
           "title": "Cruzar la frontera de Melilla con Marruecos supone, al menos, seis horas de espera - El Faro de Melilla",
           "title_key": "cruzar la frontera de melilla con marruecos supone al menos seis horas de espera el faro de melilla",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeHJQT0NxcDFsX291ZTA5NHYyZ3FQN3BiOEs1ODlsN0pKTTZaMW1vTUFudHBpU2V0QmJteHV3aEpxSjg0SmJ6WGRpdURQTmdwSy15NmNOazRFVGNiVkJjeDdrLWRCWFdudlZsQ1U3VU4wUmJFQndGNENsTnVOczVkMTdNWW56OWNBYWlqR0M5RmNCRFhYMkxyczJaVndzRjBjZzFtOG50d1JNY3ZR0gGyAUFVX3lxTFAxUkxzbk1fMF9sa2FwZ0pDOHZVUlB1b21DOTQ5TXlpVVBvZzh6YlBpNE8yeFY1cGQ0SDZmWlBOblhDcmg1WnFtRDJ0X0M1bTNhN0NLZzhWR3VFb3cwSEZsS2Q5aDFCYzF2YVZGUjM1Tlk0MFN1SzlJalBOOF9OVHJZdXU0aURHOG80WGN1SnlpRTZUVlFpaG5seVJXZUxaMHFnVy1SOUU2TWp6YVMzaVBreFE",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeHJQT0NxcDFsX291ZTA5NHYyZ3FQN3BiOEs1ODlsN0pKTTZaMW1vTUFudHBpU2V0QmJteHV3aEpxSjg0SmJ6WGRpdURQTmdwSy15NmNOazRFVGNiVkJjeDdrLWRCWFdudlZsQ1U3VU4wUmJFQndGNENsTnVOczVkMTdNWW56OWNBYWlqR0M5RmNCRFhYMkxyczJaVndzRjBjZzFtOG50d1JNY3ZR0gGGA0FVX3lxTE1OdzFPOHZnTjMxUE9lbWpPMlFiNDMwTVRHbEtMaWU3SE5nenhHTTZSTi1EbmdGWE1zVmN2V3A0M2dmclRsa1ctODlramF6ck51MWFMemh2eFU2b2RKMm1sWUlnRThPc1pTVWxKSTJua0VzLWVFdUgweG1ndHRyU2xwTVcyVXQ4WGFuYUZfdmNFN25xWld2Skx3WUY0bWJiaXQ1cTY3ZUVCSHlfWEplM3lSWDVBbUpoQmJjb3lzYmJGQmFWSm5Od2N0UE1BY0Zhek5YM0xfNE82VlE0U1VmUHA2Q1cxX1BfRnBWbWJjQkpRd0tlZDd5d01BVGhNMUwxY3RKMm9EaUFST0E5Vkc3bkpYQ1ZsTjB0al9sUEdUTjlaZFNvengtTS1DV1VEY0JQR0xkZWkzR3Y3SDh1VzZka1c2SW9QdExhenZfUV9MNTFZVTY1dDZka21nQTFES1VMWWtybHlrWFJCWjZHRkVfYW5RdnZpelE2MHRvMGFLNEhiOEVfMWl1UQ",
           "published_at": "2026-12-06T08:00:00Z",
           "observed_at": "",
           "source_id": "unknown",
@@ -1154,107 +1246,15 @@
       "importance": 4,
       "operational_impact": "NONE",
       "operational_eligible": false
-    },
-    {
-      "event_id": "evt_53fbe983beb8087f",
-      "topic": "melilla",
-      "first_seen": "2026-12-06T08:00:00Z",
-      "last_seen": "2026-12-06T08:00:00Z",
-      "headline": "Melilla, la ciudad de las 15.238 \"paguitas\": el fraude de cobrar 1.600 € en ayudas españolas, vivir en Nador e ir a votar al PSOE",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_d6095068cabafbd1",
-          "title": "Melilla, la ciudad de las 15.238 \"paguitas\": el fraude de cobrar 1.600 € en ayudas españolas, vivir en Nador e ir a votar al PSOE",
-          "title_key": "melilla la ciudad de las 15 238 paguitas el fraude de cobrar 1 600 en ayudas espanolas vivir en nador e ir a votar al psoe",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSjZ2cUkwZEFHeHlWRFBQYy1FYmpoc2U2XzVVRHNNOWRfVC1jNGdPa0tKN08xYlREaHFfOEVySjJrODR4azZMTHZxbWZJTUpmeWZEQlU5blVwRUI3REhJaG5aZEtaTHRCNDN1ZE9zbDZFNENpSzl6bVE5NnY5cEozblBYRDQ4TGk1dEdGVk84Y05aYmxKLUE4YVdSR0hhY21QMkFEOGwxakZ1TEhaTkxoVWI3M09jTUVCdzl3bktCWUw1SWthODIxUGNITDBjT0o1V3NaTldzLWwxbnI2OExYeGVuSWxDd9IB6wFBVV95cUxNR2h3RWs5NnVJRkZjMXpIYVRBRHcwMUxsZUpaNE5mM3RSdzNMVWdxT2xIX2xYejFmaXZjei1KNVhZNDZIVm1wNDB2Y25OQUhEOXdocHhNSzBWRDJaYU5DSTEzSm84cjc2SGVaSjlDMEJ0Q3ZwaXBkX3Y0SGFtS0RZam51WlJpNVZySXNVNEQ0ekFBU3NTdWR2ZVhZRDkzZzJ2aG14MjJXcm9oZVlURGtlSFBkQVhJdEY2dkNKLXZ2SzdVSkttQ2VtTmJ3bEFlUVpyd05sakFha3YxQnRfNkRWZlVhLXZpV0U5c0pj",
-          "published_at": "2026-12-06T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_2eb16808042449d2",
-      "topic": "ceuta",
-      "first_seen": "2026-12-05T14:10:00Z",
-      "last_seen": "2026-12-05T14:10:00Z",
-      "headline": "Spanish police identify suspected Moroccan spies in migrant surge hotspot Ceuta",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_0af768ed2844b7b5",
-          "title": "Spanish police identify suspected Moroccan spies in migrant surge hotspot Ceuta",
-          "title_key": "spanish police identify suspected moroccan spies in migrant surge hotspot ceuta",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTkctWUhJYkNTNE1Ga0V4WnVQWlVfbnVCVTBXaDNjdlM3endTa0xrbFRsQ0lzLW9vdmdWR3NCbE9Ub2E0ZXRKaE9Ib2FpSVNlX1FtaGZtM25DUTJ4dnhKN1hGM0pjRHVXdXRLTzB6azdsRUkxQ2xQOE45LV95dmYtM0o1bjZHVHM",
-          "published_at": "2026-12-05T14:10:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
     }
   ],
   "verification_summary": {
     "CONFIRMED_MULTI_SOURCE": 0,
     "CONFIRMED_PRIMARY": 0,
     "CONFLICTING": 0,
-    "DECLARATION_ONLY": 1,
+    "DECLARATION_ONLY": 0,
     "SINGLE_SOURCE": 3,
-    "UNCONFIRMED": 17,
+    "UNCONFIRMED": 18,
     "TOTAL": 21
   },
   "article_count": 36,

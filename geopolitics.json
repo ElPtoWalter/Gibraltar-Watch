@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-29T21:15:56.962218+00:00",
+  "generated_at": "2026-12-30T09:26:37.602790+00:00",
   "language_default": "es",
   "status": {
     "maritime_status": {
@@ -12,17 +12,17 @@
       "en": "There is not enough recent positive evidence to confirm operation; absence of alerts is not treated as proof."
     },
     "border_pressure": {
-      "es": "VIGILANCIA PREVENTIVA",
-      "en": "PREVENTIVE WATCH"
+      "es": "BAJA / SIN SEÑALES RECIENTES",
+      "en": "LOW / NO RECENT SIGNALS"
     },
     "border_note": {
-      "es": "Se mantienen medidas preventivas o alertas recientes; el nivel no baja todavía a normalidad.",
-      "en": "Recent preventive measures or alerts remain in place; the level has not yet returned to normal."
+      "es": "No aparecen señales recientes suficientes para elevar el nivel.",
+      "en": "There are not enough recent signals to raise the level."
     },
     "border_watch": {
-      "last_signal_at": "2026-12-28T12:21:21+00:00",
-      "hold_until": "2026-12-30T12:21:21+00:00",
-      "signal_sources": 2,
+      "last_signal_at": "2026-12-27T08:28:18+00:00",
+      "hold_until": "2026-12-29T08:28:18+00:00",
+      "signal_sources": 1,
       "hold_hours": 48
     },
     "bilateral_tension": {
@@ -73,16 +73,6 @@
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSDVybWZqaVdOZEpPbFVWbnhJR3BtWHBlTU9hV0FFWE9reldZcmN5Wm1VdlpCY3lTSUwtRUF3TExydGJkYS1xMU9uTF9jdFd2UUZnTTk0akFOTmRpNHNPMnJMUW9oQTZZNFdObDBFdmVrN0ZhMGkwNlpOdXdFdjY2N1pnNlo0c0JHLWdtdXVXc1BUU1dTMmkyU1BSU05EdmxHQk9ja0g1N0t5czlKU0IwbnJnN3p5bUJLTFB2ZEJfMXA5NnUwRlkwT2pfc0hhU3VVMXJ4eGZ2MUZaTmMwTnVBRlR2S1BCNjA",
       "published_at": "2026-12-28T13:01:20+00:00",
       "category": "ports",
-      "language": "es",
-      "weight": 2,
-      "source_id": "unknown"
-    },
-    {
-      "title": "Marruecos refuerza la vigilancia en la frontera con Ceuta ante las celebraciones de Año Nuevo",
-      "source": "Teleceuta",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa2pBXzlBSVJaUVByVzFhTGVTbWZRa3c4eHJmS1l5MnNvOU1fZ2tXaWROR19jYXV3ZDJPLWg3LWZLNlpSb3VFd1UydEM0LV9HTFFNYVZxOUpwMUE3bDl4QmZjVVVDQ0VWUGFJSGZac1pPYkJtQ3JEdTdIbm9xWVNvZ05MWHFqLUIwWDdFU0sxc29GRkJzR0dXM1B0RTFiM0J2WkliUlZob2NrQlNTRTA2dkFjTkttOWM",
-      "published_at": "2026-12-28T12:21:21+00:00",
-      "category": "ceuta",
       "language": "es",
       "weight": 2,
       "source_id": "unknown"
@@ -388,6 +378,16 @@
       "source_id": "unknown"
     },
     {
+      "title": "Melilla, la ciudad de las 15.238 \"paguitas\": el fraude de cobrar 1.600 € en ayudas españolas, vivir en Nador e ir a votar al PSOE",
+      "source": "El Español",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSjZ2cUkwZEFHeHlWRFBQYy1FYmpoc2U2XzVVRHNNOWRfVC1jNGdPa0tKN08xYlREaHFfOEVySjJrODR4azZMTHZxbWZJTUpmeWZEQlU5blVwRUI3REhJaG5aZEtaTHRCNDN1ZE9zbDZFNENpSzl6bVE5NnY5cEozblBYRDQ4TGk1dEdGVk84Y05aYmxKLUE4YVdSR0hhY21QMkFEOGwxakZ1TEhaTkxoVWI3M09jTUVCdzl3bktCWUw1SWthODIxUGNITDBjT0o1V3NaTldzLWwxbnI2OExYeGVuSWxDd9IB6wFBVV95cUxNR2h3RWs5NnVJRkZjMXpIYVRBRHcwMUxsZUpaNE5mM3RSdzNMVWdxT2xIX2xYejFmaXZjei1KNVhZNDZIVm1wNDB2Y25OQUhEOXdocHhNSzBWRDJaYU5DSTEzSm84cjc2SGVaSjlDMEJ0Q3ZwaXBkX3Y0SGFtS0RZam51WlJpNVZySXNVNEQ0ekFBU3NTdWR2ZVhZRDkzZzJ2aG14MjJXcm9oZVlURGtlSFBkQVhJdEY2dkNKLXZ2SzdVSkttQ2VtTmJ3bEFlUVpyd05sakFha3YxQnRfNkRWZlVhLXZpV0U5c0pj",
+      "published_at": "2026-12-06T08:00:00+00:00",
+      "category": "melilla",
+      "language": "es",
+      "weight": 2,
+      "source_id": "unknown"
+    },
+    {
       "title": "Marruecos amenaza con poner en riesgo la cooperación con España tras las informaciones sobre sus agentes secretos en Ceuta",
       "source": "Teleceuta",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQclZqZEJva1QxS3pVWGRockdPN1pJeWo0TkJWNHNpd3d0MFNyY2hRQ3ZUajBHSHg2c1ktMDZIbnBoTVVNbXB1NlFvM09yVk1HWTBZZWVtYTBFUVFSSUtLSDRITFE1SWJVbmp4RW0zVmZPeFhVaWhteEViNm1PdWE1UmxZdGhVT2Y2MEllVjhDOFdpdnRYM0xITlJwdGRBWmQ1azFCUDdKYTFuejNDWnBKR2g5TVk5RVIybU5kbWVtRUhCWDl4Q0ZybFRqUlRsS2dZQVhPNXJtRFdyVDc3cWc",
@@ -408,15 +408,5 @@
       "source_id": "unknown"
     }
   ],
-  "errors": [
-    "ceuta: RuntimeError: No se pudo consultar https://news.google.com/rss/search?q=Ceuta+Marruecos+crisis+frontera&hl=es&gl=ES&ceid=ES%3Aes: HTTPError: HTTP Error 503: Service Unavailable",
-    "melilla: RuntimeError: No se pudo consultar https://news.google.com/rss/search?q=Melilla+Marruecos+frontera&hl=es&gl=ES&ceid=ES%3Aes: HTTPError: HTTP Error 503: Service Unavailable",
-    "relations: RuntimeError: No se pudo consultar https://news.google.com/rss/search?q=Espa%C3%B1a+Marruecos+relaciones+Ceuta&hl=es&gl=ES&ceid=ES%3Aes: HTTPError: HTTP Error 503: Service Unavailable",
-    "traffic: RuntimeError: No se pudo consultar https://news.google.com/rss/search?q=Estrecho+de+Gibraltar+tr%C3%A1fico+mar%C3%ADtimo+seguridad&hl=es&gl=ES&ceid=ES%3Aes: HTTPError: HTTP Error 503: Service Unavailable",
-    "ports: RuntimeError: No se pudo consultar https://news.google.com/rss/search?q=Algeciras+Tanger+Med+tr%C3%A1fico+puerto&hl=es&gl=ES&ceid=ES%3Aes: HTTPError: HTTP Error 503: Service Unavailable",
-    "ceuta: RuntimeError: No se pudo consultar https://news.google.com/rss/search?q=Ceuta+Morocco+border+crisis&hl=en&gl=GB&ceid=GB%3Aen: HTTPError: HTTP Error 503: Service Unavailable",
-    "relations: RuntimeError: No se pudo consultar https://news.google.com/rss/search?q=Spain+Morocco+relations+Ceuta+Melilla&hl=en&gl=GB&ceid=GB%3Aen: HTTPError: HTTP Error 503: Service Unavailable",
-    "traffic: RuntimeError: No se pudo consultar https://news.google.com/rss/search?q=Strait+of+Gibraltar+maritime+traffic+security&hl=en&gl=GB&ceid=GB%3Aen: HTTPError: HTTP Error 503: Service Unavailable"
-  ],
-  "last_failed_check": "2026-12-30T01:56:53.731837+00:00"
+  "errors": []
 }

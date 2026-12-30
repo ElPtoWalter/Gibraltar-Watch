@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T02:00:43.239747+00:00",
+  "generated_at": "2026-12-30T09:26:48.483120+00:00",
   "events": [
     {
       "event_id": "evt_657e8d7fcaba8d2e",
       "topic": "ceuta",
       "first_seen": "2026-12-28T12:21:21Z",
       "last_seen": "2026-12-29T11:51:09Z",
-      "headline": "Marruecos refuerza la vigilancia en la frontera con Ceuta ante las celebraciones de Año Nuevo",
+      "headline": "Marruecos blinda su frontera con Ceuta para evitar nuevas entradas durante Nochevieja",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -25,24 +25,6 @@
         "unknown"
       ],
       "articles": [
-        {
-          "article_id": "art_a4666ba46cf28905",
-          "title": "Marruecos refuerza la vigilancia en la frontera con Ceuta ante las celebraciones de Año Nuevo",
-          "title_key": "marruecos refuerza la vigilancia en la frontera con ceuta ante las celebraciones de ano nuevo",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa2pBXzlBSVJaUVByVzFhTGVTbWZRa3c4eHJmS1l5MnNvOU1fZ2tXaWROR19jYXV3ZDJPLWg3LWZLNlpSb3VFd1UydEM0LV9HTFFNYVZxOUpwMUE3bDl4QmZjVVVDQ0VWUGFJSGZac1pPYkJtQ3JEdTdIbm9xWVNvZ05MWHFqLUIwWDdFU0sxc29GRkJzR0dXM1B0RTFiM0J2WkliUlZob2NrQlNTRTA2dkFjTkttOWM",
-          "published_at": "2026-12-28T12:21:21Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
         {
           "article_id": "art_1a243ac3660fea23",
           "title": "Marruecos blinda su frontera con Ceuta para evitar nuevas entradas durante Nochevieja",
@@ -1174,6 +1156,52 @@
       "operational_eligible": false
     },
     {
+      "event_id": "evt_53fbe983beb8087f",
+      "topic": "melilla",
+      "first_seen": "2026-12-06T08:00:00Z",
+      "last_seen": "2026-12-06T08:00:00Z",
+      "headline": "Melilla, la ciudad de las 15.238 \"paguitas\": el fraude de cobrar 1.600 € en ayudas españolas, vivir en Nador e ir a votar al PSOE",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_d6095068cabafbd1",
+          "title": "Melilla, la ciudad de las 15.238 \"paguitas\": el fraude de cobrar 1.600 € en ayudas españolas, vivir en Nador e ir a votar al PSOE",
+          "title_key": "melilla la ciudad de las 15 238 paguitas el fraude de cobrar 1 600 en ayudas espanolas vivir en nador e ir a votar al psoe",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSjZ2cUkwZEFHeHlWRFBQYy1FYmpoc2U2XzVVRHNNOWRfVC1jNGdPa0tKN08xYlREaHFfOEVySjJrODR4azZMTHZxbWZJTUpmeWZEQlU5blVwRUI3REhJaG5aZEtaTHRCNDN1ZE9zbDZFNENpSzl6bVE5NnY5cEozblBYRDQ4TGk1dEdGVk84Y05aYmxKLUE4YVdSR0hhY21QMkFEOGwxakZ1TEhaTkxoVWI3M09jTUVCdzl3bktCWUw1SWthODIxUGNITDBjT0o1V3NaTldzLWwxbnI2OExYeGVuSWxDd9IB6wFBVV95cUxNR2h3RWs5NnVJRkZjMXpIYVRBRHcwMUxsZUpaNE5mM3RSdzNMVWdxT2xIX2xYejFmaXZjei1KNVhZNDZIVm1wNDB2Y25OQUhEOXdocHhNSzBWRDJaYU5DSTEzSm84cjc2SGVaSjlDMEJ0Q3ZwaXBkX3Y0SGFtS0RZam51WlJpNVZySXNVNEQ0ekFBU3NTdWR2ZVhZRDkzZzJ2aG14MjJXcm9oZVlURGtlSFBkQVhJdEY2dkNKLXZ2SzdVSkttQ2VtTmJ3bEFlUVpyd05sakFha3YxQnRfNkRWZlVhLXZpV0U5c0pj",
+          "published_at": "2026-12-06T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
       "event_id": "evt_2eb16808042449d2",
       "topic": "ceuta",
       "first_seen": "2026-12-05T14:10:00Z",
@@ -1226,9 +1254,9 @@
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 1,
     "SINGLE_SOURCE": 3,
-    "UNCONFIRMED": 16,
-    "TOTAL": 20
+    "UNCONFIRMED": 17,
+    "TOTAL": 21
   },
   "article_count": 36,
-  "event_count": 20
+  "event_count": 21
 }

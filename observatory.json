@@ -1,20 +1,20 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T02:00:43Z",
+  "generated_at": "2026-12-30T09:26:48Z",
   "state": {
     "code": "watch",
     "label_es": "VIGILANCIA",
     "color": "yellow",
     "severity": 1,
-    "summary_es": "La situación requiere seguimiento, pero no aparecen señales suficientes para elevar el nivel operativo. Parte de las fuentes necesita actualización, por lo que la lectura debe interpretarse con cautela.",
+    "summary_es": "La situación requiere seguimiento, pero no aparecen señales suficientes para elevar el nivel operativo.",
     "layers": {
       "maritime": {
         "value": "SIN CONFIRMACIÓN RECIENTE",
         "severity": 1
       },
       "border": {
-        "value": "VIGILANCIA PREVENTIVA",
-        "severity": 1
+        "value": "BAJA / SIN SEÑALES RECIENTES",
+        "severity": 0
       },
       "bilateral": {
         "value": "ESTABLE",
@@ -26,10 +26,8 @@
       }
     },
     "confidence": "BAJA",
-    "confidence_explanation_es": "Confianza baja porque necesitan actualización o revisión: Actualidad y geopolítica. El estado operativo se mantiene separado de la frescura de esas fuentes.",
-    "sources_pending": [
-      "Actualidad y geopolítica"
-    ],
+    "confidence_explanation_es": "Confianza baja: la información disponible no permite una corroboración reciente suficiente.",
+    "sources_pending": [],
     "alert_level": {
       "code": "informational",
       "label_es": "INFORMATIVO",
@@ -38,7 +36,7 @@
   },
   "metrics": {
     "news_24h": 2,
-    "news_sources": 27,
+    "news_sources": 28,
     "seismic_24h": 0,
     "seismic_7d": 0,
     "seismic_30d": 1,
@@ -54,15 +52,21 @@
   "changes": {
     "state_changed": false,
     "previous_state_code": "watch",
-    "layer_changes": []
+    "layer_changes": [
+      {
+        "key": "border",
+        "previous": "VIGILANCIA PREVENTIVA",
+        "current": "BAJA / SIN SEÑALES RECIENTES"
+      }
+    ]
   },
   "since_yesterday": {
     "reference_date": "2026-12-29",
     "summary_es": "El nivel general se mantiene en VIGILANCIA. El volumen de referencias de las últimas 24 horas no cambia."
   },
   "health": {
-    "overall": "DEGRADED",
-    "generated_at": "2026-12-30T02:00:43Z"
+    "overall": "HEALTHY",
+    "generated_at": "2026-12-30T09:26:48Z"
   },
   "latest_diary": {
     "date": "2026-12-29",

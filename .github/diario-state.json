@@ -1,9 +1,9 @@
 {
   "version": 4,
   "latest_entry": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "headline": "Ceuta y Melilla: qué aportan los titulares y qué falta comprobar",
-    "summary": "Selección automática de 7 referencias de 6 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
+    "summary": "Selección automática de 2 referencias de 2 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
     "url": "diario/actual.html",
     "material_archive": false,
     "status_snapshot": {
@@ -12,8 +12,8 @@
         "en": "NO RECENT CONFIRMATION"
       },
       "border_pressure": {
-        "es": "VIGILANCIA PREVENTIVA",
-        "en": "PREVENTIVE WATCH"
+        "es": "BAJA / SIN SEÑALES RECIENTES",
+        "en": "LOW / NO RECENT SIGNALS"
       },
       "bilateral_tension": {
         "es": "ESTABLE",
@@ -25,25 +25,18 @@
       }
     },
     "source_keys": [
-      "18c9e825dd0cfa127064",
       "1a243ac3660fea2375b9",
-      "4f4da34cc59254961a9c",
-      "740849405ede2e8200ec",
-      "a44bc5b349a4142fd58a",
-      "a4666ba46cf2890515b2",
-      "c9af05763354d3fca38b"
+      "a44bc5b349a4142fd58a"
     ],
-    "published_at": "2026-12-29T15:59+01:00",
-    "updated_at": "2026-12-29T15:59+01:00",
-    "published_rfc822": "Tue, 29 Dec 2026 15:59:00 +0100",
-    "source_count": 7,
-    "fingerprint": "89d607a87f0e2b00af97",
-    "mode": "full",
-    "significance": 70,
+    "published_at": "2026-12-30T15:18+01:00",
+    "updated_at": "2026-12-30T15:18+01:00",
+    "published_rfc822": "Wed, 30 Dec 2026 15:18:00 +0100",
+    "source_count": 2,
+    "fingerprint": "138e821d4e75f23c9a54",
+    "mode": "brief",
+    "significance": 20,
     "significance_reasons": [
-      "actualidad repartida en tres o más ámbitos",
-      "volumen informativo relevante",
-      "indicadores operativos o geopolíticos fuera de la normalidad"
+      "novedades recientes sin cambio estructural"
     ],
     "indexable": false,
     "editor_engine": "rules",
@@ -51,7 +44,7 @@
     "editor_assistant_status": "gemini-validation-es",
     "editorial_trace": {
       "validator_version": 2,
-      "factual_packet_sha256": "398738f0d2c4c260d5d09d3fe48fbebf609fbda7ce05677e749c4a4e2898f0f8",
+      "factual_packet_sha256": "44a351105901be3435c2f0b52bee79ae4f648767269295ca0406d18eeb440343",
       "provider": "rules",
       "status": "gemini-validation-es",
       "attempts": [
@@ -60,7 +53,7 @@
           "model": "gemini-3.5-flash-lite"
         }
       ],
-      "factual_packet_hash": "398738f0d2c4c260d5d09d3fe48fbebf609fbda7ce05677e749c4a4e2898f0f8",
+      "factual_packet_hash": "44a351105901be3435c2f0b52bee79ae4f648767269295ca0406d18eeb440343",
       "event_ids": [
         "evt_8ee6339f8cf22158",
         "evt_21e38251bee6a143",
@@ -81,11 +74,11 @@
         "UNCONFIRMED": 17,
         "TOTAL": 21
       },
-      "timestamp": "2026-12-29T14:59:37.363060+00:00",
+      "timestamp": "2026-12-30T14:18:47.419848+00:00",
       "fallback_used": true
     },
     "validator_version": 2,
-    "factual_packet_hash": "398738f0d2c4c260d5d09d3fe48fbebf609fbda7ce05677e749c4a4e2898f0f8",
+    "factual_packet_hash": "44a351105901be3435c2f0b52bee79ae4f648767269295ca0406d18eeb440343",
     "event_ids": [
       "evt_8ee6339f8cf22158",
       "evt_21e38251bee6a143",
@@ -97,7 +90,7 @@
       "rtve",
       "unknown"
     ],
-    "timestamp": "2026-12-29T14:59:37.363060+00:00",
+    "timestamp": "2026-12-30T14:18:47.419848+00:00",
     "fallback_used": true,
     "verification_summary": {
       "CONFIRMED_MULTI_SOURCE": 0,

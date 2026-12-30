@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T09:26:48Z",
+  "generated_at": "2026-12-30T14:19:03Z",
   "state": {
     "code": "watch",
     "label_es": "VIGILANCIA",
     "color": "yellow",
     "severity": 1,
-    "summary_es": "La situación requiere seguimiento, pero no aparecen señales suficientes para elevar el nivel operativo.",
+    "summary_es": "La situación requiere seguimiento, pero no aparecen señales suficientes para elevar el nivel operativo. Parte de las fuentes necesita actualización, por lo que la lectura debe interpretarse con cautela.",
     "layers": {
       "maritime": {
         "value": "SIN CONFIRMACIÓN RECIENTE",
@@ -26,8 +26,11 @@
       }
     },
     "confidence": "BAJA",
-    "confidence_explanation_es": "Confianza baja: la información disponible no permite una corroboración reciente suficiente.",
-    "sources_pending": [],
+    "confidence_explanation_es": "Confianza baja porque necesitan actualización o revisión: Sismicidad USGS, Actualidad y geopolítica. El estado operativo se mantiene separado de la frescura de esas fuentes.",
+    "sources_pending": [
+      "Sismicidad USGS",
+      "Actualidad y geopolítica"
+    ],
     "alert_level": {
       "code": "informational",
       "label_es": "INFORMATIVO",
@@ -35,7 +38,7 @@
     }
   },
   "metrics": {
-    "news_24h": 2,
+    "news_24h": 0,
     "news_sources": 28,
     "seismic_24h": 0,
     "seismic_7d": 0,
@@ -45,45 +48,39 @@
     "ope_passengers_day": 59877,
     "ope_vehicles_day": 15464,
     "ope_rotations_day": 179,
-    "diary_date": "2026-12-29",
-    "diary_source_count": 7
+    "diary_date": "2026-12-30",
+    "diary_source_count": 2
   },
   "anomalies": [],
   "changes": {
     "state_changed": false,
     "previous_state_code": "watch",
-    "layer_changes": [
-      {
-        "key": "border",
-        "previous": "VIGILANCIA PREVENTIVA",
-        "current": "BAJA / SIN SEÑALES RECIENTES"
-      }
-    ]
+    "layer_changes": []
   },
   "since_yesterday": {
     "reference_date": "2026-12-29",
-    "summary_es": "El nivel general se mantiene en VIGILANCIA. El volumen de referencias de las últimas 24 horas no cambia."
+    "summary_es": "El nivel general se mantiene en VIGILANCIA. El monitor recoge 2 referencias menos en la ventana de 24 horas."
   },
   "health": {
-    "overall": "HEALTHY",
-    "generated_at": "2026-12-30T09:26:48Z"
+    "overall": "DEGRADED",
+    "generated_at": "2026-12-30T14:19:03Z"
   },
   "latest_diary": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "headline": "Ceuta y Melilla: qué aportan los titulares y qué falta comprobar",
-    "summary": "Selección automática de 7 referencias de 6 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
-    "published_at": "2026-12-29T15:59+01:00",
-    "updated_at": "2026-12-29T15:59+01:00",
-    "source_count": 7,
+    "summary": "Selección automática de 2 referencias de 2 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
+    "published_at": "2026-12-30T15:18+01:00",
+    "updated_at": "2026-12-30T15:18+01:00",
+    "source_count": 2,
     "indexable": false,
     "edition_label": "Cuaderno de las dos orillas",
     "edition_slug": "shores",
-    "fingerprint": "89d607a87f0e2b00af97",
+    "fingerprint": "138e821d4e75f23c9a54",
     "editor_engine": "rules",
     "editor_assistant_status": "gemini-validation-es",
     "assistant_status": "gemini-validation-es",
     "validator_version": 2,
-    "factual_packet_hash": "398738f0d2c4c260d5d09d3fe48fbebf609fbda7ce05677e749c4a4e2898f0f8",
+    "factual_packet_hash": "44a351105901be3435c2f0b52bee79ae4f648767269295ca0406d18eeb440343",
     "event_ids": [
       "evt_8ee6339f8cf22158",
       "evt_21e38251bee6a143",
@@ -95,7 +92,7 @@
       "rtve",
       "unknown"
     ],
-    "timestamp": "2026-12-29T14:59:37.363060+00:00",
+    "timestamp": "2026-12-30T14:18:47.419848+00:00",
     "fallback_used": true,
     "verification_summary": {
       "CONFIRMED_MULTI_SOURCE": 0,
@@ -106,7 +103,7 @@
       "UNCONFIRMED": 17,
       "TOTAL": 21
     },
-    "date_label": "2026-12-29",
+    "date_label": "2026-12-30",
     "slug": "actual.html"
   },
   "latest_ope": {

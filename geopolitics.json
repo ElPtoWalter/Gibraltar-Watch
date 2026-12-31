@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-31T06:38:12.436416+00:00",
+  "generated_at": "2026-12-31T15:22:13.643775+00:00",
   "language_default": "es",
   "status": {
     "maritime_status": {
@@ -16,13 +16,13 @@
       "en": "PREVENTIVE WATCH"
     },
     "border_note": {
-      "es": "Se mantienen medidas preventivas o alertas recientes; el nivel no baja todavía a normalidad.",
-      "en": "Recent preventive measures or alerts remain in place; the level has not yet returned to normal."
+      "es": "Se conserva la vigilancia durante 48 horas desde la última señal preventiva antes de reducir el nivel.",
+      "en": "Monitoring is retained for 48 hours after the latest preventive signal before lowering the level."
     },
     "border_watch": {
       "last_signal_at": "2026-12-31T03:45:00+00:00",
       "hold_until": "2027-01-02T03:45:00+00:00",
-      "signal_sources": 2,
+      "signal_sources": 1,
       "hold_hours": 48
     },
     "bilateral_tension": {
@@ -158,16 +158,6 @@
       "source_id": "unknown"
     },
     {
-      "title": "Marruecos refuerza la frontera en Ceuta y Melilla por las fiestas navideñas - El Faro de Melilla",
-      "source": "El Faro de Melilla",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcS1GOGJ2MTQzZ2VzNDhWM29leE9QYVJ1al9MR1AyMjFLVVNMRjliclluSWJwWEQ5VnBtRzgzOEMzM2RYaWx6Mm5Xa0dnTG9rZmItbmRCTEtTOHk3ZjdMSUN2WnBjTlZYeWVRNXR4RUszc2RsbTBVVUlIY0xPak0tbFhtQ1JxNnhUWE9fQWx3cGYzaFJzak45QUlFbXJGbEItSzJVZNIBqwFBVV95cUxQeVFUeXZlQlBrUkdnOGthU2psUGRFTXNCNDVXZHE5VlJBMmQ0WUdlSVVhYVpGeWpKTUNVbGtTS3dRZFFydnprUjNFM3ByUXpacURWT003d1AtR3paRkROREtCVWNGZ3Y5aFRqT3Z4WWZmTURnU25uMTBMWlNsUWhZSXVvVFBXMkRENVlXNHowYW1IbWE2QnJ6bllWbFlYQldvV2VybmFFcVN2TlU",
-      "published_at": "2026-12-27T08:28:18+00:00",
-      "category": "melilla",
-      "language": "es",
-      "weight": 2,
-      "source_id": "unknown"
-    },
-    {
       "title": "Marruecos refuerza las fronteras con Ceuta y Melilla para evitar asaltos durante las fiestas de Año Nuevo",
       "source": "La Razón",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZmhwdGloX1hvZWVzNzNoWk5QNEE3cDltaEJ4cFdiQ3huM2V3ZXhhZjBHTm1CYktkU211dnBSVUthVnFGcVVKTUN6VTFmV2FjVEczSDJqdmJ2WTE5Y2FTdGw2dy0wMDJvMC0xczRQOWRMZG5MMXdvakQ5ZFVHWW9ET1JGblZ0V3M2aWZ2QXNtQWQxejN6U1hsZ3hMUWF3ZVZuWGt4Zm5PbkZ1dnk0SDBqdlFmS3Q2T1djenpLdXpvT19MQ3U0OUdESXdicVRJajdXNl83X283R2dvS1Bq0gHwAUFVX3lxTE8tU01LRW9PYVRVVDhIb0ZNZUFmMEE2VXhwNUdDb0RrZHAxb2E4OGdxWE5CYVRLUWlxbUdkWWNTMmlKaVNGWU52MnNVWVpHcGloVkx3SXBQVjluY0xJODhKLUVVNXBfX0dzRm41X3dzTXRncEVTczNrQjFvVjdobHBjV0d3dGxHRlo3NzhyTXFqV3FYa1Z4U3pfazhnZVhiV1lyemZnMk1sTDJPZXpDMWdNdVc5LTRTdzZXSnkwb1VLV2xLc0FtQ3V2Q1F2Q2h0VXNKZTJTTV81NElHZ0JfTFFZMVhPMVJjaEw2dmVvLU9PSw",
@@ -221,7 +211,7 @@
       "title": "El Puerto de Algeciras superará por primera vez en un año los 500.000 camiones en la línea con Tánger Med",
       "source": "Cadena SER",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbXhmZExwQ2g0eUdfRDI3UkRzckNCdUxUM1BSSkxmXzdodlVoSVRmLWdKdFdQalpSX003OXFiQXFhVHRIV1pqYllqcDk0RDk3N0E2THRPS0NMSkkyRkNqMVgwOGxjY0ttUmQ2Z05pclBmM1REWk5NYnZ0U2Y0cE82SGFUTFNFNkt0WHlyVEZVUlBVRWpMWC1XT3pCc1hCQjJEMnNVX0QtN09UZ0hPT3JlY2ozTHI5cXk1c09NQ2FUcWp4R1lQQndvb0hacGt0aC1jeGtwakhlV3dPM1RtNWFaeFpRQ3lGNnExcDM3QUxKODBxNXFWeUJF0gGLAkFVX3lxTFAtRHNvcjlaQV9LaWNNYVBFdi1qVHlWeVR2TWpWbHRNbnlRVS04dXZGXzRORlpJSkhmWUV3cXpxa0VlLXRVN2NveVpfbzBFaVFJM192ZTNZRnhieFhPRVc3Vk1WeDhENXV2ZWNpbXprQy1IX3c3NGhoUTNib1cteml3TENGV0RDVHhVc01aWDk0SHFxUWlQcWw1N2lkcFd4TUlMTEdzTWtBSXlCM2hBTHpSMFM0YmZWX2tWWUFuWWRYd3F0Qjh1b2NUVjdzdGVNUGFvSF9oS1RUZEhLckx0TlYwMXBtYlRIOHVpbE9zMG9XWTd5bmtZcDA0QUdsdmZaeEhHOURTeW93X0RuTQ",
-      "published_at": "2026-12-21T06:09:13+00:00",
+      "published_at": "2026-12-21T08:00:00+00:00",
       "category": "ports",
       "language": "es",
       "weight": 3,
@@ -398,12 +388,22 @@
       "source_id": "unknown"
     },
     {
-      "title": "Melilla, la ciudad de las 15.238 \"paguitas\": el fraude de cobrar 1.600 € en ayudas españolas, vivir en Nador e ir a votar al PSOE",
-      "source": "El Español",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSjZ2cUkwZEFHeHlWRFBQYy1FYmpoc2U2XzVVRHNNOWRfVC1jNGdPa0tKN08xYlREaHFfOEVySjJrODR4azZMTHZxbWZJTUpmeWZEQlU5blVwRUI3REhJaG5aZEtaTHRCNDN1ZE9zbDZFNENpSzl6bVE5NnY5cEozblBYRDQ4TGk1dEdGVk84Y05aYmxKLUE4YVdSR0hhY21QMkFEOGwxakZ1TEhaTkxoVWI3M09jTUVCdzl3bktCWUw1SWthODIxUGNITDBjT0o1V3NaTldzLWwxbnI2OExYeGVuSWxDd9IB6wFBVV95cUxNR2h3RWs5NnVJRkZjMXpIYVRBRHcwMUxsZUpaNE5mM3RSdzNMVWdxT2xIX2xYejFmaXZjei1KNVhZNDZIVm1wNDB2Y25OQUhEOXdocHhNSzBWRDJaYU5DSTEzSm84cjc2SGVaSjlDMEJ0Q3ZwaXBkX3Y0SGFtS0RZam51WlJpNVZySXNVNEQ0ekFBU3NTdWR2ZVhZRDkzZzJ2aG14MjJXcm9oZVlURGtlSFBkQVhJdEY2dkNKLXZ2SzdVSkttQ2VtTmJ3bEFlUVpyd05sakFha3YxQnRfNkRWZlVhLXZpV0U5c0pj",
+      "title": "Marruecos amenaza con poner en riesgo la cooperación con España tras las informaciones sobre sus agentes secretos en Ceuta",
+      "source": "Teleceuta",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQclZqZEJva1QxS3pVWGRockdPN1pJeWo0TkJWNHNpd3d0MFNyY2hRQ3ZUajBHSHg2c1ktMDZIbnBoTVVNbXB1NlFvM09yVk1HWTBZZWVtYTBFUVFSSUtLSDRITFE1SWJVbmp4RW0zVmZPeFhVaWhteEViNm1PdWE1UmxZdGhVT2Y2MEllVjhDOFdpdnRYM0xITlJwdGRBWmQ1azFCUDdKYTFuejNDWnBKR2g5TVk5RVIybU5kbWVtRUhCWDl4Q0ZybFRqUlRsS2dZQVhPNXJtRFdyVDc3cWc",
       "published_at": "2026-12-06T08:00:00+00:00",
-      "category": "melilla",
+      "category": "relations",
       "language": "es",
+      "weight": 2,
+      "source_id": "unknown"
+    },
+    {
+      "title": "Spanish police identify suspected Moroccan spies in migrant surge hotspot Ceuta",
+      "source": "TVP World",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTkctWUhJYkNTNE1Ga0V4WnVQWlVfbnVCVTBXaDNjdlM3endTa0xrbFRsQ0lzLW9vdmdWR3NCbE9Ub2E0ZXRKaE9Ib2FpSVNlX1FtaGZtM25DUTJ4dnhKN1hGM0pjRHVXdXRLTzB6azdsRUkxQ2xQOE45LV95dmYtM0o1bjZHVHM",
+      "published_at": "2026-12-05T14:10:00+00:00",
+      "category": "ceuta",
+      "language": "en",
       "weight": 2,
       "source_id": "unknown"
     }

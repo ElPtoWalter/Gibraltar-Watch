@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-30T23:41:53.109321+00:00",
+  "generated_at": "2026-12-31T06:38:12.436416+00:00",
   "language_default": "es",
   "status": {
     "maritime_status": {
@@ -12,17 +12,17 @@
       "en": "There is not enough recent positive evidence to confirm operation; absence of alerts is not treated as proof."
     },
     "border_pressure": {
-      "es": "BAJA / SIN SEÑALES RECIENTES",
-      "en": "LOW / NO RECENT SIGNALS"
+      "es": "VIGILANCIA PREVENTIVA",
+      "en": "PREVENTIVE WATCH"
     },
     "border_note": {
-      "es": "No aparecen señales recientes suficientes para elevar el nivel.",
-      "en": "There are not enough recent signals to raise the level."
+      "es": "Se mantienen medidas preventivas o alertas recientes; el nivel no baja todavía a normalidad.",
+      "en": "Recent preventive measures or alerts remain in place; the level has not yet returned to normal."
     },
     "border_watch": {
-      "last_signal_at": "2026-12-27T08:28:18+00:00",
-      "hold_until": "2026-12-29T08:28:18+00:00",
-      "signal_sources": 1,
+      "last_signal_at": "2026-12-31T03:45:00+00:00",
+      "hold_until": "2027-01-02T03:45:00+00:00",
+      "signal_sources": 2,
       "hold_hours": 48
     },
     "bilateral_tension": {
@@ -47,6 +47,36 @@
     }
   },
   "items": [
+    {
+      "title": "Ceuta, Melilla y Marruecos se blindan ante un posible intento de asalto en Año Nuevo",
+      "source": "Vozpopuli",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYjd5WVVENVdrSGhEQ1ZnU3RGVmh6RGZzQ3FwT2p4cUFCWTJ5VXhBX3MzYnl0UjRGdkl0ZGFxbkRZclp2eXZFeE5OVjVfUmx1OUp1NXJlaFFzalVvZW44UkdmMkFjSzJveVBDV2hralRiVEp5SE9FWjBGTnVlbjU2TFdQQmQydGpTbnVZeWoxYW51Qk5Id2VJQzhkZGl4UmplNHRDYUtySGpGb0JmMGFtTlV6RHZENEJOV01JQ3Rn0gHDAUFVX3lxTE56WW1OLUZHbVJmUFNuUXNRWHNDSUhTTHdFdXZ2d2gxLUNUeTlRMDVBbGppdEM0UmRlWTJzWHA2VG1ubDVQZlc2clNLdGpOU0l2Vll4WDRFUjV0RXVRZHFvcUpiMUQ5QlI3N1BCRDJRSW5odllQQ0NJOXBOZS1KQV95ZnRSZ2kyQXc4ZjU5VXp6cFl1MmlKcUFaS3hLRDRWb3MyblNEOGpBOGVDUzl2Z0IyMDV0UUpIdFMyZFNXbl9QazhlQQ",
+      "published_at": "2026-12-31T03:45:00+00:00",
+      "category": "melilla",
+      "language": "es",
+      "weight": 2,
+      "source_id": "unknown"
+    },
+    {
+      "title": "El precio de la nueva relación con Marruecos: 1.260 millones, 38 acuerdos, un giro histórico con el Sáhara y dos crisis en Ceuta",
+      "source": "Vozpopuli",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNN2VINWFxUThUdklQWlZucWI0WFFSOXlDdEQwX3VRa2dveGdfRXRVS1hMTVZDWmkxT1JMZlpYb082MkJxLTR3OEREWTEtQ0ZrTmFkR0o4OXNacG50OUIwR25ZT080Ym85R2lYbXhScVRLRC02S3NPZnY2WmgzdUtVNjRyN3Etb2lmMjlvYnNleVdpT1l4d1dmX2Jja3JubHViRWg3Yl9UOG5HSkM5N09yRm1tNVZBNE1LeFBlWFg3M2puMHRvZjNDTjFxTkUyb3F3MFg1cGpqRFZxRGdfZXYzWUhHSURrYXVqVFBLVGZFY2VhNEpGT0c1b1NwS3RhZG1Y0gGGAkFVX3lxTE5FVEZ4UXNoVnlzSFpiSy1pZ1V0aDNIRFJKaUdKVEl4VEV5eTgwLVI5Rm9kRHg3M1dUWGstYlNfSHBoV0N0VGF3b2YtTzlJWU92djVZSEpVeFhlZlVCRnhVYnktc3RmaUlLaVpmb1FMSVpUeXNlVHhmWmp6RTVodGFTY0otZ3g5b211MXViS2hGMERLR2xBbFltenVidlQ0bno2Q3IzUFI3MmJwV2R5MHI1TG1jb0h6ZldrWHBnMjhXRW1qN1E2RVlFbDdoREFLck9uTTc4ZzB6R2NoVlAxYjVEUm54UmhvUlpVcXJHdzVWSmNVWDc0TDJPUEtROUIyRXd3b0JNWlE",
+      "published_at": "2026-12-31T03:45:00+00:00",
+      "category": "relations",
+      "language": "es",
+      "weight": 2,
+      "source_id": "unknown"
+    },
+    {
+      "title": "Feijóo’s Don Quixote Campaign Against Morocco – Analysis",
+      "source": "Eurasia Review",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZlFPOEl4VkVLaXBQaTN0azNFZUhMRVE4YlBrZnl6WWxGYmlianFHdXBTWm1OckNpQkN3Q1R1R09zMlFxYkV2Ump3ZDhzdnVuVnVETWwwNzRJZllWT2RnRnhEQ09HSW5fMW8tclRoUjNUNjVQM3pwT0xXNHVyZ2JqeWtzZThMbDNxVDZCRHJVenlvWEJTODJQMQ",
+      "published_at": "2026-12-31T01:19:28+00:00",
+      "category": "relations",
+      "language": "en",
+      "weight": 2,
+      "source_id": "unknown"
+    },
     {
       "title": "How the Ceuta Migration Crisis Became a Political, Ideological Pretext Against Morocco",
       "source": "Morocco World News",
@@ -128,16 +158,6 @@
       "source_id": "unknown"
     },
     {
-      "title": "Estrasburgo planta cara a las injerencias de Marruecos en inmigración para defender Ceuta y Melilla",
-      "source": "El Faro de Ceuta",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYmsyS1BBQUNyZG1JbC1qMzlYU1hiZWJvX0hrTWdrVS11YXVTQzJnM1FTYm85bGxsYWNRbFNKTmx4d0dDS3Z2NFBtWl96cnVxbV9NNURzZ0tHSmptaDJQSFp3azBZSGlnbnVMVUNKSGs3STFhcFhkMEV4RFRsTVNhYUxTTzdUWWp1ZGJMUHNUUndRc19qMFZ2S1FOSnFGeUFYTE9UeE1kakZ2Nk85ZUN6ZkFRa2NZZmV5RDF0ZG9GUU5Sd1o0eFZESVVLRW1CaS1hUnN5VQ",
-      "published_at": "2026-12-27T11:58:02+00:00",
-      "category": "melilla",
-      "language": "es",
-      "weight": 2,
-      "source_id": "unknown"
-    },
-    {
       "title": "Marruecos refuerza la frontera en Ceuta y Melilla por las fiestas navideñas - El Faro de Melilla",
       "source": "El Faro de Melilla",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcS1GOGJ2MTQzZ2VzNDhWM29leE9QYVJ1al9MR1AyMjFLVVNMRjliclluSWJwWEQ5VnBtRzgzOEMzM2RYaWx6Mm5Xa0dnTG9rZmItbmRCTEtTOHk3ZjdMSUN2WnBjTlZYeWVRNXR4RUszc2RsbTBVVUlIY0xPak0tbFhtQ1JxNnhUWE9fQWx3cGYzaFJzak45QUlFbXJGbEItSzJVZNIBqwFBVV95cUxQeVFUeXZlQlBrUkdnOGthU2psUGRFTXNCNDVXZHE5VlJBMmQ0WUdlSVVhYVpGeWpKTUNVbGtTS3dRZFFydnprUjNFM3ByUXpacURWT003d1AtR3paRkROREtCVWNGZ3Y5aFRqT3Z4WWZmTURnU25uMTBMWlNsUWhZSXVvVFBXMkRENVlXNHowYW1IbWE2QnJ6bllWbFlYQldvV2VybmFFcVN2TlU",
@@ -162,16 +182,6 @@
       "source": "FreshPlaza",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONE8yU25vNm96cEZqTzBXX0NtMVF6VVB5VVZ4MFpFTGhMdmFxcnhxcDJwSTVoMlhZNUs5VVdNVWJFWVFaZEpIc0NEYTBnX1ZDNFhEZVJJaWhnMVNxUkt3R0hoSGd3cXBkTFZTTVdyN0FxVVYzSl8yNk9DU0Rwb09ZbDdUNTdNSktlN0tIZ1pZSlFITHJOV1ZUekZaZ0xUWlZ3S2hIR1J5elFlMHliSUFCM3pWMENNZjNwTXN0dXdlYWNPb1gwR3lKaDU3cnJYUQ",
       "published_at": "2026-12-23T14:26:00+00:00",
-      "category": "ports",
-      "language": "es",
-      "weight": 2,
-      "source_id": "unknown"
-    },
-    {
-      "title": "Marruecos impulsa el tráfico de Algeciras mientras Tánger Med le gana terreno en contenedores - Le360 - Le média des actualités du Maroc",
-      "source": "Le360 - Le média des actualités du Maroc",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZk9fZXFBcmV5OWY2eE93WkZWSHQ5U25jdUNEcDlfNGZNNUJHSmp6RFZwZHc3cVFpcnpyTERfdWcyc0pISjA2OVA4Q0tEYXpqSXhRSk0xQmoxQjZ3dllZWXEyRGNEaU94OHh2ZDZ2OVVoa2ZpWHNBREZJdWFIWkExNDFsc3UzUDNvdDgtOTNiTWV5M2ZtQ2dsRWNCZXlKTDA0dnd3cGV4UFJBZi1Lbzg3MUZTRi1USXYxc19KTU5tM1RTbDE3aUJneFlFQ1BzbHJkWUJDQklJcUViM2tOQkRDRXc1d3E",
-      "published_at": "2026-12-22T10:26:00+00:00",
       "category": "ports",
       "language": "es",
       "weight": 2,
@@ -208,20 +218,10 @@
       "source_id": "unknown"
     },
     {
-      "title": "El Puerto de Algeciras superará por primera vez el medio millón de camiones en la línea con Tánger Med",
-      "source": "El Estrecho Digital",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeWZJU0VqTDUxc3BJckJKTS1hY3RnWWk2VEY3VjlMRVB5TzlvQ242azF6NTVDdTItQ0VITkl5WXBUTHo2SUdMSV9BdjNmcF9sTnhVY1VoMDYzMnh4WWtBMUl3eDVQR3VMdWY1eFlGMzhKQ2ZvNVRJZVZPU2w4XzFGSmRyTlM1TkFFN0VoWFRjbmZaOXMxTlM1STR3NFdaVGZXMnZFTzJKZ2ROS2R1MHFxWTFXckpjTEFyb21hLXU0Z1NGdGVBZXFTNzVNUlpLS2xVbGJsRzRGcUtPQ25VXzVnLQ",
-      "published_at": "2026-12-21T08:53:16+00:00",
-      "category": "ports",
-      "language": "es",
-      "weight": 2,
-      "source_id": "unknown"
-    },
-    {
       "title": "El Puerto de Algeciras superará por primera vez en un año los 500.000 camiones en la línea con Tánger Med",
       "source": "Cadena SER",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbXhmZExwQ2g0eUdfRDI3UkRzckNCdUxUM1BSSkxmXzdodlVoSVRmLWdKdFdQalpSX003OXFiQXFhVHRIV1pqYllqcDk0RDk3N0E2THRPS0NMSkkyRkNqMVgwOGxjY0ttUmQ2Z05pclBmM1REWk5NYnZ0U2Y0cE82SGFUTFNFNkt0WHlyVEZVUlBVRWpMWC1XT3pCc1hCQjJEMnNVX0QtN09UZ0hPT3JlY2ozTHI5cXk1c09NQ2FUcWp4R1lQQndvb0hacGt0aC1jeGtwakhlV3dPM1RtNWFaeFpRQ3lGNnExcDM3QUxKODBxNXFWeUJF0gGLAkFVX3lxTFAtRHNvcjlaQV9LaWNNYVBFdi1qVHlWeVR2TWpWbHRNbnlRVS04dXZGXzRORlpJSkhmWUV3cXpxa0VlLXRVN2NveVpfbzBFaVFJM192ZTNZRnhieFhPRVc3Vk1WeDhENXV2ZWNpbXprQy1IX3c3NGhoUTNib1cteml3TENGV0RDVHhVc01aWDk0SHFxUWlQcWw1N2lkcFd4TUlMTEdzTWtBSXlCM2hBTHpSMFM0YmZWX2tWWUFuWWRYd3F0Qjh1b2NUVjdzdGVNUGFvSF9oS1RUZEhLckx0TlYwMXBtYlRIOHVpbE9zMG9XWTd5bmtZcDA0QUdsdmZaeEhHOURTeW93X0RuTQ",
-      "published_at": "2026-12-21T08:00:00+00:00",
+      "published_at": "2026-12-21T06:09:13+00:00",
       "category": "ports",
       "language": "es",
       "weight": 3,

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T11:16:25.096719+00:00",
+  "generated_at": "2027-01-01T18:55:41.014499+00:00",
   "events": [
     {
       "event_id": "evt_c57caabd3d822f53",
@@ -227,7 +227,7 @@
       "topic": "ceuta",
       "first_seen": "2026-12-28T12:21:21Z",
       "last_seen": "2026-12-29T11:51:09Z",
-      "headline": "Marruecos blinda su frontera con Ceuta para evitar nuevas entradas durante Nochevieja",
+      "headline": "Marruecos ensaya en la frontera de Ceuta cómo responder a posibles asaltos antes de Nochevieja",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -245,6 +245,24 @@
         "unknown"
       ],
       "articles": [
+        {
+          "article_id": "art_6fda7becb600c586",
+          "title": "Marruecos ensaya en la frontera de Ceuta cómo responder a posibles asaltos antes de Nochevieja",
+          "title_key": "marruecos ensaya en la frontera de ceuta como responder a posibles asaltos antes de nochevieja",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaExrRTVJSFBWM1pYZDA1eF9EREN0V3k5cUttWjJGYng2bWpBeHdxZFpUWkFpNG9WUUtCVHR3bjVMM0lFMkVkSWs4dzhqbnpQc0syODZEZUFfaVREOHAwSzRWeFMtRnpER1Z1cU92dDhfMmw4OWd1OERucnZpR2c4WEFTU19rOFFfc3BraExTUG8tMDdtQ2gzcWdUU0tvU0pWZzVXN2xYZ1FRRHdjNVJvRVQ2Uk80VVUxbXlRMmhR0gHDAUFVX3lxTE1kcjNhM1RmZGRIOTdnVXdkdzV5U0ZpR05rbEtBR0dfOWt3Qlk5VHRpOVpVbnJXa1NHTFlDdnZJdm9tS0tZZUxCZlRaUTYyUllPOGdSZE8xVEt1ZktRLXJJbUFxY3VNVzkydzg0dW85eWpncnViQ2ZMRVlyZG9QdjNnaG5PRF8tdVUwVDQyVDd0b0FkbWtUX0RrWFhFNk1Zc2IwdWEtTXhSLUliaFJ2R3RIS280djFMaHBERW55dHJaT1Bfcw",
+          "published_at": "2026-12-27T10:50:21Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ceuta",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        },
         {
           "article_id": "art_1a243ac3660fea23",
           "title": "Marruecos blinda su frontera con Ceuta para evitar nuevas entradas durante Nochevieja",
@@ -680,52 +698,6 @@
           "official": false,
           "weight": 1.0,
           "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
-      "event_id": "evt_5899e32688781cd7",
-      "topic": "traffic",
-      "first_seen": "2026-12-16T15:14:53Z",
-      "last_seen": "2026-12-16T15:14:53Z",
-      "headline": "The Civil Guard reinforces the Strait of Gibraltar with three patrol boats: the first is already operating from Ceuta",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_d903b2f667f32e87",
-          "title": "The Civil Guard reinforces the Strait of Gibraltar with three patrol boats: the first is already operating from Ceuta",
-          "title_key": "the civil guard reinforces the strait of gibraltar with three patrol boats the first is already operating from ceuta",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTVZybVBiTFFuZE9kb291RlZTekd2cGNEYVdIY3NEeGpnYWtGWnNkbXJRMlNieURHRHNiNFJqM0R4LTA2WUJRT0hkNHZzR2lvWkJjZmFpejhRUG9iaFlZRWFEX1B6T0NQZDBzNjJfSngtdjBCVDh0VFh4VmUzRHJtbGxCRU9pRTlKeGhURzBVaG5IWmFCQ2VtcFEyRGFIam5wOXp5TGhYNGstSklOZWd2MWV2cnpIZF9na1V5SGZ3bmVkUnNZQ1JvcWZkbmxiX1JBUEgxenRIa1k3UdIB3wFBVV95cUxPUGFvcUEyOU9QcW9mRkFONHk0cG5TdnVNVVFramJETFdxTEQ2Ynl0U1ROc2RfUEFqVmlfVUx3YTRkZE1OeFBONFk1ck9rai1zM3JzaHFxbzBJejF2MGlaSDdiZzJCeFJSVkVoTXZJRjYwNG5qSUNmdDF3T3hlOHJlanVOZkd6OFFxYmkyN3ZueVk1SjdWdjFKaVF2YS01REJvaEUyUEk3VTl5Tl94S3ExNjFxQlVBcEdBR3hzTkM4NURVY3NZV0JYX0dPRjJQcDJOYnpiLThLSzJUbDJJNUlz",
-          "published_at": "2026-12-16T15:14:53Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "traffic",
           "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
@@ -1310,9 +1282,9 @@
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 0,
     "SINGLE_SOURCE": 3,
-    "UNCONFIRMED": 20,
-    "TOTAL": 23
+    "UNCONFIRMED": 19,
+    "TOTAL": 22
   },
   "article_count": 36,
-  "event_count": 23
+  "event_count": 22
 }

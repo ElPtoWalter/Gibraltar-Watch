@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-31",
-  "headline": "España–Marruecos: qué aportan los titulares y qué falta comprobar",
-  "summary": "Selección automática de 5 referencias de 4 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
-  "published_at": "2026-12-31T15:31+01:00",
-  "updated_at": "2026-12-31T15:31+01:00",
-  "source_count": 5,
+  "date": "2027-01-01",
+  "headline": "Ceuta y Melilla: qué aportan los titulares y qué falta comprobar",
+  "summary": "Selección automática de 2 referencias de 1 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
+  "published_at": "2027-01-01T15:57+01:00",
+  "updated_at": "2027-01-01T15:57+01:00",
+  "source_count": 2,
   "indexable": false,
-  "edition_label": "Cuaderno diplomático",
-  "edition_slug": "relations",
-  "fingerprint": "f95f24eaf1e7e9ea245b",
-  "editor_engine": "gemini",
-  "editor_assistant_status": "ok",
-  "assistant_status": "ok",
+  "edition_label": "Cuaderno de las dos orillas",
+  "edition_slug": "shores",
+  "fingerprint": "efa53b8bc2616dfaa8ef",
+  "editor_engine": "rules",
+  "editor_assistant_status": "insufficient-sources",
+  "assistant_status": "insufficient-sources",
   "validator_version": 2,
-  "factual_packet_hash": "c6b47e8e64721513db55a584797e7947cbfb052e54db07f6c6999ff0ebf58f29",
+  "factual_packet_hash": "d06e8c3735248b2a0aa27879b9054ca0c9b4f6abbfe59930b773b5e3e49835fc",
   "event_ids": [
     "evt_8ee6339f8cf22158",
     "evt_21e38251bee6a143",
@@ -24,8 +24,8 @@
     "rtve",
     "unknown"
   ],
-  "timestamp": "2026-12-31T14:31:16.945122+00:00",
-  "fallback_used": false,
+  "timestamp": "2027-01-01T14:57:11.835103+00:00",
+  "fallback_used": true,
   "verification_summary": {
     "CONFIRMED_MULTI_SOURCE": 0,
     "CONFIRMED_PRIMARY": 0,
@@ -35,6 +35,6 @@
     "UNCONFIRMED": 20,
     "TOTAL": 23
   },
-  "date_label": "2026-12-31",
-  "slug": "2026-12-31.html"
+  "date_label": "2027-01-01",
+  "slug": "actual.html"
 }

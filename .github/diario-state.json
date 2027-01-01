@@ -1,11 +1,11 @@
 {
   "version": 4,
   "latest_entry": {
-    "date": "2026-12-31",
-    "headline": "España–Marruecos: qué aportan los titulares y qué falta comprobar",
-    "summary": "Selección automática de 5 referencias de 4 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
-    "url": "diario/2026-12-31.html",
-    "material_archive": true,
+    "date": "2027-01-01",
+    "headline": "Ceuta y Melilla: qué aportan los titulares y qué falta comprobar",
+    "summary": "Selección automática de 2 referencias de 1 medios. Separamos noticias y declaraciones de mediciones: ningún titular aislado confirma el estado del corredor.",
+    "url": "diario/actual.html",
+    "material_archive": false,
     "status_snapshot": {
       "maritime_status": {
         "es": "SIN CONFIRMACIÓN RECIENTE",
@@ -25,40 +25,31 @@
       }
     },
     "source_keys": [
-      "1bee0e7bb2d1513ddea7",
-      "1f8ec3347133770534a7",
       "8cd08971eda6741565d9",
-      "ba5900bd6e890c321cce",
       "de8ad4f702b9f1a9cd93"
     ],
-    "published_at": "2026-12-31T15:31+01:00",
-    "updated_at": "2026-12-31T15:31+01:00",
-    "published_rfc822": "Thu, 31 Dec 2026 15:31:00 +0100",
-    "source_count": 5,
-    "fingerprint": "f95f24eaf1e7e9ea245b",
-    "mode": "full",
-    "significance": 67,
+    "published_at": "2027-01-01T15:57+01:00",
+    "updated_at": "2027-01-01T15:57+01:00",
+    "published_rfc822": "Fri, 01 Jan 2027 15:57:00 +0100",
+    "source_count": 2,
+    "fingerprint": "efa53b8bc2616dfaa8ef",
+    "mode": "brief",
+    "significance": 22,
     "significance_reasons": [
-      "actualidad repartida en tres o más ámbitos",
-      "volumen informativo relevante",
       "indicadores operativos o geopolíticos fuera de la normalidad"
     ],
     "indexable": false,
-    "editor_engine": "gemini",
-    "assistant_status": "ok",
-    "editor_assistant_status": "ok",
+    "editor_engine": "rules",
+    "assistant_status": "insufficient-sources",
+    "editor_assistant_status": "insufficient-sources",
     "editorial_trace": {
       "validator_version": 2,
-      "factual_packet_sha256": "c6b47e8e64721513db55a584797e7947cbfb052e54db07f6c6999ff0ebf58f29",
-      "provider": "gemini",
-      "status": "ok",
-      "attempts": [
-        {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite"
-        }
-      ],
-      "factual_packet_hash": "c6b47e8e64721513db55a584797e7947cbfb052e54db07f6c6999ff0ebf58f29",
+      "factual_packet_sha256": "d06e8c3735248b2a0aa27879b9054ca0c9b4f6abbfe59930b773b5e3e49835fc",
+      "factual_packet_hash": "d06e8c3735248b2a0aa27879b9054ca0c9b4f6abbfe59930b773b5e3e49835fc",
+      "provider": "rules",
+      "status": "insufficient-sources",
+      "attempts": [],
+      "fallback_used": true,
       "event_ids": [
         "evt_8ee6339f8cf22158",
         "evt_21e38251bee6a143",
@@ -78,11 +69,10 @@
         "UNCONFIRMED": 20,
         "TOTAL": 23
       },
-      "timestamp": "2026-12-31T14:31:16.945122+00:00",
-      "fallback_used": false
+      "timestamp": "2027-01-01T14:57:11.835103+00:00"
     },
     "validator_version": 2,
-    "factual_packet_hash": "c6b47e8e64721513db55a584797e7947cbfb052e54db07f6c6999ff0ebf58f29",
+    "factual_packet_hash": "d06e8c3735248b2a0aa27879b9054ca0c9b4f6abbfe59930b773b5e3e49835fc",
     "event_ids": [
       "evt_8ee6339f8cf22158",
       "evt_21e38251bee6a143",
@@ -93,8 +83,8 @@
       "rtve",
       "unknown"
     ],
-    "timestamp": "2026-12-31T14:31:16.945122+00:00",
-    "fallback_used": false,
+    "timestamp": "2027-01-01T14:57:11.835103+00:00",
+    "fallback_used": true,
     "verification_summary": {
       "CONFIRMED_MULTI_SOURCE": 0,
       "CONFIRMED_PRIMARY": 0,
@@ -104,8 +94,8 @@
       "UNCONFIRMED": 20,
       "TOTAL": 23
     },
-    "edition_label": "Cuaderno diplomático",
-    "edition_slug": "relations"
+    "edition_label": "Cuaderno de las dos orillas",
+    "edition_slug": "shores"
   },
   "entries": [
     {

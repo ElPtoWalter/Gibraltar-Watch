@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T07:48:21.445028+00:00",
+  "generated_at": "2027-01-02T15:25:15.917249+00:00",
   "events": [
     {
       "event_id": "evt_b93bddf576c9ea47",
@@ -273,7 +273,7 @@
       "topic": "ceuta",
       "first_seen": "2026-12-28T12:21:21Z",
       "last_seen": "2026-12-29T11:51:09Z",
-      "headline": "Marruecos ensaya en la frontera de Ceuta cómo responder a posibles asaltos antes de Nochevieja",
+      "headline": "Marruecos blinda su frontera con Ceuta para evitar nuevas entradas durante Nochevieja",
       "classification": "UNCONFIRMED",
       "verification_status": "UNCONFIRMED",
       "verification_reason": "The available records do not meet the confirmation threshold.",
@@ -291,24 +291,6 @@
         "unknown"
       ],
       "articles": [
-        {
-          "article_id": "art_6fda7becb600c586",
-          "title": "Marruecos ensaya en la frontera de Ceuta cómo responder a posibles asaltos antes de Nochevieja",
-          "title_key": "marruecos ensaya en la frontera de ceuta como responder a posibles asaltos antes de nochevieja",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaExrRTVJSFBWM1pYZDA1eF9EREN0V3k5cUttWjJGYng2bWpBeHdxZFpUWkFpNG9WUUtCVHR3bjVMM0lFMkVkSWs4dzhqbnpQc0syODZEZUFfaVREOHAwSzRWeFMtRnpER1Z1cU92dDhfMmw4OWd1OERucnZpR2c4WEFTU19rOFFfc3BraExTUG8tMDdtQ2gzcWdUU0tvU0pWZzVXN2xYZ1FRRHdjNVJvRVQ2Uk80VVUxbXlRMmhR0gHDAUFVX3lxTE1kcjNhM1RmZGRIOTdnVXdkdzV5U0ZpR05rbEtBR0dfOWt3Qlk5VHRpOVpVbnJXa1NHTFlDdnZJdm9tS0tZZUxCZlRaUTYyUllPOGdSZE8xVEt1ZktRLXJJbUFxY3VNVzkydzg0dW85eWpncnViQ2ZMRVlyZG9QdjNnaG5PRF8tdVUwVDQyVDd0b0FkbWtUX0RrWFhFNk1Zc2IwdWEtTXhSLUliaFJ2R3RIS280djFMaHBERW55dHJaT1Bfcw",
-          "published_at": "2026-12-27T10:50:21Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ceuta",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        },
         {
           "article_id": "art_1a243ac3660fea23",
           "title": "Marruecos blinda su frontera con Ceuta para evitar nuevas entradas durante Nochevieja",
@@ -539,19 +521,11 @@
       "topic": "ports",
       "first_seen": "2026-12-24T08:35:00Z",
       "last_seen": "2026-12-23T14:26:00Z",
-      "headline": "El Puerto de Algeciras superará por primera vez en un año los 500.000 camiones en la línea con Tánger Med",
+      "headline": "Marruecos impulsa el tráfico de Algeciras mientras Tánger Med le gana terreno en contenedores - Le360 - Le média des actualités du Maroc",
       "classification": "OPERATIONAL_SIGNAL",
-      "verification_status": "SINGLE_SOURCE",
-      "verification_reason": "Supported by one usable source; independent corroboration is pending.",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
       "sources": [
-        {
-          "source_id": "cadena_ser",
-          "source_name": "Cadena SER",
-          "source_domain": "cadenaser.com",
-          "tier": 3,
-          "official": false,
-          "weight": 3.0
-        },
         {
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -562,34 +536,15 @@
         }
       ],
       "source_ids": [
-        "cadena_ser",
         "unknown"
       ],
       "articles": [
         {
-          "article_id": "art_e6ac8836caccc34c",
-          "title": "El Puerto de Algeciras superará por primera vez en un año los 500.000 camiones en la línea con Tánger Med",
-          "title_key": "el puerto de algeciras superara por primera vez en un ano los 500 000 camiones en la linea con tanger med",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbXhmZExwQ2g0eUdfRDI3UkRzckNCdUxUM1BSSkxmXzdodlVoSVRmLWdKdFdQalpSX003OXFiQXFhVHRIV1pqYllqcDk0RDk3N0E2THRPS0NMSkkyRkNqMVgwOGxjY0ttUmQ2Z05pclBmM1REWk5NYnZ0U2Y0cE82SGFUTFNFNkt0WHlyVEZVUlBVRWpMWC1XT3pCc1hCQjJEMnNVX0QtN09UZ0hPT3JlY2ozTHI5cXk1c09NQ2FUcWp4R1lQQndvb0hacGt0aC1jeGtwakhlV3dPM1RtNWFaeFpRQ3lGNnExcDM3QUxKODBxNXFWeUJF0gGLAkFVX3lxTFAtRHNvcjlaQV9LaWNNYVBFdi1qVHlWeVR2TWpWbHRNbnlRVS04dXZGXzRORlpJSkhmWUV3cXpxa0VlLXRVN2NveVpfbzBFaVFJM192ZTNZRnhieFhPRVc3Vk1WeDhENXV2ZWNpbXprQy1IX3c3NGhoUTNib1cteml3TENGV0RDVHhVc01aWDk0SHFxUWlQcWw1N2lkcFd4TUlMTEdzTWtBSXlCM2hBTHpSMFM0YmZWX2tWWUFuWWRYd3F0Qjh1b2NUVjdzdGVNUGFvSF9oS1RUZEhLckx0TlYwMXBtYlRIOHVpbE9zMG9XWTd5bmtZcDA0QUdsdmZaeEhHOURTeW93X0RuTQ",
-          "published_at": "2026-12-21T08:00:00Z",
-          "observed_at": "",
-          "source_id": "cadena_ser",
-          "source_name": "Cadena SER",
-          "source_domain": "cadenaser.com",
-          "tier": 3,
-          "official": false,
-          "weight": 3.0,
-          "topic": "ports",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_f24d10d5806a1820",
-          "title": "El Puerto de Algeciras proyecta cerrar 2026 con récord de tráfico de camiones con Marruecos en el Estrecho",
-          "title_key": "el puerto de algeciras proyecta cerrar 2026 con record de trafico de camiones con marruecos en el estrecho",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZmducUhIdzFrRVN2YjJDdDJvTHJwN2FsZXh2S0RfbGVRQjdfUVZjVEd6dTRqM2ptSGRnT0J0ZHlUcFROUUgzelZRLUtReHEtSGdzcjRJT2I0WDZTdlowc0Z0UC1uc2xScEN3NUVGU205N1RjejQwX3lFRWY3TFlDSl9hcHJ1U19ocUt4U0lwV0VlbVl6N0psd3FadFV3NXJOanRyVlVJSi1xdVowSXhWXzZWTldraTDSAbwBQVVfeXFMT25WQWhwcjVDTVBpb3FxNUtpNEVpaGI0aTAtOWp6bk02WjN4QXhtcDBwRlhOTDJZUTBFdFRlNF9lX1Z0QWpXenJQdjF3SFgweld6NlRhUy12ZzB6N2RNZS01bnVXM2JyWGwyM2RnSTBESkk0MnF6dG5UMndtQnNDRm9acVg5YkVkdU5aY2hsYXN2WUdkTmI2ODlVLUQ3RGl4RmZ0Q01iRHYyWXV2MlRJYjd5U2d6cnFkbUxqY0Q",
-          "published_at": "2026-12-21T10:00:45Z",
+          "article_id": "art_de83125cfba42b62",
+          "title": "La línea Algeciras-Tánger Med superará por primera vez el medio millón de camiones anuales",
+          "title_key": "la linea algeciras tanger med superara por primera vez el medio millon de camiones anuales",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdnlHUTd3ZUJDVDVHNEtiTHgtallQclcwSW56dllqLV9iUzhKSldQcHVacGZiMjVBTjJObHhYU3ZPOGdRZjBkekczTmZUdkhVdENHUTFUaUFVN2JGRFBSUmNrbjdHT1BNckk2ZVc5M1FIQ0N2dmxoR1B1ZVBHZXcwLUE3eGJSWGRMckpDTks1d3lWMElCc3hCQVBHRFFpSElrM3FqUFFFVGlRSnRIeVBRTnhCTTBQc21xaFBrLS1KSVBPZG9NaWxRUHhnYVlHVlV5TkZ3bFlXMnhudw",
+          "published_at": "2026-12-21T09:23:02Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -598,25 +553,7 @@
           "official": false,
           "weight": 1.0,
           "topic": "ports",
-          "classification": "OPERATIONAL_SIGNAL",
-          "signal": "",
-          "description": ""
-        },
-        {
-          "article_id": "art_7f37b4a1ebb4d4df",
-          "title": "El tráfico del puerto de Algeciras crece un 1,2% entre enero y noviembre de 2026",
-          "title_key": "el trafico del puerto de algeciras crece un 1 2 entre enero y noviembre de 2026",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb1ZTLVFoVjZwU0ZXTXdxYU5lcU9WbW1BYi1pMDM0VFU1Q1NSLWhTdlpJMVRfQTU4cV8yNkZraF9DSDg2bFRJVjJwWTVPbUktRndudHpEX1l3YVljVkxmdElPTzRGOXEyZXRjN3NoNVlfOVItalp1MkxDV2pkS2xBLUxNaVQ2ZjNkOHVKbWIxU2ZyUDVFMDk2cU1Sdmc2aV9Mcm1HRlBQaXNvUzJWbHRvclRHd1dSY2pWb3ZnUmdsVi13emVJWDljQ2Nld21YMDRTdkhTODJDNjRzTmdnbmhqOUJSM3lDVERqdEVfdQ",
-          "published_at": "2026-12-21T12:49:56Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "ports",
-          "classification": "OPERATIONAL_SIGNAL",
+          "classification": "UNCONFIRMED",
           "signal": "",
           "description": ""
         },
@@ -675,7 +612,7 @@
           "description": ""
         }
       ],
-      "importance": 66,
+      "importance": 55,
       "operational_impact": "POTENTIAL",
       "operational_eligible": false
     },
@@ -723,6 +660,70 @@
       ],
       "importance": 4,
       "operational_impact": "NONE",
+      "operational_eligible": false
+    },
+    {
+      "event_id": "evt_f363e3fb69853a8c",
+      "topic": "ports",
+      "first_seen": "2026-12-21T10:00:45Z",
+      "last_seen": "2026-12-21T12:49:56Z",
+      "headline": "El Puerto de Algeciras proyecta cerrar 2026 con récord de tráfico de camiones con Marruecos en el Estrecho",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_f24d10d5806a1820",
+          "title": "El Puerto de Algeciras proyecta cerrar 2026 con récord de tráfico de camiones con Marruecos en el Estrecho",
+          "title_key": "el puerto de algeciras proyecta cerrar 2026 con record de trafico de camiones con marruecos en el estrecho",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZmducUhIdzFrRVN2YjJDdDJvTHJwN2FsZXh2S0RfbGVRQjdfUVZjVEd6dTRqM2ptSGRnT0J0ZHlUcFROUUgzelZRLUtReHEtSGdzcjRJT2I0WDZTdlowc0Z0UC1uc2xScEN3NUVGU205N1RjejQwX3lFRWY3TFlDSl9hcHJ1U19ocUt4U0lwV0VlbVl6N0psd3FadFV3NXJOanRyVlVJSi1xdVowSXhWXzZWTldraTDSAbwBQVVfeXFMT25WQWhwcjVDTVBpb3FxNUtpNEVpaGI0aTAtOWp6bk02WjN4QXhtcDBwRlhOTDJZUTBFdFRlNF9lX1Z0QWpXenJQdjF3SFgweld6NlRhUy12ZzB6N2RNZS01bnVXM2JyWGwyM2RnSTBESkk0MnF6dG5UMndtQnNDRm9acVg5YkVkdU5aY2hsYXN2WUdkTmI2ODlVLUQ3RGl4RmZ0Q01iRHYyWXV2MlRJYjd5U2d6cnFkbUxqY0Q",
+          "published_at": "2026-12-21T10:00:45Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ports",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_7f37b4a1ebb4d4df",
+          "title": "El tráfico del puerto de Algeciras crece un 1,2% entre enero y noviembre de 2026",
+          "title_key": "el trafico del puerto de algeciras crece un 1 2 entre enero y noviembre de 2026",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb1ZTLVFoVjZwU0ZXTXdxYU5lcU9WbW1BYi1pMDM0VFU1Q1NSLWhTdlpJMVRfQTU4cV8yNkZraF9DSDg2bFRJVjJwWTVPbUktRndudHpEX1l3YVljVkxmdElPTzRGOXEyZXRjN3NoNVlfOVItalp1MkxDV2pkS2xBLUxNaVQ2ZjNkOHVKbWIxU2ZyUDVFMDk2cU1Sdmc2aV9Mcm1HRlBQaXNvUzJWbHRvclRHd1dSY2pWb3ZnUmdsVi13emVJWDljQ2Nld21YMDRTdkhTODJDNjRzTmdnbmhqOUJSM3lDVERqdEVfdQ",
+          "published_at": "2026-12-21T12:49:56Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ports",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 55,
+      "operational_impact": "POTENTIAL",
       "operational_eligible": false
     },
     {
@@ -1302,6 +1303,52 @@
       "importance": 4,
       "operational_impact": "NONE",
       "operational_eligible": false
+    },
+    {
+      "event_id": "evt_67f9677181e242bf",
+      "topic": "melilla",
+      "first_seen": "2026-12-08T08:00:00Z",
+      "last_seen": "2026-12-08T08:00:00Z",
+      "headline": "Tres furgonetas trasladaban a votantes residentes en Marruecos desde la frontera hasta su colegio electoral en Melilla",
+      "classification": "UNCONFIRMED",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_bd793c49bed1d890",
+          "title": "Tres furgonetas trasladaban a votantes residentes en Marruecos desde la frontera hasta su colegio electoral en Melilla",
+          "title_key": "tres furgonetas trasladaban a votantes residentes en marruecos desde la frontera hasta su colegio electoral en melilla",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeTMyZ0RFanJEaURnb1Q5YlVXUnl0b0tvYlBhNVZkUUZrYVhhb183VGE0RjRQVloxODJLN2IzV1RVTzAyUXhPSEV6YVF0ajBYV2dIa1MzN3Z1NjdqUVkwNTFfUnRYZDgyRU9PVTJnbWk2YnVySkFXZUZLNWswMHA2bTBleDhpdXl2MERpeGtSc0lUdy1aYkNRNUtWdDJRZDMtM3ZUbFp1czRMTHpId3N1Tmd1dTdZQdIBuwFBVV95cUxNR2pSQnhlMWNPbUdheU1NTVh6Y2hxNzBIX3dWQ25ST1QxVnFXNzdoRE5iMWt1UFE0VzN4MXdKaU1sdGx4MmR4dk5GUW0wdVlSSTFSbVRSMUhzbE5ncVF5T1Z3bDljSkt4MER6OUZvTFZZYnh5bzFuYWlQMW5pYl9JVHdHNVJjeFM1aVdaUTZwcGJOOXlxZ1NhM3hodGNtbGtkNjJ4alNCZ3VveXR1MHdfSjdQTE9MTFVoUVFV",
+          "published_at": "2026-12-08T08:00:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "melilla",
+          "classification": "UNCONFIRMED",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 4,
+      "operational_impact": "NONE",
+      "operational_eligible": false
     }
   ],
   "verification_summary": {
@@ -1309,10 +1356,10 @@
     "CONFIRMED_PRIMARY": 0,
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 0,
-    "SINGLE_SOURCE": 3,
-    "UNCONFIRMED": 20,
-    "TOTAL": 23
+    "SINGLE_SOURCE": 2,
+    "UNCONFIRMED": 23,
+    "TOTAL": 25
   },
   "article_count": 36,
-  "event_count": 23
+  "event_count": 25
 }

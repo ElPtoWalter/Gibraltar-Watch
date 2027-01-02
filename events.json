@@ -1,7 +1,53 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T00:46:39.348318+00:00",
+  "generated_at": "2027-01-02T07:48:21.445028+00:00",
   "events": [
+    {
+      "event_id": "evt_b93bddf576c9ea47",
+      "topic": "ports",
+      "first_seen": "2026-12-31T09:25:00Z",
+      "last_seen": "2026-12-31T09:25:00Z",
+      "headline": "Puertos africanos: Marruecos lidera el tráfico de contenedores y Tanger Med se consolida como el primer hub del continente - Le360 - Le média des actualités du Maroc",
+      "classification": "OPERATIONAL_SIGNAL",
+      "verification_status": "UNCONFIRMED",
+      "verification_reason": "The available records do not meet the confirmation threshold.",
+      "sources": [
+        {
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0
+        }
+      ],
+      "source_ids": [
+        "unknown"
+      ],
+      "articles": [
+        {
+          "article_id": "art_f46cd7ca31ecbfce",
+          "title": "Puertos africanos: Marruecos lidera el tráfico de contenedores y Tanger Med se consolida como el primer hub del continente - Le360 - Le média des actualités du Maroc",
+          "title_key": "puertos africanos marruecos lidera el trafico de contenedores y tanger med se consolida como el primer hub del continente le360 le media des actualites du maroc",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRnhiWHhfeGZtcEJad3Jwejd6WVN2V1IyRDhOOWt4VEJzYkQ3SUZpbVM5aHVmOWpHQ3hSSlJseExBS3pIWlZjX2ZxRGVJWUdEa0N3TS1HMlpNalRhajJFWHJYQ0NLUzBKOTFFTUZxZUF5eDRuX1BVaWl5ajJtTVhsd0c1a2ppRFlKZVMzN0ZXM2RIdGh1alFNU3JhOVkwbHEtODBRWUFHQ3VscWJNd0JiRHlJLVNXVFZ5eXdHdzBfbE9kVUVncGZNNXdLODBQNzZ5WFRGam9aZzAwVUdUUzZ1TWtuN0lOMG8",
+          "published_at": "2026-12-31T09:25:00Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ports",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "",
+          "description": ""
+        }
+      ],
+      "importance": 55,
+      "operational_impact": "POTENTIAL",
+      "operational_eligible": false
+    },
     {
       "event_id": "evt_c57caabd3d822f53",
       "topic": "melilla",
@@ -443,52 +489,6 @@
       "operational_eligible": false
     },
     {
-      "event_id": "evt_221e15c9a96d1645",
-      "topic": "melilla",
-      "first_seen": "2026-12-27T14:02:30Z",
-      "last_seen": "2026-12-27T14:02:30Z",
-      "headline": "Marruecos atribuye a España las largas colas para atravesar por el paso de Beni Enzar",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_5061b8c59c152ef0",
-          "title": "Marruecos atribuye a España las largas colas para atravesar por el paso de Beni Enzar",
-          "title_key": "marruecos atribuye a espana las largas colas para atravesar por el paso de beni enzar",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQlR5WjdFWlJWbHFqZnJxZHpXazN5SnNFTk1jbDduenBROC1nYks1amRJbkxCT19SWjZIMG5CM0Q4UDN2bWhhSWlFdmVFdURlLTdBLVl5SGRER0JKZzQ4QkhxVW9UR3BfNV9CVlpSbm9kMlE4Y0xUcUM4MnQybWJ2eXlMTHRRT1ladldDUHBOY1FGS0JiLWhZd0hzWkhGMU1YSnFVdGcxdnpmTW1ZV0lsWjVVNHg3NjZibXBxVUY5M1V5VlRtVkotZW5TZnLSAeABQVVfeXFMUFdXY29laVM3OVV3c1hUTjZXMXBXZHlpdzN4NzB3dlZoY2dOczlSdWxRamNybXZNT2QzNGJUa2hNMXY0WWRVYTNwU3l4a3NXa2h1cm9UVTJJYThVRDB1akxRSGFvcHNscklkMVZoUDdUMFZVblF1UFpjV19xcC1NTWhoUWdQUVhneGU2WVhhektxNGJEbzFBNFJYVDNGQzlUc3FYWlcwcWQtRnEtcTZ3ZlJESE1nUy1VVzVzR25CWWk3dGpsMXRfTUg2b3QtMTFMS01GdHdBRnZMcWw2allIYUc",
-          "published_at": "2026-12-27T14:02:30Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
-    },
-    {
       "event_id": "evt_946e5cd5b68bd788",
       "topic": "melilla",
       "first_seen": "2026-12-25T10:05:28Z",
@@ -608,6 +608,24 @@
           "title_key": "el trafico del puerto de algeciras crece un 1 2 entre enero y noviembre de 2026",
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb1ZTLVFoVjZwU0ZXTXdxYU5lcU9WbW1BYi1pMDM0VFU1Q1NSLWhTdlpJMVRfQTU4cV8yNkZraF9DSDg2bFRJVjJwWTVPbUktRndudHpEX1l3YVljVkxmdElPTzRGOXEyZXRjN3NoNVlfOVItalp1MkxDV2pkS2xBLUxNaVQ2ZjNkOHVKbWIxU2ZyUDVFMDk2cU1Sdmc2aV9Mcm1HRlBQaXNvUzJWbHRvclRHd1dSY2pWb3ZnUmdsVi13emVJWDljQ2Nld21YMDRTdkhTODJDNjRzTmdnbmhqOUJSM3lDVERqdEVfdQ",
           "published_at": "2026-12-21T12:49:56Z",
+          "observed_at": "",
+          "source_id": "unknown",
+          "source_name": "Unknown source",
+          "source_domain": "",
+          "tier": 1,
+          "official": false,
+          "weight": 1.0,
+          "topic": "ports",
+          "classification": "OPERATIONAL_SIGNAL",
+          "signal": "",
+          "description": ""
+        },
+        {
+          "article_id": "art_8dc5077473b622ce",
+          "title": "El Puerto de Algeciras crece como puerta europea de Marruecos mientras cede en contenedores ante Tánger Med",
+          "title_key": "el puerto de algeciras crece como puerta europea de marruecos mientras cede en contenedores ante tanger med",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbUxtbFBJSXdWLUxNZTlCb1FzYzNWaVY1bHBpTlk0cWw4d1NFUldDcS1SbDNYUy1EMDN4NTdFWl9fX2RRVnlTOU1XVXlvMEJ2cVJiSTVyM2xpdDVjQVlXQUpBV2xud3dLZHpUQ0Z4WEZWSlhQMUlXQkwydmUtb2V1cVBXRFN6NXh4MmIwN1FldnFENzdoQ0dKcXpCX1h6VWpmZEo2UDZVS2pJRDlXdE85QjViT0JNS3hubHJzLWtuQW10cEUtSmRZTEtOQk5keVdYRXdUZGtoRdIB3AFBVV95cUxQV053eFJrZ2JtY29wYVdqNFZqcDd3bjMxdFFnOE5xN2lCMHlsbGY2MU5YMndRVGJ6ZWl6ZXJ4QmFvNTlxU2I3Z3VjTTc0c3ZQVXJYeGFfZmxNRUtCS0RTTWEwbzRXRmdNQnQtcHAzcUwwZF93a2JTNjFpSTNRbGt2Zk1JdEdCT1JyN1RvZjZmWm5fNGhSbDFFT3FzMDctcUdFcmQwY0U0V0QtS2tDRFQydTNFU2NYcUYtT1dWU2NvVjZKMHZvS0ZRZ3BGSXZ0SG4wTDNFeW5ydk5Bbm96",
+          "published_at": "2026-12-22T03:55:00Z",
           "observed_at": "",
           "source_id": "unknown",
           "source_name": "Unknown source",
@@ -1284,52 +1302,6 @@
       "importance": 4,
       "operational_impact": "NONE",
       "operational_eligible": false
-    },
-    {
-      "event_id": "evt_8438908cb06e0e13",
-      "topic": "melilla",
-      "first_seen": "2026-12-06T08:00:00Z",
-      "last_seen": "2026-12-08T08:00:00Z",
-      "headline": "Tres furgonetas trasladaban a votantes residentes en Marruecos desde la frontera hasta su colegio electoral en Melilla",
-      "classification": "UNCONFIRMED",
-      "verification_status": "UNCONFIRMED",
-      "verification_reason": "The available records do not meet the confirmation threshold.",
-      "sources": [
-        {
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0
-        }
-      ],
-      "source_ids": [
-        "unknown"
-      ],
-      "articles": [
-        {
-          "article_id": "art_bd793c49bed1d890",
-          "title": "Tres furgonetas trasladaban a votantes residentes en Marruecos desde la frontera hasta su colegio electoral en Melilla",
-          "title_key": "tres furgonetas trasladaban a votantes residentes en marruecos desde la frontera hasta su colegio electoral en melilla",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeTMyZ0RFanJEaURnb1Q5YlVXUnl0b0tvYlBhNVZkUUZrYVhhb183VGE0RjRQVloxODJLN2IzV1RVTzAyUXhPSEV6YVF0ajBYV2dIa1MzN3Z1NjdqUVkwNTFfUnRYZDgyRU9PVTJnbWk2YnVySkFXZUZLNWswMHA2bTBleDhpdXl2MERpeGtSc0lUdy1aYkNRNUtWdDJRZDMtM3ZUbFp1czRMTHpId3N1Tmd1dTdZQdIBuwFBVV95cUxNR2pSQnhlMWNPbUdheU1NTVh6Y2hxNzBIX3dWQ25ST1QxVnFXNzdoRE5iMWt1UFE0VzN4MXdKaU1sdGx4MmR4dk5GUW0wdVlSSTFSbVRSMUhzbE5ncVF5T1Z3bDljSkt4MER6OUZvTFZZYnh5bzFuYWlQMW5pYl9JVHdHNVJjeFM1aVdaUTZwcGJOOXlxZ1NhM3hodGNtbGtkNjJ4alNCZ3VveXR1MHdfSjdQTE9MTFVoUVFV",
-          "published_at": "2026-12-08T08:00:00Z",
-          "observed_at": "",
-          "source_id": "unknown",
-          "source_name": "Unknown source",
-          "source_domain": "",
-          "tier": 1,
-          "official": false,
-          "weight": 1.0,
-          "topic": "melilla",
-          "classification": "UNCONFIRMED",
-          "signal": "",
-          "description": ""
-        }
-      ],
-      "importance": 4,
-      "operational_impact": "NONE",
-      "operational_eligible": false
     }
   ],
   "verification_summary": {
@@ -1338,9 +1310,9 @@
     "CONFLICTING": 0,
     "DECLARATION_ONLY": 0,
     "SINGLE_SOURCE": 3,
-    "UNCONFIRMED": 21,
-    "TOTAL": 24
+    "UNCONFIRMED": 20,
+    "TOTAL": 23
   },
   "article_count": 36,
-  "event_count": 24
+  "event_count": 23
 }

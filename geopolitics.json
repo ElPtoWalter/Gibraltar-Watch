@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2027-01-02T00:46:29.705349+00:00",
+  "generated_at": "2027-01-02T07:48:08.468128+00:00",
   "language_default": "es",
   "status": {
     "maritime_status": {
@@ -12,12 +12,12 @@
       "en": "There is not enough recent positive evidence to confirm operation; absence of alerts is not treated as proof."
     },
     "border_pressure": {
-      "es": "VIGILANCIA PREVENTIVA",
-      "en": "PREVENTIVE WATCH"
+      "es": "BAJA / SIN SEÑALES RECIENTES",
+      "en": "LOW / NO RECENT SIGNALS"
     },
     "border_note": {
-      "es": "Se conserva la vigilancia durante 48 horas desde la última señal preventiva antes de reducir el nivel.",
-      "en": "Monitoring is retained for 48 hours after the latest preventive signal before lowering the level."
+      "es": "No aparecen señales recientes suficientes para elevar el nivel.",
+      "en": "There are not enough recent signals to raise the level."
     },
     "border_watch": {
       "last_signal_at": "2026-12-31T03:45:00+00:00",
@@ -47,6 +47,16 @@
     }
   },
   "items": [
+    {
+      "title": "Puertos africanos: Marruecos lidera el tráfico de contenedores y Tanger Med se consolida como el primer hub del continente - Le360 - Le média des actualités du Maroc",
+      "source": "Le360 - Le média des actualités du Maroc",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRnhiWHhfeGZtcEJad3Jwejd6WVN2V1IyRDhOOWt4VEJzYkQ3SUZpbVM5aHVmOWpHQ3hSSlJseExBS3pIWlZjX2ZxRGVJWUdEa0N3TS1HMlpNalRhajJFWHJYQ0NLUzBKOTFFTUZxZUF5eDRuX1BVaWl5ajJtTVhsd0c1a2ppRFlKZVMzN0ZXM2RIdGh1alFNU3JhOVkwbHEtODBRWUFHQ3VscWJNd0JiRHlJLVNXVFZ5eXdHdzBfbE9kVUVncGZNNXdLODBQNzZ5WFRGam9aZzAwVUdUUzZ1TWtuN0lOMG8",
+      "published_at": "2026-12-31T09:25:00+00:00",
+      "category": "ports",
+      "language": "es",
+      "weight": 2,
+      "source_id": "unknown"
+    },
     {
       "title": "Ceuta, Melilla y Marruecos se blindan ante un posible intento de asalto en Año Nuevo",
       "source": "Vozpopuli",
@@ -158,16 +168,6 @@
       "source_id": "unknown"
     },
     {
-      "title": "Marruecos atribuye a España las largas colas para atravesar por el paso de Beni Enzar",
-      "source": "La Razón",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQlR5WjdFWlJWbHFqZnJxZHpXazN5SnNFTk1jbDduenBROC1nYks1amRJbkxCT19SWjZIMG5CM0Q4UDN2bWhhSWlFdmVFdURlLTdBLVl5SGRER0JKZzQ4QkhxVW9UR3BfNV9CVlpSbm9kMlE4Y0xUcUM4MnQybWJ2eXlMTHRRT1ladldDUHBOY1FGS0JiLWhZd0hzWkhGMU1YSnFVdGcxdnpmTW1ZV0lsWjVVNHg3NjZibXBxVUY5M1V5VlRtVkotZW5TZnLSAeABQVVfeXFMUFdXY29laVM3OVV3c1hUTjZXMXBXZHlpdzN4NzB3dlZoY2dOczlSdWxRamNybXZNT2QzNGJUa2hNMXY0WWRVYTNwU3l4a3NXa2h1cm9UVTJJYThVRDB1akxRSGFvcHNscklkMVZoUDdUMFZVblF1UFpjV19xcC1NTWhoUWdQUVhneGU2WVhhektxNGJEbzFBNFJYVDNGQzlUc3FYWlcwcWQtRnEtcTZ3ZlJESE1nUy1VVzVzR25CWWk3dGpsMXRfTUg2b3QtMTFMS01GdHdBRnZMcWw2allIYUc",
-      "published_at": "2026-12-27T14:02:30+00:00",
-      "category": "melilla",
-      "language": "es",
-      "weight": 2,
-      "source_id": "unknown"
-    },
-    {
       "title": "Marruecos ensaya en la frontera de Ceuta cómo responder a posibles asaltos antes de Nochevieja",
       "source": "Europa Sur",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaExrRTVJSFBWM1pYZDA1eF9EREN0V3k5cUttWjJGYng2bWpBeHdxZFpUWkFpNG9WUUtCVHR3bjVMM0lFMkVkSWs4dzhqbnpQc0syODZEZUFfaVREOHAwSzRWeFMtRnpER1Z1cU92dDhfMmw4OWd1OERucnZpR2c4WEFTU19rOFFfc3BraExTUG8tMDdtQ2gzcWdUU0tvU0pWZzVXN2xYZ1FRRHdjNVJvRVQ2Uk80VVUxbXlRMmhR0gHDAUFVX3lxTE1kcjNhM1RmZGRIOTdnVXdkdzV5U0ZpR05rbEtBR0dfOWt3Qlk5VHRpOVpVbnJXa1NHTFlDdnZJdm9tS0tZZUxCZlRaUTYyUllPOGdSZE8xVEt1ZktRLXJJbUFxY3VNVzkydzg0dW85eWpncnViQ2ZMRVlyZG9QdjNnaG5PRF8tdVUwVDQyVDd0b0FkbWtUX0RrWFhFNk1Zc2IwdWEtTXhSLUliaFJ2R3RIS280djFMaHBERW55dHJaT1Bfcw",
@@ -214,6 +214,16 @@
       "published_at": "2026-12-22T07:30:25+00:00",
       "category": "traffic",
       "language": "en",
+      "weight": 2,
+      "source_id": "unknown"
+    },
+    {
+      "title": "El Puerto de Algeciras crece como puerta europea de Marruecos mientras cede en contenedores ante Tánger Med",
+      "source": "Economía Digital",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbUxtbFBJSXdWLUxNZTlCb1FzYzNWaVY1bHBpTlk0cWw4d1NFUldDcS1SbDNYUy1EMDN4NTdFWl9fX2RRVnlTOU1XVXlvMEJ2cVJiSTVyM2xpdDVjQVlXQUpBV2xud3dLZHpUQ0Z4WEZWSlhQMUlXQkwydmUtb2V1cVBXRFN6NXh4MmIwN1FldnFENzdoQ0dKcXpCX1h6VWpmZEo2UDZVS2pJRDlXdE85QjViT0JNS3hubHJzLWtuQW10cEUtSmRZTEtOQk5keVdYRXdUZGtoRdIB3AFBVV95cUxQV053eFJrZ2JtY29wYVdqNFZqcDd3bjMxdFFnOE5xN2lCMHlsbGY2MU5YMndRVGJ6ZWl6ZXJ4QmFvNTlxU2I3Z3VjTTc0c3ZQVXJYeGFfZmxNRUtCS0RTTWEwbzRXRmdNQnQtcHAzcUwwZF93a2JTNjFpSTNRbGt2Zk1JdEdCT1JyN1RvZjZmWm5fNGhSbDFFT3FzMDctcUdFcmQwY0U0V0QtS2tDRFQydTNFU2NYcUYtT1dWU2NvVjZKMHZvS0ZRZ3BGSXZ0SG4wTDNFeW5ydk5Bbm96",
+      "published_at": "2026-12-22T03:55:00+00:00",
+      "category": "ports",
+      "language": "es",
       "weight": 2,
       "source_id": "unknown"
     },
@@ -393,16 +403,6 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRW5jUXFGRE9EbXVNaHNHbGJkSkItWF83TGpWTjNDX2RYUzhfNmNvZGdVc1BJbE9ZdnJHOUdiVjg0bHlROVhBRTI3d1BGS2lBUldDUmhqbGh6LVFHNmRZUmk2di12MVdYZFk3Z1VvNVJTaGI5dWhtS0MzcVlFTVZTRTRR",
       "published_at": "2026-12-09T08:00:00+00:00",
       "category": "relations",
-      "language": "es",
-      "weight": 2,
-      "source_id": "unknown"
-    },
-    {
-      "title": "Tres furgonetas trasladaban a votantes residentes en Marruecos desde la frontera hasta su colegio electoral en Melilla",
-      "source": "ABC",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeTMyZ0RFanJEaURnb1Q5YlVXUnl0b0tvYlBhNVZkUUZrYVhhb183VGE0RjRQVloxODJLN2IzV1RVTzAyUXhPSEV6YVF0ajBYV2dIa1MzN3Z1NjdqUVkwNTFfUnRYZDgyRU9PVTJnbWk2YnVySkFXZUZLNWswMHA2bTBleDhpdXl2MERpeGtSc0lUdy1aYkNRNUtWdDJRZDMtM3ZUbFp1czRMTHpId3N1Tmd1dTdZQdIBuwFBVV95cUxNR2pSQnhlMWNPbUdheU1NTVh6Y2hxNzBIX3dWQ25ST1QxVnFXNzdoRE5iMWt1UFE0VzN4MXdKaU1sdGx4MmR4dk5GUW0wdVlSSTFSbVRSMUhzbE5ncVF5T1Z3bDljSkt4MER6OUZvTFZZYnh5bzFuYWlQMW5pYl9JVHdHNVJjeFM1aVdaUTZwcGJOOXlxZ1NhM3hodGNtbGtkNjJ4alNCZ3VveXR1MHdfSjdQTE9MTFVoUVFV",
-      "published_at": "2026-12-08T08:00:00+00:00",
-      "category": "melilla",
       "language": "es",
       "weight": 2,
       "source_id": "unknown"
